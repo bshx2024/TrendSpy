@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/11/29 00:43:21",
-  "total_repos": 1604,
+  "fetched_at": "2026/11/29 07:29:04",
+  "total_repos": 1606,
   "repos": [
     {
       "id": 1466772859,
@@ -448,6 +448,60 @@
       "pushed_at": "2026-11-02T02:05:21Z"
     },
     {
+      "id": 1467736489,
+      "name": "clipy",
+      "full_name": "clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "html_url": "https://github.com/clipy-recorder/clipy",
+      "homepage": "https://clipy.online",
+      "stars": 575,
+      "forks": 2686,
+      "language": "Rust",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "arec",
+        "claude-code",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "windows"
+      ],
+      "created_at": "2026-11-22T16:08:49Z",
+      "updated_at": "2026-11-28T22:47:29Z",
+      "pushed_at": "2026-11-28T20:49:42Z"
+    },
+    {
+      "id": 1471546451,
+      "name": "inkworks-skill",
+      "full_name": "Moh4696/inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "html_url": "https://github.com/Moh4696/inkworks-skill",
+      "homepage": "https://x.com/exploraX_",
+      "stars": 573,
+      "forks": 56,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "claude-code",
+        "education",
+        "explainer",
+        "threejs"
+      ],
+      "created_at": "2026-11-25T09:26:33Z",
+      "updated_at": "2026-11-28T23:29:02Z",
+      "pushed_at": "2026-11-25T13:53:35Z"
+    },
+    {
       "id": 1422783076,
       "name": "web-ocean",
       "full_name": "Noniv/web-ocean",
@@ -523,21 +577,6 @@
       "pushed_at": "2026-10-17T09:46:44Z"
     },
     {
-      "id": 1473230635,
-      "name": "focus-clock",
-      "full_name": "0x1A6C1A9Y/focus-clock",
-      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
-      "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
-      "homepage": null,
-      "stars": 562,
-      "forks": 3,
-      "language": "HTML",
-      "topics": [],
-      "created_at": "2026-11-26T13:54:20Z",
-      "updated_at": "2026-11-28T06:42:16Z",
-      "pushed_at": "2026-11-26T13:57:06Z"
-    },
-    {
       "id": 1431986839,
       "name": "bama",
       "full_name": "daveebbelaar/bama",
@@ -569,6 +608,21 @@
       "pushed_at": "2026-10-27T06:51:15Z"
     },
     {
+      "id": 1473230635,
+      "name": "focus-clock",
+      "full_name": "0x1A6C1A9Y/focus-clock",
+      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
+      "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
+      "homepage": null,
+      "stars": 561,
+      "forks": 3,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-11-26T13:54:20Z",
+      "updated_at": "2026-11-28T17:11:45Z",
+      "pushed_at": "2026-11-26T13:57:06Z"
+    },
+    {
       "id": 1434335249,
       "name": "deepopen-3d-webs",
       "full_name": "deepopen-com/deepopen-3d-webs",
@@ -586,28 +640,6 @@
       "created_at": "2026-10-26T12:13:47Z",
       "updated_at": "2026-10-30T04:56:35Z",
       "pushed_at": "2026-10-27T06:48:29Z"
-    },
-    {
-      "id": 1471546451,
-      "name": "inkworks-skill",
-      "full_name": "Moh4696/inkworks-skill",
-      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-      "html_url": "https://github.com/Moh4696/inkworks-skill",
-      "homepage": "https://x.com/exploraX_",
-      "stars": 560,
-      "forks": 56,
-      "language": "JavaScript",
-      "topics": [
-        "3d",
-        "agent-skills",
-        "claude-code",
-        "education",
-        "explainer",
-        "threejs"
-      ],
-      "created_at": "2026-11-25T09:26:33Z",
-      "updated_at": "2026-11-28T16:35:19Z",
-      "pushed_at": "2026-11-25T13:53:35Z"
     },
     {
       "id": 1444637805,
@@ -872,6 +904,36 @@
       "created_at": "2026-10-08T16:38:51Z",
       "updated_at": "2026-10-09T17:41:39Z",
       "pushed_at": "2026-10-08T17:19:51Z"
+    },
+    {
+      "id": 1473445698,
+      "name": "tdl-next",
+      "full_name": "beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "html_url": "https://github.com/beautifulrem/tdl-next",
+      "homepage": "https://www.npmjs.com/package/tdl-next",
+      "stars": 529,
+      "forks": 20,
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "downloader",
+        "file-transfer",
+        "mtproto",
+        "ratatui",
+        "resumable-download",
+        "rust",
+        "tdl",
+        "telegram",
+        "telegram-downloader",
+        "telegram-export",
+        "telegram-uploader",
+        "tui",
+        "uploader"
+      ],
+      "created_at": "2026-11-26T17:00:03Z",
+      "updated_at": "2026-11-28T23:27:10Z",
+      "pushed_at": "2026-11-28T21:47:18Z"
     },
     {
       "id": 1408082051,
@@ -1379,38 +1441,6 @@
       "created_at": "2026-10-06T22:55:13Z",
       "updated_at": "2026-10-12T03:07:34Z",
       "pushed_at": "2026-10-12T01:15:52Z"
-    },
-    {
-      "id": 1467736489,
-      "name": "clipy",
-      "full_name": "clipy-recorder/clipy",
-      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "html_url": "https://github.com/clipy-recorder/clipy",
-      "homepage": "https://clipy.online",
-      "stars": 486,
-      "forks": 2390,
-      "language": "Rust",
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "arec",
-        "claude-code",
-        "codex",
-        "cursor",
-        "local-first",
-        "macos",
-        "privacy",
-        "rust",
-        "screen-recorder",
-        "screen-recording",
-        "tauri",
-        "transcription",
-        "typescript",
-        "windows"
-      ],
-      "created_at": "2026-11-22T16:08:49Z",
-      "updated_at": "2026-11-28T16:41:18Z",
-      "pushed_at": "2026-11-28T15:44:52Z"
     },
     {
       "id": 1462968997,
@@ -2095,6 +2125,42 @@
       "pushed_at": "2026-11-10T10:44:01Z"
     },
     {
+      "id": 1471379034,
+      "name": "rea-games",
+      "full_name": "erkamyaman/rea-games",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "html_url": "https://github.com/erkamyaman/rea-games",
+      "homepage": "https://erkamyaman.github.io/rea-games",
+      "stars": 480,
+      "forks": 105,
+      "language": "JavaScript",
+      "topics": [
+        "2048",
+        "agent-skills",
+        "bevy",
+        "canvas",
+        "claude-code",
+        "clean-room",
+        "codex",
+        "deterministic",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "html5-game",
+        "javascript",
+        "rea",
+        "replay",
+        "reverse-engineering",
+        "rust",
+        "testing"
+      ],
+      "created_at": "2026-11-25T06:44:20Z",
+      "updated_at": "2026-11-28T22:28:08Z",
+      "pushed_at": "2026-11-28T21:29:58Z"
+    },
+    {
       "id": 1448736961,
       "name": "delta-executor-toolkit",
       "full_name": "tss878/delta-executor-toolkit",
@@ -2372,42 +2438,6 @@
       "pushed_at": "2026-11-19T11:54:58Z"
     },
     {
-      "id": 1471379034,
-      "name": "rea-games",
-      "full_name": "erkamyaman/rea-games",
-      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-      "html_url": "https://github.com/erkamyaman/rea-games",
-      "homepage": "https://erkamyaman.github.io/rea-games",
-      "stars": 462,
-      "forks": 104,
-      "language": "JavaScript",
-      "topics": [
-        "2048",
-        "agent-skills",
-        "bevy",
-        "canvas",
-        "claude-code",
-        "clean-room",
-        "codex",
-        "deterministic",
-        "game",
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "godot",
-        "html5-game",
-        "javascript",
-        "rea",
-        "replay",
-        "reverse-engineering",
-        "rust",
-        "testing"
-      ],
-      "created_at": "2026-11-25T06:44:20Z",
-      "updated_at": "2026-11-28T16:25:15Z",
-      "pushed_at": "2026-11-28T15:37:17Z"
-    },
-    {
       "id": 1423410732,
       "name": "a7c2-fl23-research",
       "full_name": "QAQLeonard/a7c2-fl23-research",
@@ -2630,6 +2660,32 @@
       "pushed_at": "2026-10-18T06:48:08Z"
     },
     {
+      "id": 1468977659,
+      "name": "shrink-anything",
+      "full_name": "EL4CTEO/shrink-anything",
+      "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+      "html_url": "https://github.com/EL4CTEO/shrink-anything",
+      "homepage": null,
+      "stars": 428,
+      "forks": 22,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "bundle-size",
+        "claude-code",
+        "cli",
+        "code-cleanup",
+        "dead-code",
+        "mcp",
+        "refactoring",
+        "rust",
+        "unused-dependencies"
+      ],
+      "created_at": "2026-11-23T15:55:48Z",
+      "updated_at": "2026-11-28T21:20:46Z",
+      "pushed_at": "2026-11-27T16:23:41Z"
+    },
+    {
       "id": 1425938162,
       "name": "ai-jailbreaks",
       "full_name": "AndreSzymanski15/ai-jailbreaks",
@@ -2760,32 +2816,6 @@
       "created_at": "2026-11-21T16:19:17Z",
       "updated_at": "2026-11-23T06:38:17Z",
       "pushed_at": "2026-11-21T16:24:27Z"
-    },
-    {
-      "id": 1468977659,
-      "name": "shrink-anything",
-      "full_name": "EL4CTEO/shrink-anything",
-      "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
-      "html_url": "https://github.com/EL4CTEO/shrink-anything",
-      "homepage": null,
-      "stars": 422,
-      "forks": 21,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "bundle-size",
-        "claude-code",
-        "cli",
-        "code-cleanup",
-        "dead-code",
-        "mcp",
-        "refactoring",
-        "rust",
-        "unused-dependencies"
-      ],
-      "created_at": "2026-11-23T15:55:48Z",
-      "updated_at": "2026-11-28T15:54:49Z",
-      "pushed_at": "2026-11-27T16:23:41Z"
     },
     {
       "id": 1448640918,
@@ -12819,6 +12849,28 @@
       "pushed_at": "2026-11-25T11:47:54Z"
     },
     {
+      "id": 1472959361,
+      "name": "ui-moments",
+      "full_name": "guanmo-ai/ui-moments",
+      "description": "A hands-on gallery of interactive UI and motion",
+      "html_url": "https://github.com/guanmo-ai/ui-moments",
+      "homepage": "https://guanmo-ai.github.io/ui-moments/",
+      "stars": 235,
+      "forks": 33,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "design",
+        "gallery",
+        "micro-interactions",
+        "motion",
+        "ui"
+      ],
+      "created_at": "2026-11-26T09:44:40Z",
+      "updated_at": "2026-11-28T20:58:49Z",
+      "pushed_at": "2026-11-28T07:20:00Z"
+    },
+    {
       "id": 1428345942,
       "name": "haloflux",
       "full_name": "Ryder191/haloflux",
@@ -12991,7 +13043,7 @@
       "homepage": null,
       "stars": 231,
       "forks": 15,
-      "language": "Go",
+      "language": "HTML",
       "topics": [
         "fluxus",
         "fluxus-executor",
@@ -13000,8 +13052,8 @@
         "roblox-executor"
       ],
       "created_at": "2026-11-28T00:57:06Z",
-      "updated_at": "2026-11-28T06:27:17Z",
-      "pushed_at": "2026-11-28T04:56:42Z"
+      "updated_at": "2026-11-28T21:57:45Z",
+      "pushed_at": "2026-11-28T21:14:24Z"
     },
     {
       "id": 1445372499,
@@ -13170,28 +13222,6 @@
       "created_at": "2026-11-24T11:41:41Z",
       "updated_at": "2026-11-26T18:19:51Z",
       "pushed_at": "2026-11-25T11:41:41Z"
-    },
-    {
-      "id": 1472959361,
-      "name": "ui-moments",
-      "full_name": "guanmo-ai/ui-moments",
-      "description": "A hands-on gallery of interactive UI and motion",
-      "html_url": "https://github.com/guanmo-ai/ui-moments",
-      "homepage": "https://guanmo-ai.github.io/ui-moments/",
-      "stars": 225,
-      "forks": 33,
-      "language": "JavaScript",
-      "topics": [
-        "animation",
-        "design",
-        "gallery",
-        "micro-interactions",
-        "motion",
-        "ui"
-      ],
-      "created_at": "2026-11-26T09:44:40Z",
-      "updated_at": "2026-11-28T16:43:05Z",
-      "pushed_at": "2026-11-28T07:20:00Z"
     },
     {
       "id": 1467888924,
@@ -13497,7 +13527,7 @@
       "description": "Pump.fun Volume Bot — Pump.fun Volume Bot Portable & Windows Setup",
       "html_url": "https://github.com/deborahpolyakov49/pump-fun-volume-bot-cli-suite",
       "homepage": null,
-      "stars": 220,
+      "stars": 219,
       "forks": 11,
       "language": "Go",
       "topics": [
@@ -13508,7 +13538,7 @@
         "windows-11"
       ],
       "created_at": "2026-11-28T02:18:03Z",
-      "updated_at": "2026-11-28T06:47:44Z",
+      "updated_at": "2026-11-28T20:58:04Z",
       "pushed_at": "2026-11-28T04:54:33Z"
     },
     {
@@ -13518,7 +13548,7 @@
       "description": "Pump.fun Bundler Bot — Pump.fun Bundler Bot Portable & Windows Setup",
       "html_url": "https://github.com/DawidDiaz99/pump-fun-bundler-bot-cli-suite",
       "homepage": null,
-      "stars": 220,
+      "stars": 219,
       "forks": 11,
       "language": "Go",
       "topics": [
@@ -13529,7 +13559,7 @@
         "windows-11"
       ],
       "created_at": "2026-11-28T02:18:03Z",
-      "updated_at": "2026-11-28T06:47:44Z",
+      "updated_at": "2026-11-28T20:58:04Z",
       "pushed_at": "2026-11-28T04:54:31Z"
     },
     {
@@ -13571,7 +13601,7 @@
       "description": "Open WebUI — Open WebUI Portable & Windows Setup",
       "html_url": "https://github.com/tCardoso8070/open-webui-pro-patcher-installer",
       "homepage": null,
-      "stars": 219,
+      "stars": 218,
       "forks": 4,
       "language": "Go",
       "topics": [
@@ -13582,7 +13612,7 @@
         "windows-11"
       ],
       "created_at": "2026-11-28T00:28:49Z",
-      "updated_at": "2026-11-28T06:47:15Z",
+      "updated_at": "2026-11-28T20:57:34Z",
       "pushed_at": "2026-11-28T04:53:47Z"
     },
     {
@@ -13592,7 +13622,7 @@
       "description": "Text Generation WebUI (Oobabooga) — Text Generation WebUI (Oobabooga) Portable & Windows Setup",
       "html_url": "https://github.com/CarolynWeiss18645/text-generation-webui-oobabooga-desktop-suite",
       "homepage": null,
-      "stars": 218,
+      "stars": 217,
       "forks": 5,
       "language": "Go",
       "topics": [
@@ -13603,7 +13633,7 @@
         "windows-11"
       ],
       "created_at": "2026-11-28T02:17:32Z",
-      "updated_at": "2026-11-28T06:47:24Z",
+      "updated_at": "2026-11-28T20:57:53Z",
       "pushed_at": "2026-11-28T04:53:43Z"
     },
     {
@@ -13692,7 +13722,7 @@
       "description": "Talon debloat suite, desktop side. Windows cleanup tooling, personal use.",
       "html_url": "https://github.com/Christos591/talon-debloater-desktop-suite",
       "homepage": null,
-      "stars": 215,
+      "stars": 214,
       "forks": 7,
       "language": "Go",
       "topics": [
@@ -13703,7 +13733,7 @@
         "windows-11"
       ],
       "created_at": "2026-11-28T02:17:49Z",
-      "updated_at": "2026-11-28T08:45:32Z",
+      "updated_at": "2026-11-28T20:58:00Z",
       "pushed_at": "2026-11-28T04:54:11Z"
     },
     {
@@ -13786,7 +13816,7 @@
       ],
       "created_at": "2026-11-26T22:43:34Z",
       "updated_at": "2026-11-28T15:41:18Z",
-      "pushed_at": "2026-11-28T14:54:38Z"
+      "pushed_at": "2026-11-28T21:59:43Z"
     },
     {
       "id": 1473705681,
@@ -13821,7 +13851,7 @@
       ],
       "created_at": "2026-11-26T21:50:36Z",
       "updated_at": "2026-11-28T15:41:48Z",
-      "pushed_at": "2026-11-28T13:55:30Z"
+      "pushed_at": "2026-11-28T21:36:01Z"
     },
     {
       "id": 1473825503,
@@ -13836,7 +13866,7 @@
       "topics": [],
       "created_at": "2026-11-27T00:55:54Z",
       "updated_at": "2026-11-28T15:42:56Z",
-      "pushed_at": "2026-11-28T11:23:27Z"
+      "pushed_at": "2026-11-28T19:34:28Z"
     },
     {
       "id": 1473662941,
@@ -13870,7 +13900,7 @@
       ],
       "created_at": "2026-11-26T20:53:38Z",
       "updated_at": "2026-11-28T15:42:11Z",
-      "pushed_at": "2026-11-28T13:56:26Z"
+      "pushed_at": "2026-11-28T21:37:07Z"
     },
     {
       "id": 1473832824,
@@ -13901,7 +13931,7 @@
       ],
       "created_at": "2026-11-27T01:07:22Z",
       "updated_at": "2026-11-28T15:42:29Z",
-      "pushed_at": "2026-11-28T11:34:40Z"
+      "pushed_at": "2026-11-28T19:52:28Z"
     },
     {
       "id": 1448545486,
@@ -13968,7 +13998,7 @@
       ],
       "created_at": "2026-11-26T20:51:06Z",
       "updated_at": "2026-11-28T15:37:36Z",
-      "pushed_at": "2026-11-28T15:42:06Z"
+      "pushed_at": "2026-11-28T22:40:17Z"
     },
     {
       "id": 1473737275,
@@ -13995,7 +14025,7 @@
       ],
       "created_at": "2026-11-26T22:34:46Z",
       "updated_at": "2026-11-28T15:35:23Z",
-      "pushed_at": "2026-11-28T14:49:00Z"
+      "pushed_at": "2026-11-28T21:58:36Z"
     },
     {
       "id": 1473742344,
@@ -14023,7 +14053,7 @@
       ],
       "created_at": "2026-11-26T22:42:34Z",
       "updated_at": "2026-11-28T15:39:42Z",
-      "pushed_at": "2026-11-28T16:04:21Z"
+      "pushed_at": "2026-11-28T22:42:46Z"
     },
     {
       "id": 1473614008,
@@ -14045,7 +14075,7 @@
       ],
       "created_at": "2026-11-26T19:55:07Z",
       "updated_at": "2026-11-28T15:38:49Z",
-      "pushed_at": "2026-11-28T16:34:24Z"
+      "pushed_at": "2026-11-28T23:27:35Z"
     },
     {
       "id": 1473788266,
@@ -14081,7 +14111,7 @@
       ],
       "created_at": "2026-11-26T23:56:36Z",
       "updated_at": "2026-11-28T15:40:50Z",
-      "pushed_at": "2026-11-28T10:09:02Z"
+      "pushed_at": "2026-11-28T18:48:25Z"
     },
     {
       "id": 1473749432,
@@ -14096,7 +14126,41 @@
       "topics": [],
       "created_at": "2026-11-26T22:53:05Z",
       "updated_at": "2026-11-28T15:42:40Z",
-      "pushed_at": "2026-11-28T15:56:57Z"
+      "pushed_at": "2026-11-28T22:24:00Z"
+    },
+    {
+      "id": 1473745873,
+      "name": "noid-privacy-hardening-tool",
+      "full_name": "kolline17-cell/noid-privacy-hardening-tool",
+      "description": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
+      "html_url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
+      "homepage": null,
+      "stars": 213,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "attack-surface-reduction",
+        "cybersecurity",
+        "hardening",
+        "microsoft-defender",
+        "privacy",
+        "privacy-tools",
+        "security",
+        "security-baseline",
+        "system-hardening",
+        "telemetry-blocker",
+        "windows-11",
+        "windows-11-26h2",
+        "windows-hardening",
+        "windows-privacy",
+        "windows-privacy-tool",
+        "windows-security",
+        "windows-security-tool",
+        "windows-tools"
+      ],
+      "created_at": "2026-11-26T22:47:53Z",
+      "updated_at": "2026-11-28T16:54:12Z",
+      "pushed_at": "2026-11-28T22:34:00Z"
     },
     {
       "id": 1413253552,
@@ -14145,7 +14209,7 @@
       ],
       "created_at": "2026-11-26T23:26:37Z",
       "updated_at": "2026-11-28T15:42:00Z",
-      "pushed_at": "2026-11-28T09:12:18Z"
+      "pushed_at": "2026-11-28T23:12:40Z"
     },
     {
       "id": 1473830380,
@@ -14163,7 +14227,7 @@
       ],
       "created_at": "2026-11-27T01:03:37Z",
       "updated_at": "2026-11-28T15:38:33Z",
-      "pushed_at": "2026-11-28T11:15:56Z"
+      "pushed_at": "2026-11-28T19:27:55Z"
     },
     {
       "id": 1473732883,
@@ -14198,7 +14262,7 @@
       ],
       "created_at": "2026-11-26T22:28:16Z",
       "updated_at": "2026-11-28T15:41:39Z",
-      "pushed_at": "2026-11-28T14:46:23Z"
+      "pushed_at": "2026-11-28T21:57:23Z"
     },
     {
       "id": 1473688272,
@@ -14231,7 +14295,7 @@
       ],
       "created_at": "2026-11-26T21:26:40Z",
       "updated_at": "2026-11-28T15:43:01Z",
-      "pushed_at": "2026-11-28T13:58:11Z"
+      "pushed_at": "2026-11-28T21:39:32Z"
     },
     {
       "id": 1473785280,
@@ -14267,7 +14331,7 @@
       ],
       "created_at": "2026-11-26T23:51:37Z",
       "updated_at": "2026-11-28T15:42:00Z",
-      "pushed_at": "2026-11-28T09:59:24Z"
+      "pushed_at": "2026-11-28T18:10:08Z"
     },
     {
       "id": 1473791969,
@@ -14284,7 +14348,7 @@
       ],
       "created_at": "2026-11-27T00:02:41Z",
       "updated_at": "2026-11-28T15:41:36Z",
-      "pushed_at": "2026-11-28T10:59:55Z"
+      "pushed_at": "2026-11-28T18:41:48Z"
     },
     {
       "id": 1473707045,
@@ -14314,7 +14378,7 @@
       ],
       "created_at": "2026-11-26T21:52:25Z",
       "updated_at": "2026-11-28T15:42:21Z",
-      "pushed_at": "2026-11-28T13:50:20Z"
+      "pushed_at": "2026-11-28T21:29:51Z"
     },
     {
       "id": 1473833289,
@@ -14344,7 +14408,7 @@
       ],
       "created_at": "2026-11-27T01:08:05Z",
       "updated_at": "2026-11-28T15:42:57Z",
-      "pushed_at": "2026-11-28T11:19:17Z"
+      "pushed_at": "2026-11-28T19:29:49Z"
     },
     {
       "id": 1473704803,
@@ -14397,6 +14461,65 @@
       "created_at": "2026-11-26T23:30:41Z",
       "updated_at": "2026-11-28T15:40:35Z",
       "pushed_at": "2026-11-28T09:47:21Z"
+    },
+    {
+      "id": 1473646634,
+      "name": "bdo-wardrobe-viewer",
+      "full_name": "3299085h-eng/bdo-wardrobe-viewer",
+      "description": "Gallery-first outfit viewer for Black Desert Online with 4,343 outfits and 32 classes",
+      "html_url": "https://github.com/3299085h-eng/bdo-wardrobe-viewer",
+      "homepage": null,
+      "stars": 212,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "blackdesert",
+        "blackdeserttool",
+        "crafting",
+        "fan-project",
+        "meta-injector",
+        "outfit-viewer",
+        "vanilla-javascript",
+        "webview2"
+      ],
+      "created_at": "2026-11-26T20:33:47Z",
+      "updated_at": "2026-11-28T20:10:27Z",
+      "pushed_at": "2026-11-28T22:06:19Z"
+    },
+    {
+      "id": 1473607997,
+      "name": "ai-nsfw-art-generator",
+      "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
+      "description": "AI NSFW Art Generator: Craft Custom Adult Artwork with Prompt Styles and Visual Workflows",
+      "html_url": "https://github.com/zsedrtgyhjn/ai-nsfw-art-generator",
+      "homepage": null,
+      "stars": 212,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "adult-api",
+        "ai-chat-review",
+        "ai-futanari-generator",
+        "ai-generator-tools",
+        "ai-roleplay",
+        "free-ai-software",
+        "free-video-generator",
+        "glm-api",
+        "henta",
+        "nomi-ai",
+        "nsfw-character-api",
+        "nsfw-video-api",
+        "nudity",
+        "rule34xxx",
+        "sex",
+        "spicyapi",
+        "uncensored-ai-image-video-generator",
+        "uncensored-ai-model",
+        "uncensored-model"
+      ],
+      "created_at": "2026-11-26T19:48:18Z",
+      "updated_at": "2026-11-28T22:18:58Z",
+      "pushed_at": "2026-11-28T20:43:15Z"
     },
     {
       "id": 1458202799,
@@ -14459,7 +14582,7 @@
       ],
       "created_at": "2026-11-26T19:50:07Z",
       "updated_at": "2026-11-28T15:39:16Z",
-      "pushed_at": "2026-11-28T12:42:39Z"
+      "pushed_at": "2026-11-28T20:45:24Z"
     },
     {
       "id": 1473648151,
@@ -14483,7 +14606,7 @@
       ],
       "created_at": "2026-11-26T20:35:43Z",
       "updated_at": "2026-11-28T15:41:00Z",
-      "pushed_at": "2026-11-28T13:59:15Z"
+      "pushed_at": "2026-11-28T21:40:24Z"
     },
     {
       "id": 1473685278,
@@ -14515,31 +14638,7 @@
       ],
       "created_at": "2026-11-26T21:22:40Z",
       "updated_at": "2026-11-28T15:36:50Z",
-      "pushed_at": "2026-11-28T13:46:28Z"
-    },
-    {
-      "id": 1473646634,
-      "name": "bdo-wardrobe-viewer",
-      "full_name": "3299085h-eng/bdo-wardrobe-viewer",
-      "description": "Gallery-first outfit viewer for Black Desert Online with 4,343 outfits and 32 classes",
-      "html_url": "https://github.com/3299085h-eng/bdo-wardrobe-viewer",
-      "homepage": null,
-      "stars": 211,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [
-        "blackdesert",
-        "blackdeserttool",
-        "crafting",
-        "fan-project",
-        "meta-injector",
-        "outfit-viewer",
-        "vanilla-javascript",
-        "webview2"
-      ],
-      "created_at": "2026-11-26T20:33:47Z",
-      "updated_at": "2026-11-28T15:41:47Z",
-      "pushed_at": "2026-11-28T14:02:12Z"
+      "pushed_at": "2026-11-28T21:28:03Z"
     },
     {
       "id": 1423658114,
@@ -14659,41 +14758,6 @@
       "pushed_at": "2026-11-03T13:18:08Z"
     },
     {
-      "id": 1473607997,
-      "name": "ai-nsfw-art-generator",
-      "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
-      "description": "AI NSFW Art Generator: Craft Custom Adult Artwork with Prompt Styles and Visual Workflows",
-      "html_url": "https://github.com/zsedrtgyhjn/ai-nsfw-art-generator",
-      "homepage": null,
-      "stars": 210,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [
-        "adult-api",
-        "ai-chat-review",
-        "ai-futanari-generator",
-        "ai-generator-tools",
-        "ai-roleplay",
-        "free-ai-software",
-        "free-video-generator",
-        "glm-api",
-        "henta",
-        "nomi-ai",
-        "nsfw-character-api",
-        "nsfw-video-api",
-        "nudity",
-        "rule34xxx",
-        "sex",
-        "spicyapi",
-        "uncensored-ai-image-video-generator",
-        "uncensored-ai-model",
-        "uncensored-model"
-      ],
-      "created_at": "2026-11-26T19:48:18Z",
-      "updated_at": "2026-11-28T15:31:36Z",
-      "pushed_at": "2026-11-28T12:39:26Z"
-    },
-    {
       "id": 1473604483,
       "name": "adulthideout-kodi-addon",
       "full_name": "HARIMUKIL-coder/adulthideout-kodi-addon",
@@ -14714,7 +14778,7 @@
       ],
       "created_at": "2026-11-26T19:44:22Z",
       "updated_at": "2026-11-28T15:41:25Z",
-      "pushed_at": "2026-11-28T12:42:31Z"
+      "pushed_at": "2026-11-28T20:44:51Z"
     },
     {
       "id": 1473779246,
@@ -14738,7 +14802,7 @@
       ],
       "created_at": "2026-11-26T23:41:32Z",
       "updated_at": "2026-11-28T15:29:26Z",
-      "pushed_at": "2026-11-28T10:03:15Z"
+      "pushed_at": "2026-11-28T18:45:11Z"
     },
     {
       "id": 1473713990,
@@ -14768,7 +14832,7 @@
       ],
       "created_at": "2026-11-26T22:02:03Z",
       "updated_at": "2026-11-28T15:33:55Z",
-      "pushed_at": "2026-11-28T09:11:39Z"
+      "pushed_at": "2026-11-28T22:43:07Z"
     },
     {
       "id": 1473610345,
@@ -14794,7 +14858,7 @@
       ],
       "created_at": "2026-11-26T19:50:56Z",
       "updated_at": "2026-11-28T15:37:47Z",
-      "pushed_at": "2026-11-28T12:48:36Z"
+      "pushed_at": "2026-11-28T20:49:12Z"
     },
     {
       "id": 1473749252,
@@ -14825,7 +14889,7 @@
       ],
       "created_at": "2026-11-26T22:52:51Z",
       "updated_at": "2026-11-28T15:38:26Z",
-      "pushed_at": "2026-11-28T16:41:22Z"
+      "pushed_at": "2026-11-28T22:38:14Z"
     },
     {
       "id": 1473751660,
@@ -14846,7 +14910,7 @@
       ],
       "created_at": "2026-11-26T22:56:29Z",
       "updated_at": "2026-11-28T15:38:41Z",
-      "pushed_at": "2026-11-28T16:07:25Z"
+      "pushed_at": "2026-11-28T22:42:49Z"
     },
     {
       "id": 1473744090,
@@ -14882,7 +14946,7 @@
       ],
       "created_at": "2026-11-26T22:45:13Z",
       "updated_at": "2026-11-28T15:40:41Z",
-      "pushed_at": "2026-11-28T15:59:17Z"
+      "pushed_at": "2026-11-28T22:27:50Z"
     },
     {
       "id": 1458203239,
@@ -17019,7 +17083,7 @@
       "description": "TCG Card Shop Simulator Cheat — TCG Card Shop Simulator Cheats, Trainer & Mod Menu",
       "html_url": "https://github.com/brendamenon6954/tcg-card-shop-simulator-pc-mod-menu",
       "homepage": null,
-      "stars": 196,
+      "stars": 195,
       "forks": 5,
       "language": "Go",
       "topics": [
@@ -17030,7 +17094,7 @@
         "tcg-card-shop-simulator-trainer"
       ],
       "created_at": "2026-11-28T02:17:32Z",
-      "updated_at": "2026-11-28T06:47:33Z",
+      "updated_at": "2026-11-28T20:57:53Z",
       "pushed_at": "2026-11-28T04:52:59Z"
     },
     {
@@ -17704,6 +17768,33 @@
       "pushed_at": "2026-11-14T07:25:16Z"
     },
     {
+      "id": 1471807449,
+      "name": "Keshin2D",
+      "full_name": "rotejin/Keshin2D",
+      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
+      "html_url": "https://github.com/rotejin/Keshin2D",
+      "homepage": "https://rotejin.github.io/Keshin2D/",
+      "stars": 187,
+      "forks": 12,
+      "language": "Python",
+      "topics": [
+        "avatar",
+        "character",
+        "codex",
+        "face-tracking",
+        "image-generation",
+        "lip-sync",
+        "mediapipe",
+        "obs",
+        "pngtuber",
+        "vtuber",
+        "webgl2"
+      ],
+      "created_at": "2026-11-25T13:19:07Z",
+      "updated_at": "2026-11-28T18:35:00Z",
+      "pushed_at": "2026-11-28T10:49:52Z"
+    },
+    {
       "id": 1417980343,
       "name": "ComfyArt",
       "full_name": "jtydhr88/ComfyArt",
@@ -17725,7 +17816,7 @@
       "description": "Temu3 Code (temu3code.com) — Independent 18-language public-record archive, Tmail inbox, original X receipts, and 61-meme arsenal auditing pingdotgg/t3code & @theo.",
       "html_url": "https://github.com/realchendahuang/temu3code",
       "homepage": "https://temu3code.com",
-      "stars": 185,
+      "stars": 186,
       "forks": 11,
       "language": "TypeScript",
       "topics": [
@@ -17739,8 +17830,8 @@
         "telemetry"
       ],
       "created_at": "2026-11-25T05:57:29Z",
-      "updated_at": "2026-11-28T16:18:30Z",
-      "pushed_at": "2026-11-28T16:08:18Z"
+      "updated_at": "2026-11-28T17:38:51Z",
+      "pushed_at": "2026-11-28T22:14:52Z"
     },
     {
       "id": 1419705266,
@@ -17756,33 +17847,6 @@
       "created_at": "2026-10-14T19:06:12Z",
       "updated_at": "2026-10-20T20:45:59Z",
       "pushed_at": "2026-10-14T19:16:10Z"
-    },
-    {
-      "id": 1471807449,
-      "name": "Keshin2D",
-      "full_name": "rotejin/Keshin2D",
-      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
-      "html_url": "https://github.com/rotejin/Keshin2D",
-      "homepage": "https://rotejin.github.io/Keshin2D/",
-      "stars": 184,
-      "forks": 11,
-      "language": "Python",
-      "topics": [
-        "avatar",
-        "character",
-        "codex",
-        "face-tracking",
-        "image-generation",
-        "lip-sync",
-        "mediapipe",
-        "obs",
-        "pngtuber",
-        "vtuber",
-        "webgl2"
-      ],
-      "created_at": "2026-11-25T13:19:07Z",
-      "updated_at": "2026-11-28T15:48:52Z",
-      "pushed_at": "2026-11-28T10:49:52Z"
     },
     {
       "id": 1387387974,
@@ -18688,6 +18752,21 @@
       "pushed_at": "2026-11-28T04:54:50Z"
     },
     {
+      "id": 1474333118,
+      "name": "victory-sley-fork",
+      "full_name": "Spaghetih/victory-sley-fork",
+      "description": "VIctory fork for NVIDIA PC FSR 3.1 upscaler, card-side buffer compares, borderless full screen, live ambient light tuning.",
+      "html_url": "https://github.com/Spaghetih/victory-sley-fork",
+      "homepage": null,
+      "stars": 168,
+      "forks": 20,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-11-27T11:12:39Z",
+      "updated_at": "2026-11-28T17:56:16Z",
+      "pushed_at": "2026-11-28T10:40:54Z"
+    },
+    {
       "id": 1379117882,
       "name": "ai-manager",
       "full_name": "OnlistTeam/ai-manager",
@@ -18740,21 +18819,6 @@
       "created_at": "2026-11-16T15:45:24Z",
       "updated_at": "2026-11-17T19:13:48Z",
       "pushed_at": "2026-11-16T15:45:55Z"
-    },
-    {
-      "id": 1474333118,
-      "name": "victory-sley-fork",
-      "full_name": "Spaghetih/victory-sley-fork",
-      "description": "VIctory fork for NVIDIA PC FSR 3.1 upscaler, card-side buffer compares, borderless full screen, live ambient light tuning.",
-      "html_url": "https://github.com/Spaghetih/victory-sley-fork",
-      "homepage": null,
-      "stars": 167,
-      "forks": 20,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-11-27T11:12:39Z",
-      "updated_at": "2026-11-28T11:14:53Z",
-      "pushed_at": "2026-11-28T10:40:54Z"
     },
     {
       "id": 1440797906,
@@ -20862,6 +20926,21 @@
       "pushed_at": "2026-11-28T04:55:05Z"
     },
     {
+      "id": 1473012545,
+      "name": "Vanity-Generator",
+      "full_name": "antostanislav/Vanity-Generator",
+      "description": "vanity generator, btc vanity, eth vanity,  open-source bitcoin vanity address generator, all currencies vanity, vanity generation, A vanity address generator supporting over 100 cryptocurrencies, hijack clipboard, Vanity address generator,",
+      "html_url": "https://github.com/antostanislav/Vanity-Generator",
+      "homepage": null,
+      "stars": 148,
+      "forks": 141,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-26T10:34:21Z",
+      "updated_at": "2026-11-28T20:50:18Z",
+      "pushed_at": "2026-11-27T00:48:56Z"
+    },
+    {
       "id": 1462067097,
       "name": "adobe-firefly-image-generator",
       "full_name": "cc4w/adobe-firefly-image-generator",
@@ -21529,21 +21608,6 @@
       "created_at": "2026-11-21T19:47:13Z",
       "updated_at": "2026-11-22T01:57:53Z",
       "pushed_at": "2026-11-21T19:48:08Z"
-    },
-    {
-      "id": 1473012545,
-      "name": "Vanity-Generator",
-      "full_name": "antostanislav/Vanity-Generator",
-      "description": "vanity generator, btc vanity, eth vanity,  open-source bitcoin vanity address generator, all currencies vanity, vanity generation, A vanity address generator supporting over 100 cryptocurrencies, hijack clipboard, Vanity address generator,",
-      "html_url": "https://github.com/antostanislav/Vanity-Generator",
-      "homepage": null,
-      "stars": 145,
-      "forks": 137,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-26T10:34:21Z",
-      "updated_at": "2026-11-28T15:46:25Z",
-      "pushed_at": "2026-11-27T00:48:56Z"
     },
     {
       "id": 1410815894,
@@ -23363,27 +23427,6 @@
       "pushed_at": "2026-11-17T05:22:40Z"
     },
     {
-      "id": 1475119393,
-      "name": "meme-sea-script",
-      "full_name": "RaulKelly/meme-sea-script",
-      "description": "Meme Sea Script — Meme Sea Roblox Script",
-      "html_url": "https://github.com/RaulKelly/meme-sea-script",
-      "homepage": null,
-      "stars": 120,
-      "forks": 29,
-      "language": "Go",
-      "topics": [
-        "meme-sea",
-        "meme-sea-roblox-script",
-        "meme-sea-script",
-        "roblox",
-        "roblox-script"
-      ],
-      "created_at": "2026-11-28T02:46:25Z",
-      "updated_at": "2026-11-28T15:13:44Z",
-      "pushed_at": "2026-11-28T04:50:10Z"
-    },
-    {
       "id": 1417978332,
       "name": "hwid-spoofer-toolkit",
       "full_name": "GladiatorSplit/hwid-spoofer-toolkit",
@@ -23484,6 +23527,27 @@
       "created_at": "2026-11-06T17:23:39Z",
       "updated_at": "2026-11-06T19:11:55Z",
       "pushed_at": "2026-11-06T17:23:45Z"
+    },
+    {
+      "id": 1475119393,
+      "name": "meme-sea-script",
+      "full_name": "RaulKelly/meme-sea-script",
+      "description": "Meme Sea Script — Meme Sea Roblox Script",
+      "html_url": "https://github.com/RaulKelly/meme-sea-script",
+      "homepage": null,
+      "stars": 119,
+      "forks": 28,
+      "language": "Go",
+      "topics": [
+        "meme-sea",
+        "meme-sea-roblox-script",
+        "meme-sea-script",
+        "roblox",
+        "roblox-script"
+      ],
+      "created_at": "2026-11-28T02:46:25Z",
+      "updated_at": "2026-11-28T19:44:46Z",
+      "pushed_at": "2026-11-28T21:14:04Z"
     },
     {
       "id": 1450650682,
