@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/11/30 00:49:23",
-  "total_repos": 1618,
+  "fetched_at": "2026/11/30 07:49:22",
+  "total_repos": 1623,
   "repos": [
     {
       "id": 1466772859,
@@ -651,6 +651,21 @@
       "pushed_at": "2026-11-07T15:58:05Z"
     },
     {
+      "id": 1473230635,
+      "name": "focus-clock",
+      "full_name": "0x1A6C1A9Y/focus-clock",
+      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
+      "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
+      "homepage": null,
+      "stars": 558,
+      "forks": 3,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-11-26T13:54:20Z",
+      "updated_at": "2026-11-29T20:57:56Z",
+      "pushed_at": "2026-11-26T13:57:06Z"
+    },
+    {
       "id": 1443699236,
       "name": "gjgjxweb",
       "full_name": "CzJam/gjgjxweb",
@@ -664,21 +679,6 @@
       "created_at": "2026-11-03T02:00:54Z",
       "updated_at": "2026-11-07T14:31:11Z",
       "pushed_at": "2026-11-07T12:19:22Z"
-    },
-    {
-      "id": 1473230635,
-      "name": "focus-clock",
-      "full_name": "0x1A6C1A9Y/focus-clock",
-      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
-      "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
-      "homepage": null,
-      "stars": 553,
-      "forks": 3,
-      "language": "HTML",
-      "topics": [],
-      "created_at": "2026-11-26T13:54:20Z",
-      "updated_at": "2026-11-29T14:50:27Z",
-      "pushed_at": "2026-11-26T13:57:06Z"
     },
     {
       "id": 1469335791,
@@ -891,6 +891,42 @@
       "pushed_at": "2026-09-20T05:05:16Z"
     },
     {
+      "id": 1471379034,
+      "name": "rea-games",
+      "full_name": "erkamyaman/rea-games",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "html_url": "https://github.com/erkamyaman/rea-games",
+      "homepage": "https://erkamyaman.github.io/rea-games",
+      "stars": 531,
+      "forks": 116,
+      "language": "JavaScript",
+      "topics": [
+        "2048",
+        "agent-skills",
+        "bevy",
+        "canvas",
+        "claude-code",
+        "clean-room",
+        "codex",
+        "deterministic",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "html5-game",
+        "javascript",
+        "rea",
+        "replay",
+        "reverse-engineering",
+        "rust",
+        "testing"
+      ],
+      "created_at": "2026-11-25T06:44:20Z",
+      "updated_at": "2026-11-29T23:34:27Z",
+      "pushed_at": "2026-11-29T09:45:33Z"
+    },
+    {
       "id": 1410661601,
       "name": "CF-Workers-TGProxy",
       "full_name": "ToiCF/CF-Workers-TGProxy",
@@ -1017,42 +1053,6 @@
       "created_at": "2026-11-24T09:36:26Z",
       "updated_at": "2026-11-26T21:01:37Z",
       "pushed_at": "2026-11-26T20:59:03Z"
-    },
-    {
-      "id": 1471379034,
-      "name": "rea-games",
-      "full_name": "erkamyaman/rea-games",
-      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-      "html_url": "https://github.com/erkamyaman/rea-games",
-      "homepage": "https://erkamyaman.github.io/rea-games",
-      "stars": 518,
-      "forks": 116,
-      "language": "JavaScript",
-      "topics": [
-        "2048",
-        "agent-skills",
-        "bevy",
-        "canvas",
-        "claude-code",
-        "clean-room",
-        "codex",
-        "deterministic",
-        "game",
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "godot",
-        "html5-game",
-        "javascript",
-        "rea",
-        "replay",
-        "reverse-engineering",
-        "rust",
-        "testing"
-      ],
-      "created_at": "2026-11-25T06:44:20Z",
-      "updated_at": "2026-11-29T16:39:48Z",
-      "pushed_at": "2026-11-29T09:45:33Z"
     },
     {
       "id": 1455742253,
@@ -2538,8 +2538,8 @@
       "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
       "html_url": "https://github.com/EL4CTEO/shrink-anything",
       "homepage": null,
-      "stars": 437,
-      "forks": 24,
+      "stars": 446,
+      "forks": 25,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -2554,7 +2554,7 @@
         "unused-dependencies"
       ],
       "created_at": "2026-11-23T15:55:48Z",
-      "updated_at": "2026-11-29T15:29:41Z",
+      "updated_at": "2026-11-29T23:04:54Z",
       "pushed_at": "2026-11-27T16:23:41Z"
     },
     {
@@ -8407,6 +8407,21 @@
       "pushed_at": "2026-11-17T20:40:59Z"
     },
     {
+      "id": 1474982055,
+      "name": "VIctory-LITE",
+      "full_name": "vix0e0e/VIctory-LITE",
+      "description": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
+      "html_url": "https://github.com/vix0e0e/VIctory-LITE",
+      "homepage": null,
+      "stars": 328,
+      "forks": 41,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-11-27T22:52:49Z",
+      "updated_at": "2026-11-29T23:44:03Z",
+      "pushed_at": "2026-11-29T06:08:13Z"
+    },
+    {
       "id": 1466910135,
       "name": "task-bar-hero-auto-battler-macro-loot-portable-x64",
       "full_name": "oliverwrightx2091g8/task-bar-hero-auto-battler-macro-loot-portable-x64",
@@ -11503,21 +11518,6 @@
       "pushed_at": "2026-11-25T11:49:45Z"
     },
     {
-      "id": 1474982055,
-      "name": "VIctory-LITE",
-      "full_name": "vix0e0e/VIctory-LITE",
-      "description": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
-      "html_url": "https://github.com/vix0e0e/VIctory-LITE",
-      "homepage": null,
-      "stars": 288,
-      "forks": 37,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-11-27T22:52:49Z",
-      "updated_at": "2026-11-29T16:25:09Z",
-      "pushed_at": "2026-11-29T06:08:13Z"
-    },
-    {
       "id": 1470054226,
       "name": "discord-nitro-classic",
       "full_name": "hugheskartik80/discord-nitro-classic",
@@ -11753,6 +11753,28 @@
       "created_at": "2026-11-24T10:47:08Z",
       "updated_at": "2026-11-27T22:10:22Z",
       "pushed_at": "2026-11-25T11:44:32Z"
+    },
+    {
+      "id": 1472959361,
+      "name": "ui-moments",
+      "full_name": "guanmo-ai/ui-moments",
+      "description": "A hands-on gallery of interactive UI and motion",
+      "html_url": "https://github.com/guanmo-ai/ui-moments",
+      "homepage": "https://guanmo-ai.github.io/ui-moments/",
+      "stars": 280,
+      "forks": 39,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "design",
+        "gallery",
+        "micro-interactions",
+        "motion",
+        "ui"
+      ],
+      "created_at": "2026-11-26T09:44:40Z",
+      "updated_at": "2026-11-29T22:51:52Z",
+      "pushed_at": "2026-11-28T07:20:00Z"
     },
     {
       "id": 1375594818,
@@ -12094,28 +12116,6 @@
       "created_at": "2026-10-19T06:50:54Z",
       "updated_at": "2026-10-25T18:44:52Z",
       "pushed_at": "2026-10-24T03:38:51Z"
-    },
-    {
-      "id": 1472959361,
-      "name": "ui-moments",
-      "full_name": "guanmo-ai/ui-moments",
-      "description": "A hands-on gallery of interactive UI and motion",
-      "html_url": "https://github.com/guanmo-ai/ui-moments",
-      "homepage": "https://guanmo-ai.github.io/ui-moments/",
-      "stars": 267,
-      "forks": 37,
-      "language": "JavaScript",
-      "topics": [
-        "animation",
-        "design",
-        "gallery",
-        "micro-interactions",
-        "motion",
-        "ui"
-      ],
-      "created_at": "2026-11-26T09:44:40Z",
-      "updated_at": "2026-11-29T16:43:55Z",
-      "pushed_at": "2026-11-28T07:20:00Z"
     },
     {
       "id": 1428303251,
@@ -13239,6 +13239,21 @@
       "pushed_at": "2026-11-25T11:41:41Z"
     },
     {
+      "id": 1472874299,
+      "name": "mcp",
+      "full_name": "es-ine/mcp",
+      "description": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
+      "html_url": "https://github.com/es-ine/mcp",
+      "homepage": null,
+      "stars": 225,
+      "forks": 12,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-26T08:25:48Z",
+      "updated_at": "2026-11-29T23:08:13Z",
+      "pushed_at": "2026-11-27T09:42:52Z"
+    },
+    {
       "id": 1467888924,
       "name": "solana-memecoin-pump-fun-volume-booster-cetaven",
       "full_name": "guygamer527/solana-memecoin-pump-fun-volume-booster-cetaven",
@@ -13731,21 +13746,6 @@
       "pushed_at": "2026-10-02T19:26:50Z"
     },
     {
-      "id": 1472874299,
-      "name": "mcp",
-      "full_name": "es-ine/mcp",
-      "description": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
-      "html_url": "https://github.com/es-ine/mcp",
-      "homepage": null,
-      "stars": 215,
-      "forks": 10,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-26T08:25:48Z",
-      "updated_at": "2026-11-29T14:22:23Z",
-      "pushed_at": "2026-11-27T09:42:52Z"
-    },
-    {
       "id": 1475099641,
       "name": "talon-debloater-desktop-suite",
       "full_name": "Christos591/talon-debloater-desktop-suite",
@@ -13846,7 +13846,7 @@
       ],
       "created_at": "2026-11-26T22:43:34Z",
       "updated_at": "2026-11-28T15:41:18Z",
-      "pushed_at": "2026-11-29T11:24:30Z"
+      "pushed_at": "2026-11-29T19:50:22Z"
     },
     {
       "id": 1473705681,
@@ -13881,7 +13881,7 @@
       ],
       "created_at": "2026-11-26T21:50:36Z",
       "updated_at": "2026-11-28T15:41:48Z",
-      "pushed_at": "2026-11-29T11:35:38Z"
+      "pushed_at": "2026-11-29T19:59:47Z"
     },
     {
       "id": 1473825503,
@@ -13896,7 +13896,7 @@
       "topics": [],
       "created_at": "2026-11-27T00:55:54Z",
       "updated_at": "2026-11-28T15:42:56Z",
-      "pushed_at": "2026-11-29T09:52:44Z"
+      "pushed_at": "2026-11-29T18:31:02Z"
     },
     {
       "id": 1473662941,
@@ -13930,7 +13930,7 @@
       ],
       "created_at": "2026-11-26T20:53:38Z",
       "updated_at": "2026-11-28T15:42:11Z",
-      "pushed_at": "2026-11-29T11:37:52Z"
+      "pushed_at": "2026-11-29T20:00:40Z"
     },
     {
       "id": 1473832824,
@@ -13961,7 +13961,42 @@
       ],
       "created_at": "2026-11-27T01:07:22Z",
       "updated_at": "2026-11-28T15:42:29Z",
-      "pushed_at": "2026-11-29T10:07:45Z"
+      "pushed_at": "2026-11-29T19:06:30Z"
+    },
+    {
+      "id": 1473607997,
+      "name": "ai-nsfw-art-generator",
+      "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
+      "description": "AI NSFW Art Generator: Craft Custom Adult Artwork with Prompt Styles and Visual Workflows",
+      "html_url": "https://github.com/zsedrtgyhjn/ai-nsfw-art-generator",
+      "homepage": null,
+      "stars": 214,
+      "forks": 1,
+      "language": "HTML",
+      "topics": [
+        "adult-api",
+        "ai-chat-review",
+        "ai-futanari-generator",
+        "ai-generator-tools",
+        "ai-roleplay",
+        "free-ai-software",
+        "free-video-generator",
+        "glm-api",
+        "henta",
+        "nomi-ai",
+        "nsfw-character-api",
+        "nsfw-video-api",
+        "nudity",
+        "rule34xxx",
+        "sex",
+        "spicyapi",
+        "uncensored-ai-image-video-generator",
+        "uncensored-ai-model",
+        "uncensored-model"
+      ],
+      "created_at": "2026-11-26T19:48:18Z",
+      "updated_at": "2026-11-29T23:02:42Z",
+      "pushed_at": "2026-11-29T18:27:45Z"
     },
     {
       "id": 1448545486,
@@ -14028,7 +14063,7 @@
       ],
       "created_at": "2026-11-26T20:51:06Z",
       "updated_at": "2026-11-28T15:37:36Z",
-      "pushed_at": "2026-11-29T16:42:57Z"
+      "pushed_at": "2026-11-29T23:42:39Z"
     },
     {
       "id": 1473737275,
@@ -14055,7 +14090,7 @@
       ],
       "created_at": "2026-11-26T22:34:46Z",
       "updated_at": "2026-11-28T15:35:23Z",
-      "pushed_at": "2026-11-29T11:16:43Z"
+      "pushed_at": "2026-11-29T19:44:47Z"
     },
     {
       "id": 1473742344,
@@ -14083,7 +14118,7 @@
       ],
       "created_at": "2026-11-26T22:42:34Z",
       "updated_at": "2026-11-28T15:39:42Z",
-      "pushed_at": "2026-11-29T13:03:54Z"
+      "pushed_at": "2026-11-29T21:38:02Z"
     },
     {
       "id": 1473614008,
@@ -14105,7 +14140,7 @@
       ],
       "created_at": "2026-11-26T19:55:07Z",
       "updated_at": "2026-11-28T15:38:49Z",
-      "pushed_at": "2026-11-29T16:33:55Z"
+      "pushed_at": "2026-11-29T23:31:07Z"
     },
     {
       "id": 1473788266,
@@ -14141,7 +14176,7 @@
       ],
       "created_at": "2026-11-26T23:56:36Z",
       "updated_at": "2026-11-28T15:40:50Z",
-      "pushed_at": "2026-11-29T08:35:55Z"
+      "pushed_at": "2026-11-29T17:38:46Z"
     },
     {
       "id": 1473749432,
@@ -14156,7 +14191,7 @@
       "topics": [],
       "created_at": "2026-11-26T22:53:05Z",
       "updated_at": "2026-11-28T15:42:40Z",
-      "pushed_at": "2026-11-29T12:54:45Z"
+      "pushed_at": "2026-11-29T21:08:13Z"
     },
     {
       "id": 1473745873,
@@ -14190,42 +14225,7 @@
       ],
       "created_at": "2026-11-26T22:47:53Z",
       "updated_at": "2026-11-28T16:54:12Z",
-      "pushed_at": "2026-11-29T16:37:22Z"
-    },
-    {
-      "id": 1473607997,
-      "name": "ai-nsfw-art-generator",
-      "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
-      "description": "AI NSFW Art Generator: Craft Custom Adult Artwork with Prompt Styles and Visual Workflows",
-      "html_url": "https://github.com/zsedrtgyhjn/ai-nsfw-art-generator",
-      "homepage": null,
-      "stars": 213,
-      "forks": 1,
-      "language": "HTML",
-      "topics": [
-        "adult-api",
-        "ai-chat-review",
-        "ai-futanari-generator",
-        "ai-generator-tools",
-        "ai-roleplay",
-        "free-ai-software",
-        "free-video-generator",
-        "glm-api",
-        "henta",
-        "nomi-ai",
-        "nsfw-character-api",
-        "nsfw-video-api",
-        "nudity",
-        "rule34xxx",
-        "sex",
-        "spicyapi",
-        "uncensored-ai-image-video-generator",
-        "uncensored-ai-model",
-        "uncensored-model"
-      ],
-      "created_at": "2026-11-26T19:48:18Z",
-      "updated_at": "2026-11-29T14:31:00Z",
-      "pushed_at": "2026-11-29T09:44:53Z"
+      "pushed_at": "2026-11-29T23:35:40Z"
     },
     {
       "id": 1413253552,
@@ -14274,7 +14274,7 @@
       ],
       "created_at": "2026-11-26T23:26:37Z",
       "updated_at": "2026-11-28T15:42:00Z",
-      "pushed_at": "2026-11-29T13:56:44Z"
+      "pushed_at": "2026-11-29T21:34:05Z"
     },
     {
       "id": 1473830380,
@@ -14292,7 +14292,7 @@
       ],
       "created_at": "2026-11-27T01:03:37Z",
       "updated_at": "2026-11-28T15:38:33Z",
-      "pushed_at": "2026-11-29T08:32:12Z"
+      "pushed_at": "2026-11-29T23:37:40Z"
     },
     {
       "id": 1473732883,
@@ -14327,7 +14327,7 @@
       ],
       "created_at": "2026-11-26T22:28:16Z",
       "updated_at": "2026-11-28T15:41:39Z",
-      "pushed_at": "2026-11-29T11:15:15Z"
+      "pushed_at": "2026-11-29T19:43:09Z"
     },
     {
       "id": 1473688272,
@@ -14360,7 +14360,7 @@
       ],
       "created_at": "2026-11-26T21:26:40Z",
       "updated_at": "2026-11-28T15:43:01Z",
-      "pushed_at": "2026-11-29T11:39:32Z"
+      "pushed_at": "2026-11-29T20:08:00Z"
     },
     {
       "id": 1473785280,
@@ -14396,7 +14396,7 @@
       ],
       "created_at": "2026-11-26T23:51:37Z",
       "updated_at": "2026-11-28T15:42:00Z",
-      "pushed_at": "2026-11-29T08:28:12Z"
+      "pushed_at": "2026-11-29T17:32:23Z"
     },
     {
       "id": 1473791969,
@@ -14413,7 +14413,7 @@
       ],
       "created_at": "2026-11-27T00:02:41Z",
       "updated_at": "2026-11-28T15:41:36Z",
-      "pushed_at": "2026-11-29T08:03:20Z"
+      "pushed_at": "2026-11-29T23:25:27Z"
     },
     {
       "id": 1473707045,
@@ -14443,7 +14443,7 @@
       ],
       "created_at": "2026-11-26T21:52:25Z",
       "updated_at": "2026-11-28T15:42:21Z",
-      "pushed_at": "2026-11-29T11:25:27Z"
+      "pushed_at": "2026-11-29T19:52:23Z"
     },
     {
       "id": 1473833289,
@@ -14473,7 +14473,7 @@
       ],
       "created_at": "2026-11-27T01:08:05Z",
       "updated_at": "2026-11-28T15:42:57Z",
-      "pushed_at": "2026-11-29T09:48:15Z"
+      "pushed_at": "2026-11-29T18:29:27Z"
     },
     {
       "id": 1473704803,
@@ -14499,7 +14499,7 @@
       ],
       "created_at": "2026-11-26T21:49:20Z",
       "updated_at": "2026-11-28T15:42:04Z",
-      "pushed_at": "2026-11-29T11:24:45Z"
+      "pushed_at": "2026-11-29T19:51:37Z"
     },
     {
       "id": 1473772711,
@@ -14525,7 +14525,7 @@
       ],
       "created_at": "2026-11-26T23:30:41Z",
       "updated_at": "2026-11-28T15:40:35Z",
-      "pushed_at": "2026-11-29T15:01:17Z"
+      "pushed_at": "2026-11-29T22:28:48Z"
     },
     {
       "id": 1473646634,
@@ -14549,7 +14549,7 @@
       ],
       "created_at": "2026-11-26T20:33:47Z",
       "updated_at": "2026-11-28T20:10:27Z",
-      "pushed_at": "2026-11-29T13:10:48Z"
+      "pushed_at": "2026-11-29T21:39:55Z"
     },
     {
       "id": 1473823013,
@@ -14568,7 +14568,7 @@
       ],
       "created_at": "2026-11-27T00:52:14Z",
       "updated_at": "2026-11-28T15:42:51Z",
-      "pushed_at": "2026-11-29T08:01:41Z"
+      "pushed_at": "2026-11-29T23:24:02Z"
     },
     {
       "id": 1473746908,
@@ -14591,7 +14591,7 @@
       ],
       "created_at": "2026-11-26T22:49:29Z",
       "updated_at": "2026-11-28T15:43:27Z",
-      "pushed_at": "2026-11-29T13:08:14Z"
+      "pushed_at": "2026-11-29T21:38:18Z"
     },
     {
       "id": 1458202799,
@@ -14654,7 +14654,7 @@
       ],
       "created_at": "2026-11-26T19:50:07Z",
       "updated_at": "2026-11-28T15:39:16Z",
-      "pushed_at": "2026-11-29T09:50:03Z"
+      "pushed_at": "2026-11-29T18:30:18Z"
     },
     {
       "id": 1473648151,
@@ -14678,7 +14678,7 @@
       ],
       "created_at": "2026-11-26T20:35:43Z",
       "updated_at": "2026-11-28T15:41:00Z",
-      "pushed_at": "2026-11-29T11:45:08Z"
+      "pushed_at": "2026-11-29T20:14:05Z"
     },
     {
       "id": 1473685278,
@@ -14710,7 +14710,7 @@
       ],
       "created_at": "2026-11-26T21:22:40Z",
       "updated_at": "2026-11-28T15:36:50Z",
-      "pushed_at": "2026-11-29T11:14:44Z"
+      "pushed_at": "2026-11-29T19:42:59Z"
     },
     {
       "id": 1473610345,
@@ -14736,7 +14736,7 @@
       ],
       "created_at": "2026-11-26T19:50:56Z",
       "updated_at": "2026-11-29T14:31:44Z",
-      "pushed_at": "2026-11-29T10:04:41Z"
+      "pushed_at": "2026-11-29T19:04:16Z"
     },
     {
       "id": 1423658114,
@@ -14876,7 +14876,7 @@
       ],
       "created_at": "2026-11-26T19:44:22Z",
       "updated_at": "2026-11-29T04:56:36Z",
-      "pushed_at": "2026-11-29T09:50:58Z"
+      "pushed_at": "2026-11-29T18:30:47Z"
     },
     {
       "id": 1473779246,
@@ -14900,7 +14900,7 @@
       ],
       "created_at": "2026-11-26T23:41:32Z",
       "updated_at": "2026-11-28T15:29:26Z",
-      "pushed_at": "2026-11-29T08:30:42Z"
+      "pushed_at": "2026-11-29T17:35:35Z"
     },
     {
       "id": 1473713990,
@@ -14930,7 +14930,7 @@
       ],
       "created_at": "2026-11-26T22:02:03Z",
       "updated_at": "2026-11-28T15:33:55Z",
-      "pushed_at": "2026-11-29T13:08:36Z"
+      "pushed_at": "2026-11-29T21:38:46Z"
     },
     {
       "id": 1473749252,
@@ -14961,7 +14961,7 @@
       ],
       "created_at": "2026-11-26T22:52:51Z",
       "updated_at": "2026-11-28T15:38:26Z",
-      "pushed_at": "2026-11-29T16:41:09Z"
+      "pushed_at": "2026-11-29T23:40:24Z"
     },
     {
       "id": 1473751660,
@@ -14982,7 +14982,7 @@
       ],
       "created_at": "2026-11-26T22:56:29Z",
       "updated_at": "2026-11-28T15:38:41Z",
-      "pushed_at": "2026-11-29T13:04:49Z"
+      "pushed_at": "2026-11-29T21:37:28Z"
     },
     {
       "id": 1473744090,
@@ -16885,6 +16885,33 @@
       "pushed_at": "2026-11-25T11:49:36Z"
     },
     {
+      "id": 1471807449,
+      "name": "Keshin2D",
+      "full_name": "rotejin/Keshin2D",
+      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
+      "html_url": "https://github.com/rotejin/Keshin2D",
+      "homepage": "https://rotejin.github.io/Keshin2D/",
+      "stars": 200,
+      "forks": 15,
+      "language": "Python",
+      "topics": [
+        "avatar",
+        "character",
+        "codex",
+        "face-tracking",
+        "image-generation",
+        "lip-sync",
+        "mediapipe",
+        "obs",
+        "pngtuber",
+        "vtuber",
+        "webgl2"
+      ],
+      "created_at": "2026-11-25T13:19:07Z",
+      "updated_at": "2026-11-29T18:48:41Z",
+      "pushed_at": "2026-11-28T10:49:52Z"
+    },
+    {
       "id": 1437373656,
       "name": "SketchUp-Pro",
       "full_name": "ScalarGrouse/SketchUp-Pro",
@@ -17062,33 +17089,6 @@
       "pushed_at": "2026-10-17T19:14:04Z"
     },
     {
-      "id": 1471807449,
-      "name": "Keshin2D",
-      "full_name": "rotejin/Keshin2D",
-      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
-      "html_url": "https://github.com/rotejin/Keshin2D",
-      "homepage": "https://rotejin.github.io/Keshin2D/",
-      "stars": 198,
-      "forks": 15,
-      "language": "Python",
-      "topics": [
-        "avatar",
-        "character",
-        "codex",
-        "face-tracking",
-        "image-generation",
-        "lip-sync",
-        "mediapipe",
-        "obs",
-        "pngtuber",
-        "vtuber",
-        "webgl2"
-      ],
-      "created_at": "2026-11-25T13:19:07Z",
-      "updated_at": "2026-11-29T15:52:02Z",
-      "pushed_at": "2026-11-28T10:49:52Z"
-    },
-    {
       "id": 1444168015,
       "name": "windows-optimizer",
       "full_name": "DiameterZone/windows-optimizer",
@@ -17159,6 +17159,32 @@
       "created_at": "2026-11-04T12:58:50Z",
       "updated_at": "2026-11-10T21:33:19Z",
       "pushed_at": "2026-11-10T09:24:11Z"
+    },
+    {
+      "id": 1472261422,
+      "name": "frontend-design-skill",
+      "full_name": "uxpilot-ai/frontend-design-skill",
+      "description": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
+      "html_url": "https://github.com/uxpilot-ai/frontend-design-skill",
+      "homepage": "https://uxpilot.ai/skills/frontend-design-skill",
+      "stars": 196,
+      "forks": 4,
+      "language": null,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "design-to-code",
+        "frontend-design",
+        "mcp",
+        "ui-design",
+        "web-design"
+      ],
+      "created_at": "2026-11-25T19:40:33Z",
+      "updated_at": "2026-11-29T23:15:03Z",
+      "pushed_at": "2026-11-25T19:40:41Z"
     },
     {
       "id": 1475099433,
@@ -17313,32 +17339,6 @@
       "pushed_at": "2026-10-22T21:59:37Z"
     },
     {
-      "id": 1472261422,
-      "name": "frontend-design-skill",
-      "full_name": "uxpilot-ai/frontend-design-skill",
-      "description": "Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot canvas, then builds it in your code",
-      "html_url": "https://github.com/uxpilot-ai/frontend-design-skill",
-      "homepage": "https://uxpilot.ai/skills/frontend-design-skill",
-      "stars": 195,
-      "forks": 4,
-      "language": null,
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "design-to-code",
-        "frontend-design",
-        "mcp",
-        "ui-design",
-        "web-design"
-      ],
-      "created_at": "2026-11-25T19:40:33Z",
-      "updated_at": "2026-11-29T14:19:56Z",
-      "pushed_at": "2026-11-25T19:40:41Z"
-    },
-    {
       "id": 1432795903,
       "name": "FoundPhone-Studio",
       "full_name": "keoyyo85/FoundPhone-Studio",
@@ -17426,6 +17426,30 @@
       "created_at": "2026-11-21T13:33:21Z",
       "updated_at": "2026-11-21T14:10:20Z",
       "pushed_at": "2026-11-21T13:34:36Z"
+    },
+    {
+      "id": 1471332130,
+      "name": "temu3code",
+      "full_name": "realchendahuang/temu3code",
+      "description": "Temu3 Code (temu3code.com) — Independent 18-language public-record archive, Tmail inbox, original X receipts, and 61-meme arsenal auditing pingdotgg/t3code & @theo.",
+      "html_url": "https://github.com/realchendahuang/temu3code",
+      "homepage": "https://temu3code.com",
+      "stars": 191,
+      "forks": 11,
+      "language": "TypeScript",
+      "topics": [
+        "github-pages",
+        "i18n",
+        "open-source",
+        "privacy",
+        "security-audit",
+        "security-research",
+        "t3code",
+        "telemetry"
+      ],
+      "created_at": "2026-11-25T05:57:29Z",
+      "updated_at": "2026-11-29T19:56:23Z",
+      "pushed_at": "2026-11-29T09:47:19Z"
     },
     {
       "id": 1466553730,
@@ -17519,30 +17543,6 @@
       "created_at": "2026-10-15T23:37:25Z",
       "updated_at": "2026-10-21T16:11:23Z",
       "pushed_at": "2026-10-16T10:03:49Z"
-    },
-    {
-      "id": 1471332130,
-      "name": "temu3code",
-      "full_name": "realchendahuang/temu3code",
-      "description": "Temu3 Code (temu3code.com) — Independent 18-language public-record archive, Tmail inbox, original X receipts, and 61-meme arsenal auditing pingdotgg/t3code & @theo.",
-      "html_url": "https://github.com/realchendahuang/temu3code",
-      "homepage": "https://temu3code.com",
-      "stars": 190,
-      "forks": 11,
-      "language": "TypeScript",
-      "topics": [
-        "github-pages",
-        "i18n",
-        "open-source",
-        "privacy",
-        "security-audit",
-        "security-research",
-        "t3code",
-        "telemetry"
-      ],
-      "created_at": "2026-11-25T05:57:29Z",
-      "updated_at": "2026-11-29T16:46:07Z",
-      "pushed_at": "2026-11-29T09:47:19Z"
     },
     {
       "id": 1375641268,
@@ -17889,6 +17889,32 @@
       "created_at": "2026-10-13T20:55:49Z",
       "updated_at": "2026-10-19T22:32:50Z",
       "pushed_at": "2026-10-19T22:32:45Z"
+    },
+    {
+      "id": 1476078703,
+      "name": "sparkbot",
+      "full_name": "Rivetsestation/sparkbot",
+      "description": "Free, open-source table assistant for online poker: joins your tables and executes the strategy you tune with four plain sliders. Up to six tables, win rate in bb/100.",
+      "html_url": "https://github.com/Rivetsestation/sparkbot",
+      "homepage": null,
+      "stars": 186,
+      "forks": 19,
+      "language": "Rust",
+      "topics": [
+        "game-ai",
+        "genetic-algorithm",
+        "poker",
+        "poker-assistant",
+        "poker-tools",
+        "rust",
+        "session-automation",
+        "table-automation",
+        "tauri",
+        "texas-holdem"
+      ],
+      "created_at": "2026-11-28T23:08:13Z",
+      "updated_at": "2026-11-29T23:36:40Z",
+      "pushed_at": "2026-11-29T21:21:31Z"
     },
     {
       "id": 1419705266,
@@ -18893,6 +18919,21 @@
       "pushed_at": "2026-10-31T12:05:39Z"
     },
     {
+      "id": 1473012545,
+      "name": "Vanity-Generator",
+      "full_name": "antostanislav/Vanity-Generator",
+      "description": "vanity generator, btc vanity, eth vanity,  open-source bitcoin vanity address generator, all currencies vanity, vanity generation, A vanity address generator supporting over 100 cryptocurrencies, hijack clipboard, Vanity address generator,",
+      "html_url": "https://github.com/antostanislav/Vanity-Generator",
+      "homepage": null,
+      "stars": 166,
+      "forks": 157,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-26T10:34:21Z",
+      "updated_at": "2026-11-29T21:10:51Z",
+      "pushed_at": "2026-11-27T00:48:56Z"
+    },
+    {
       "id": 1420250493,
       "name": "OpenVLHarness",
       "full_name": "uclanlp/OpenVLHarness",
@@ -19141,6 +19182,32 @@
       "pushed_at": "2026-11-29T16:16:31Z"
     },
     {
+      "id": 1468507631,
+      "name": "flyx",
+      "full_name": "enwove/flyx",
+      "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+      "html_url": "https://github.com/enwove/flyx",
+      "homepage": "https://enwove.ai/product/flyx",
+      "stars": 163,
+      "forks": 24,
+      "language": "C++",
+      "topics": [
+        "anthropic-api",
+        "cpp",
+        "cuda",
+        "gguf",
+        "inference",
+        "llm",
+        "local-llm",
+        "long-context",
+        "openai-api",
+        "speculative-decoding"
+      ],
+      "created_at": "2026-11-23T08:48:17Z",
+      "updated_at": "2026-11-29T23:18:05Z",
+      "pushed_at": "2026-11-29T23:36:47Z"
+    },
+    {
       "id": 1391423600,
       "name": "neonplan3d",
       "full_name": "Mastershort/neonplan3d",
@@ -19172,21 +19239,6 @@
       "created_at": "2026-09-27T21:31:26Z",
       "updated_at": "2026-10-03T21:59:13Z",
       "pushed_at": "2026-10-03T17:08:44Z"
-    },
-    {
-      "id": 1473012545,
-      "name": "Vanity-Generator",
-      "full_name": "antostanislav/Vanity-Generator",
-      "description": "vanity generator, btc vanity, eth vanity,  open-source bitcoin vanity address generator, all currencies vanity, vanity generation, A vanity address generator supporting over 100 cryptocurrencies, hijack clipboard, Vanity address generator,",
-      "html_url": "https://github.com/antostanislav/Vanity-Generator",
-      "homepage": null,
-      "stars": 162,
-      "forks": 153,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-26T10:34:21Z",
-      "updated_at": "2026-11-29T16:18:04Z",
-      "pushed_at": "2026-11-27T00:48:56Z"
     },
     {
       "id": 1433441201,
@@ -19494,32 +19546,6 @@
       "pushed_at": "2026-10-20T21:15:59Z"
     },
     {
-      "id": 1476078703,
-      "name": "sparkbot",
-      "full_name": "Rivetsestation/sparkbot",
-      "description": "Free, open-source table assistant for online poker: joins your tables and executes the strategy you tune with four plain sliders. Up to six tables, win rate in bb/100.",
-      "html_url": "https://github.com/Rivetsestation/sparkbot",
-      "homepage": null,
-      "stars": 157,
-      "forks": 19,
-      "language": "Rust",
-      "topics": [
-        "game-ai",
-        "genetic-algorithm",
-        "poker",
-        "poker-assistant",
-        "poker-tools",
-        "rust",
-        "session-automation",
-        "table-automation",
-        "tauri",
-        "texas-holdem"
-      ],
-      "created_at": "2026-11-28T23:08:13Z",
-      "updated_at": "2026-11-29T16:35:12Z",
-      "pushed_at": "2026-11-28T23:22:08Z"
-    },
-    {
       "id": 1382304020,
       "name": "riso-windowseat",
       "full_name": "sevenevesai/riso-windowseat",
@@ -19621,32 +19647,6 @@
       "created_at": "2026-11-15T20:47:47Z",
       "updated_at": "2026-11-21T08:08:05Z",
       "pushed_at": "2026-11-21T20:32:19Z"
-    },
-    {
-      "id": 1468507631,
-      "name": "flyx",
-      "full_name": "enwove/flyx",
-      "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-      "html_url": "https://github.com/enwove/flyx",
-      "homepage": "https://enwove.ai/product/flyx",
-      "stars": 155,
-      "forks": 23,
-      "language": "C++",
-      "topics": [
-        "anthropic-api",
-        "cpp",
-        "cuda",
-        "gguf",
-        "inference",
-        "llm",
-        "local-llm",
-        "long-context",
-        "openai-api",
-        "speculative-decoding"
-      ],
-      "created_at": "2026-11-23T08:48:17Z",
-      "updated_at": "2026-11-29T16:36:21Z",
-      "pushed_at": "2026-11-29T16:23:47Z"
     },
     {
       "id": 1459212651,
@@ -22457,6 +22457,27 @@
       "pushed_at": "2026-11-16T03:18:38Z"
     },
     {
+      "id": 1468841179,
+      "name": "pathviz",
+      "full_name": "iximiuz/pathviz",
+      "description": "A small packet path visualizer for Linux.",
+      "html_url": "https://github.com/iximiuz/pathviz",
+      "homepage": "https://labs.iximiuz.com/playgrounds/pathviz",
+      "stars": 135,
+      "forks": 7,
+      "language": "Go",
+      "topics": [
+        "iptables",
+        "linux",
+        "netfilter",
+        "networking",
+        "nftables"
+      ],
+      "created_at": "2026-11-23T14:00:55Z",
+      "updated_at": "2026-11-29T18:42:18Z",
+      "pushed_at": "2026-11-26T17:16:30Z"
+    },
+    {
       "id": 1426805854,
       "name": "mw4-texture-streaming-research",
       "full_name": "voidfnc/mw4-texture-streaming-research",
@@ -22480,27 +22501,6 @@
       "created_at": "2026-10-20T09:35:08Z",
       "updated_at": "2026-10-26T20:44:42Z",
       "pushed_at": "2026-10-26T00:48:52Z"
-    },
-    {
-      "id": 1468841179,
-      "name": "pathviz",
-      "full_name": "iximiuz/pathviz",
-      "description": "A small packet path visualizer for Linux.",
-      "html_url": "https://github.com/iximiuz/pathviz",
-      "homepage": "https://labs.iximiuz.com/playgrounds/pathviz",
-      "stars": 134,
-      "forks": 7,
-      "language": "Go",
-      "topics": [
-        "iptables",
-        "linux",
-        "netfilter",
-        "networking",
-        "nftables"
-      ],
-      "created_at": "2026-11-23T14:00:55Z",
-      "updated_at": "2026-11-29T13:46:43Z",
-      "pushed_at": "2026-11-26T17:16:30Z"
     },
     {
       "id": 1390688516,
@@ -22982,6 +22982,21 @@
       "pushed_at": "2026-10-29T20:30:45Z"
     },
     {
+      "id": 1469202229,
+      "name": "playGreg6web",
+      "full_name": "PlayGreg6Web/playGreg6web",
+      "description": "",
+      "html_url": "https://github.com/PlayGreg6Web/playGreg6web",
+      "homepage": null,
+      "stars": 128,
+      "forks": 23,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-11-23T19:15:41Z",
+      "updated_at": "2026-11-29T17:29:54Z",
+      "pushed_at": "2026-11-29T23:48:29Z"
+    },
+    {
       "id": 1431868668,
       "name": "Ghost-Night",
       "full_name": "sanjayadanushka712/Ghost-Night",
@@ -23003,21 +23018,6 @@
       "created_at": "2026-10-24T06:02:19Z",
       "updated_at": "2026-10-30T13:26:46Z",
       "pushed_at": "2026-10-24T06:03:36Z"
-    },
-    {
-      "id": 1469202229,
-      "name": "playGreg6web",
-      "full_name": "PlayGreg6Web/playGreg6web",
-      "description": "",
-      "html_url": "https://github.com/PlayGreg6Web/playGreg6web",
-      "homepage": null,
-      "stars": 127,
-      "forks": 23,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-11-23T19:15:41Z",
-      "updated_at": "2026-11-29T15:25:20Z",
-      "pushed_at": "2026-11-29T16:30:37Z"
     },
     {
       "id": 1426197381,
@@ -23177,6 +23177,28 @@
       "created_at": "2026-11-23T16:32:48Z",
       "updated_at": "2026-11-23T19:22:25Z",
       "pushed_at": "2026-11-24T04:41:23Z"
+    },
+    {
+      "id": 1473541323,
+      "name": "scroll-remote",
+      "full_name": "shizaishiwo323/scroll-remote",
+      "description": "Scroll-driven web presentation with a phone remote: the projector shows only the 16:9 stage and follows in real time; expiring screen links. Cloudflare Workers + Durable Objects + three.js. 手机遥控的滚动式演示",
+      "html_url": "https://github.com/shizaishiwo323/scroll-remote",
+      "homepage": "https://scroll-remote.shizaishiwo.com",
+      "stars": 126,
+      "forks": 6,
+      "language": "JavaScript",
+      "topics": [
+        "cloudflare-workers",
+        "durable-objects",
+        "presentation",
+        "remote-control",
+        "threejs",
+        "websocket"
+      ],
+      "created_at": "2026-11-26T18:35:35Z",
+      "updated_at": "2026-11-29T19:55:49Z",
+      "pushed_at": "2026-11-27T07:31:56Z"
     },
     {
       "id": 1401629577,
@@ -23689,6 +23711,42 @@
       "pushed_at": "2026-11-06T17:23:45Z"
     },
     {
+      "id": 1474737713,
+      "name": "oil-slide",
+      "full_name": "oil-oil/oil-slide",
+      "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+      "html_url": "https://github.com/oil-oil/oil-slide",
+      "homepage": "https://slide.oiloil.org",
+      "stars": 120,
+      "forks": 10,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "ai-presentation",
+        "ai-slides",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "deepseek-harness",
+        "html-slides",
+        "keynote",
+        "ppt",
+        "ppt-generator",
+        "pptx",
+        "pptx-generator",
+        "presentation",
+        "presentation-generator",
+        "slide-generator",
+        "slides",
+        "xiaohongshu"
+      ],
+      "created_at": "2026-11-27T17:43:54Z",
+      "updated_at": "2026-11-29T23:39:39Z",
+      "pushed_at": "2026-11-29T13:17:47Z"
+    },
+    {
       "id": 1475119393,
       "name": "meme-sea-script",
       "full_name": "RaulKelly/meme-sea-script",
@@ -24095,42 +24153,6 @@
       "created_at": "2026-11-23T16:31:36Z",
       "updated_at": "2026-11-23T19:22:25Z",
       "pushed_at": "2026-11-24T04:41:14Z"
-    },
-    {
-      "id": 1474737713,
-      "name": "oil-slide",
-      "full_name": "oil-oil/oil-slide",
-      "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
-      "html_url": "https://github.com/oil-oil/oil-slide",
-      "homepage": "https://slide.oiloil.org",
-      "stars": 116,
-      "forks": 7,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-design",
-        "ai-presentation",
-        "ai-slides",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "deepseek-harness",
-        "html-slides",
-        "keynote",
-        "ppt",
-        "ppt-generator",
-        "pptx",
-        "pptx-generator",
-        "presentation",
-        "presentation-generator",
-        "slide-generator",
-        "slides",
-        "xiaohongshu"
-      ],
-      "created_at": "2026-11-27T17:43:54Z",
-      "updated_at": "2026-11-29T16:41:05Z",
-      "pushed_at": "2026-11-29T13:17:47Z"
     },
     {
       "id": 1404682975,
@@ -28862,6 +28884,26 @@
       "pushed_at": "2026-11-25T00:18:38Z"
     },
     {
+      "id": 1473870548,
+      "name": "claude-copy-style",
+      "full_name": "jasonc00person/claude-copy-style",
+      "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
+      "html_url": "https://github.com/jasonc00person/claude-copy-style",
+      "homepage": null,
+      "stars": 90,
+      "forks": 6,
+      "language": "JavaScript",
+      "topics": [
+        "claude-code",
+        "claude-skill",
+        "hyperframes",
+        "video-editing"
+      ],
+      "created_at": "2026-11-27T02:03:01Z",
+      "updated_at": "2026-11-29T18:25:13Z",
+      "pushed_at": "2026-11-27T02:03:07Z"
+    },
+    {
       "id": 1399029726,
       "name": "awesome-homelab",
       "full_name": "Minh141120/awesome-homelab",
@@ -28922,6 +28964,34 @@
       "created_at": "2026-10-22T19:33:03Z",
       "updated_at": "2026-10-28T21:21:02Z",
       "pushed_at": "2026-10-27T16:50:31Z"
+    },
+    {
+      "id": 1475774170,
+      "name": "vidnoz-ai-pro",
+      "full_name": "Sync-north/vidnoz-ai-pro",
+      "description": "Vidnoz AI Pro for Windows 10/11. Generates talking avatar videos, clones voices and translates clips into dozens of languages, helping creators produce training, promo and social media content without a camera or studio.",
+      "html_url": "https://github.com/Sync-north/vidnoz-ai-pro",
+      "homepage": "https://sync-north.github.io/vidnoz-ai-pro/",
+      "stars": 89,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "vidnoz-ai",
+        "vidnoz-ai-download",
+        "vidnoz-ai-free",
+        "vidnoz-ai-installer",
+        "vidnoz-ai-pro",
+        "vidnoz-ai-pro-download",
+        "vidnoz-ai-pro-free",
+        "vidnoz-ai-pro-installer",
+        "vidnoz-ai-pro-setup",
+        "vidnoz-ai-pro-windows",
+        "vidnoz-ai-setup",
+        "vidnoz-ai-windows"
+      ],
+      "created_at": "2026-11-28T16:26:39Z",
+      "updated_at": "2026-11-29T23:30:11Z",
+      "pushed_at": "2026-11-28T17:17:07Z"
     },
     {
       "id": 1469554725,
@@ -29185,24 +29255,40 @@
       "pushed_at": "2026-11-20T11:08:57Z"
     },
     {
-      "id": 1473870548,
-      "name": "claude-copy-style",
-      "full_name": "jasonc00person/claude-copy-style",
-      "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
-      "html_url": "https://github.com/jasonc00person/claude-copy-style",
-      "homepage": null,
+      "id": 1472262893,
+      "name": "jetbrains-mps",
+      "full_name": "snowgit4329/jetbrains-mps",
+      "description": "Jetbrains Mps: language-oriented programming environment for Windows 10/11, with projectional editing, domain-specific language builders, constraint and type system rules and generator transformations for software language engineers.",
+      "html_url": "https://github.com/snowgit4329/jetbrains-mps",
+      "homepage": "https://snowgit4329.github.io/jetbrains-mps/",
       "stars": 88,
-      "forks": 6,
-      "language": "JavaScript",
+      "forks": 0,
+      "language": "Rust",
       "topics": [
-        "claude-code",
-        "claude-skill",
-        "hyperframes",
-        "video-editing"
+        "android-studio",
+        "jetbrains",
+        "jetbrains-academy",
+        "jetbrains-clion",
+        "jetbrains-compose",
+        "jetbrains-datagrip",
+        "jetbrains-desktop",
+        "jetbrains-exposed",
+        "jetbrains-fleet",
+        "jetbrains-goland",
+        "jetbrains-idea",
+        "jetbrains-ides",
+        "jetbrains-intellij",
+        "jetbrains-mono",
+        "jetbrains-mps",
+        "jetbrains-plugin",
+        "jetbrains-plugins",
+        "jetbrains-pycharm",
+        "jetbrains-rider",
+        "jetbrains-theme"
       ],
-      "created_at": "2026-11-27T02:03:01Z",
-      "updated_at": "2026-11-29T14:45:00Z",
-      "pushed_at": "2026-11-27T02:03:07Z"
+      "created_at": "2026-11-25T19:41:56Z",
+      "updated_at": "2026-11-29T23:10:27Z",
+      "pushed_at": "2026-11-28T18:29:27Z"
     },
     {
       "id": 1402924075,
@@ -29315,6 +29401,40 @@
       "created_at": "2026-11-13T05:06:20Z",
       "updated_at": "2026-11-19T11:25:43Z",
       "pushed_at": "2026-11-19T06:08:56Z"
+    },
+    {
+      "id": 1476575809,
+      "name": "unreal-engine-lua-modding-toolkit",
+      "full_name": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+      "description": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
+      "html_url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+      "homepage": null,
+      "stars": 86,
+      "forks": 0,
+      "language": "C++",
+      "topics": [
+        "automation",
+        "c-plus-plus",
+        "cpp",
+        "debugging",
+        "desktop",
+        "developer-tools",
+        "game-development",
+        "game-modding",
+        "lua",
+        "mod-loader",
+        "modding",
+        "reverse-engineering",
+        "scripting",
+        "sdk-generation",
+        "ue4",
+        "ue5",
+        "unreal-engine",
+        "windows"
+      ],
+      "created_at": "2026-11-29T12:03:33Z",
+      "updated_at": "2026-11-29T23:46:56Z",
+      "pushed_at": "2026-11-29T12:04:11Z"
     },
     {
       "id": 1434014666,
@@ -29784,6 +29904,64 @@
       "created_at": "2026-11-13T04:58:13Z",
       "updated_at": "2026-11-19T11:27:12Z",
       "pushed_at": "2026-11-19T05:47:52Z"
+    },
+    {
+      "id": 1472246934,
+      "name": "rpg-maker-mz",
+      "full_name": "Scriptbestwolf/rpg-maker-mz",
+      "description": "Rpg Maker Mz: 2D game creation engine for Windows 10/11, with event-driven map editor, built-in character generator, plugin support and turn-based battle system for indie RPG developers.",
+      "html_url": "https://github.com/Scriptbestwolf/rpg-maker-mz",
+      "homepage": "https://scriptbestwolf.github.io/rpg-maker-mz/",
+      "stars": 84,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "beat-maker",
+        "desktop-app",
+        "filmmaker",
+        "maker",
+        "productivity",
+        "software",
+        "software-engineering",
+        "utilities",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "created_at": "2026-11-25T19:25:41Z",
+      "updated_at": "2026-11-29T23:36:33Z",
+      "pushed_at": "2026-11-28T18:28:57Z"
+    },
+    {
+      "id": 1472262548,
+      "name": "openscad",
+      "full_name": "nunes1545/openscad",
+      "description": "Openscad: parametric 3D CAD modeler for Windows 10/11, with script-based geometry, real-time preview, customizer parameters and STL export for makers and 3D printing workflows.",
+      "html_url": "https://github.com/nunes1545/openscad",
+      "homepage": "https://nunes1545.github.io/openscad/",
+      "stars": 84,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "openscad",
+        "openscad-extension",
+        "openscad-language",
+        "openscad-language-support",
+        "openscad-library",
+        "productivity",
+        "software",
+        "software-engineering",
+        "utilities",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "created_at": "2026-11-25T19:41:37Z",
+      "updated_at": "2026-11-29T23:42:05Z",
+      "pushed_at": "2026-11-28T18:29:04Z"
     },
     {
       "id": 1434014736,
@@ -32970,42 +33148,6 @@
       "created_at": "2026-11-24T09:38:46Z",
       "updated_at": "2026-11-28T10:27:57Z",
       "pushed_at": "2026-11-24T09:39:41Z"
-    },
-    {
-      "id": 1472262893,
-      "name": "jetbrains-mps",
-      "full_name": "snowgit4329/jetbrains-mps",
-      "description": "Jetbrains Mps: language-oriented programming environment for Windows 10/11, with projectional editing, domain-specific language builders, constraint and type system rules and generator transformations for software language engineers.",
-      "html_url": "https://github.com/snowgit4329/jetbrains-mps",
-      "homepage": "https://snowgit4329.github.io/jetbrains-mps/",
-      "stars": 61,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "android-studio",
-        "jetbrains",
-        "jetbrains-academy",
-        "jetbrains-clion",
-        "jetbrains-compose",
-        "jetbrains-datagrip",
-        "jetbrains-desktop",
-        "jetbrains-exposed",
-        "jetbrains-fleet",
-        "jetbrains-goland",
-        "jetbrains-idea",
-        "jetbrains-ides",
-        "jetbrains-intellij",
-        "jetbrains-mono",
-        "jetbrains-mps",
-        "jetbrains-plugin",
-        "jetbrains-plugins",
-        "jetbrains-pycharm",
-        "jetbrains-rider",
-        "jetbrains-theme"
-      ],
-      "created_at": "2026-11-25T19:41:56Z",
-      "updated_at": "2026-11-29T16:42:08Z",
-      "pushed_at": "2026-11-28T18:29:27Z"
     },
     {
       "id": 1399378829,
