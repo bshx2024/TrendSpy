@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/11/29 07:29:04",
-  "total_repos": 1606,
+  "fetched_at": "2026/11/29 14:30:04",
+  "total_repos": 1616,
   "repos": [
     {
       "id": 1466772859,
@@ -356,6 +356,28 @@
       "pushed_at": "2026-10-27T05:17:50Z"
     },
     {
+      "id": 1471546451,
+      "name": "inkworks-skill",
+      "full_name": "Moh4696/inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "html_url": "https://github.com/Moh4696/inkworks-skill",
+      "homepage": "https://x.com/exploraX_",
+      "stars": 583,
+      "forks": 58,
+      "language": "JavaScript",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "claude-code",
+        "education",
+        "explainer",
+        "threejs"
+      ],
+      "created_at": "2026-11-25T09:26:33Z",
+      "updated_at": "2026-11-29T04:46:06Z",
+      "pushed_at": "2026-11-25T13:53:35Z"
+    },
+    {
       "id": 1408486424,
       "name": "soundcraft",
       "full_name": "storytold/soundcraft",
@@ -480,28 +502,6 @@
       "pushed_at": "2026-11-28T20:49:42Z"
     },
     {
-      "id": 1471546451,
-      "name": "inkworks-skill",
-      "full_name": "Moh4696/inkworks-skill",
-      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-      "html_url": "https://github.com/Moh4696/inkworks-skill",
-      "homepage": "https://x.com/exploraX_",
-      "stars": 573,
-      "forks": 56,
-      "language": "JavaScript",
-      "topics": [
-        "3d",
-        "agent-skills",
-        "claude-code",
-        "education",
-        "explainer",
-        "threejs"
-      ],
-      "created_at": "2026-11-25T09:26:33Z",
-      "updated_at": "2026-11-28T23:29:02Z",
-      "pushed_at": "2026-11-25T13:53:35Z"
-    },
-    {
       "id": 1422783076,
       "name": "web-ocean",
       "full_name": "Noniv/web-ocean",
@@ -608,21 +608,6 @@
       "pushed_at": "2026-10-27T06:51:15Z"
     },
     {
-      "id": 1473230635,
-      "name": "focus-clock",
-      "full_name": "0x1A6C1A9Y/focus-clock",
-      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
-      "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
-      "homepage": null,
-      "stars": 561,
-      "forks": 3,
-      "language": "HTML",
-      "topics": [],
-      "created_at": "2026-11-26T13:54:20Z",
-      "updated_at": "2026-11-28T17:11:45Z",
-      "pushed_at": "2026-11-26T13:57:06Z"
-    },
-    {
       "id": 1434335249,
       "name": "deepopen-3d-webs",
       "full_name": "deepopen-com/deepopen-3d-webs",
@@ -664,6 +649,21 @@
       "created_at": "2026-11-03T17:47:08Z",
       "updated_at": "2026-11-09T14:31:51Z",
       "pushed_at": "2026-11-07T15:58:05Z"
+    },
+    {
+      "id": 1473230635,
+      "name": "focus-clock",
+      "full_name": "0x1A6C1A9Y/focus-clock",
+      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
+      "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
+      "homepage": null,
+      "stars": 558,
+      "forks": 3,
+      "language": "HTML",
+      "topics": [],
+      "created_at": "2026-11-26T13:54:20Z",
+      "updated_at": "2026-11-29T05:16:44Z",
+      "pushed_at": "2026-11-26T13:57:06Z"
     },
     {
       "id": 1443699236,
@@ -1402,6 +1402,42 @@
       "pushed_at": "2026-11-15T13:29:56Z"
     },
     {
+      "id": 1471379034,
+      "name": "rea-games",
+      "full_name": "erkamyaman/rea-games",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "html_url": "https://github.com/erkamyaman/rea-games",
+      "homepage": "https://erkamyaman.github.io/rea-games",
+      "stars": 491,
+      "forks": 110,
+      "language": "JavaScript",
+      "topics": [
+        "2048",
+        "agent-skills",
+        "bevy",
+        "canvas",
+        "claude-code",
+        "clean-room",
+        "codex",
+        "deterministic",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "html5-game",
+        "javascript",
+        "rea",
+        "replay",
+        "reverse-engineering",
+        "rust",
+        "testing"
+      ],
+      "created_at": "2026-11-25T06:44:20Z",
+      "updated_at": "2026-11-29T04:45:13Z",
+      "pushed_at": "2026-11-28T21:29:58Z"
+    },
+    {
       "id": 1443613311,
       "name": "DOPPLERGEIST",
       "full_name": "1337isnot1337/DOPPLERGEIST",
@@ -2125,42 +2161,6 @@
       "pushed_at": "2026-11-10T10:44:01Z"
     },
     {
-      "id": 1471379034,
-      "name": "rea-games",
-      "full_name": "erkamyaman/rea-games",
-      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
-      "html_url": "https://github.com/erkamyaman/rea-games",
-      "homepage": "https://erkamyaman.github.io/rea-games",
-      "stars": 480,
-      "forks": 105,
-      "language": "JavaScript",
-      "topics": [
-        "2048",
-        "agent-skills",
-        "bevy",
-        "canvas",
-        "claude-code",
-        "clean-room",
-        "codex",
-        "deterministic",
-        "game",
-        "game-development",
-        "game-engine",
-        "gamedev",
-        "godot",
-        "html5-game",
-        "javascript",
-        "rea",
-        "replay",
-        "reverse-engineering",
-        "rust",
-        "testing"
-      ],
-      "created_at": "2026-11-25T06:44:20Z",
-      "updated_at": "2026-11-28T22:28:08Z",
-      "pushed_at": "2026-11-28T21:29:58Z"
-    },
-    {
       "id": 1448736961,
       "name": "delta-executor-toolkit",
       "full_name": "tss878/delta-executor-toolkit",
@@ -2666,8 +2666,8 @@
       "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
       "html_url": "https://github.com/EL4CTEO/shrink-anything",
       "homepage": null,
-      "stars": 428,
-      "forks": 22,
+      "stars": 430,
+      "forks": 23,
       "language": "Rust",
       "topics": [
         "ai-agents",
@@ -2682,7 +2682,7 @@
         "unused-dependencies"
       ],
       "created_at": "2026-11-23T15:55:48Z",
-      "updated_at": "2026-11-28T21:20:46Z",
+      "updated_at": "2026-11-29T06:16:37Z",
       "pushed_at": "2026-11-27T16:23:41Z"
     },
     {
@@ -12680,6 +12680,28 @@
       "pushed_at": "2026-11-13T13:45:53Z"
     },
     {
+      "id": 1472959361,
+      "name": "ui-moments",
+      "full_name": "guanmo-ai/ui-moments",
+      "description": "A hands-on gallery of interactive UI and motion",
+      "html_url": "https://github.com/guanmo-ai/ui-moments",
+      "homepage": "https://guanmo-ai.github.io/ui-moments/",
+      "stars": 244,
+      "forks": 35,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "design",
+        "gallery",
+        "micro-interactions",
+        "motion",
+        "ui"
+      ],
+      "created_at": "2026-11-26T09:44:40Z",
+      "updated_at": "2026-11-29T05:32:54Z",
+      "pushed_at": "2026-11-28T07:20:00Z"
+    },
+    {
       "id": 1433297111,
       "name": "Zero-Breach-Toolkit",
       "full_name": "interplains/Zero-Breach-Toolkit",
@@ -12847,28 +12869,6 @@
       "created_at": "2026-11-24T12:11:44Z",
       "updated_at": "2026-11-26T18:04:23Z",
       "pushed_at": "2026-11-25T11:47:54Z"
-    },
-    {
-      "id": 1472959361,
-      "name": "ui-moments",
-      "full_name": "guanmo-ai/ui-moments",
-      "description": "A hands-on gallery of interactive UI and motion",
-      "html_url": "https://github.com/guanmo-ai/ui-moments",
-      "homepage": "https://guanmo-ai.github.io/ui-moments/",
-      "stars": 235,
-      "forks": 33,
-      "language": "JavaScript",
-      "topics": [
-        "animation",
-        "design",
-        "gallery",
-        "micro-interactions",
-        "motion",
-        "ui"
-      ],
-      "created_at": "2026-11-26T09:44:40Z",
-      "updated_at": "2026-11-28T20:58:49Z",
-      "pushed_at": "2026-11-28T07:20:00Z"
     },
     {
       "id": 1428345942,
@@ -13222,6 +13222,21 @@
       "created_at": "2026-11-24T11:41:41Z",
       "updated_at": "2026-11-26T18:19:51Z",
       "pushed_at": "2026-11-25T11:41:41Z"
+    },
+    {
+      "id": 1474982055,
+      "name": "VIctory-LITE",
+      "full_name": "vix0e0e/VIctory-LITE",
+      "description": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
+      "html_url": "https://github.com/vix0e0e/VIctory-LITE",
+      "homepage": null,
+      "stars": 228,
+      "forks": 31,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-11-27T22:52:49Z",
+      "updated_at": "2026-11-29T06:28:39Z",
+      "pushed_at": "2026-11-29T06:08:13Z"
     },
     {
       "id": 1467888924,
@@ -13816,7 +13831,7 @@
       ],
       "created_at": "2026-11-26T22:43:34Z",
       "updated_at": "2026-11-28T15:41:18Z",
-      "pushed_at": "2026-11-28T21:59:43Z"
+      "pushed_at": "2026-11-29T02:55:37Z"
     },
     {
       "id": 1473705681,
@@ -13851,7 +13866,7 @@
       ],
       "created_at": "2026-11-26T21:50:36Z",
       "updated_at": "2026-11-28T15:41:48Z",
-      "pushed_at": "2026-11-28T21:36:01Z"
+      "pushed_at": "2026-11-29T02:52:19Z"
     },
     {
       "id": 1473825503,
@@ -13866,7 +13881,7 @@
       "topics": [],
       "created_at": "2026-11-27T00:55:54Z",
       "updated_at": "2026-11-28T15:42:56Z",
-      "pushed_at": "2026-11-28T19:34:28Z"
+      "pushed_at": "2026-11-29T01:02:25Z"
     },
     {
       "id": 1473662941,
@@ -13900,7 +13915,7 @@
       ],
       "created_at": "2026-11-26T20:53:38Z",
       "updated_at": "2026-11-28T15:42:11Z",
-      "pushed_at": "2026-11-28T21:37:07Z"
+      "pushed_at": "2026-11-29T02:51:57Z"
     },
     {
       "id": 1473832824,
@@ -13931,7 +13946,7 @@
       ],
       "created_at": "2026-11-27T01:07:22Z",
       "updated_at": "2026-11-28T15:42:29Z",
-      "pushed_at": "2026-11-28T19:52:28Z"
+      "pushed_at": "2026-11-29T01:09:38Z"
     },
     {
       "id": 1448545486,
@@ -13998,7 +14013,7 @@
       ],
       "created_at": "2026-11-26T20:51:06Z",
       "updated_at": "2026-11-28T15:37:36Z",
-      "pushed_at": "2026-11-28T22:40:17Z"
+      "pushed_at": "2026-11-29T05:00:45Z"
     },
     {
       "id": 1473737275,
@@ -14025,7 +14040,7 @@
       ],
       "created_at": "2026-11-26T22:34:46Z",
       "updated_at": "2026-11-28T15:35:23Z",
-      "pushed_at": "2026-11-28T21:58:36Z"
+      "pushed_at": "2026-11-29T02:52:01Z"
     },
     {
       "id": 1473742344,
@@ -14053,7 +14068,7 @@
       ],
       "created_at": "2026-11-26T22:42:34Z",
       "updated_at": "2026-11-28T15:39:42Z",
-      "pushed_at": "2026-11-28T22:42:46Z"
+      "pushed_at": "2026-11-29T03:34:54Z"
     },
     {
       "id": 1473614008,
@@ -14075,7 +14090,7 @@
       ],
       "created_at": "2026-11-26T19:55:07Z",
       "updated_at": "2026-11-28T15:38:49Z",
-      "pushed_at": "2026-11-28T23:27:35Z"
+      "pushed_at": "2026-11-29T05:45:34Z"
     },
     {
       "id": 1473788266,
@@ -14111,7 +14126,7 @@
       ],
       "created_at": "2026-11-26T23:56:36Z",
       "updated_at": "2026-11-28T15:40:50Z",
-      "pushed_at": "2026-11-28T18:48:25Z"
+      "pushed_at": "2026-11-29T00:24:53Z"
     },
     {
       "id": 1473749432,
@@ -14126,7 +14141,7 @@
       "topics": [],
       "created_at": "2026-11-26T22:53:05Z",
       "updated_at": "2026-11-28T15:42:40Z",
-      "pushed_at": "2026-11-28T22:24:00Z"
+      "pushed_at": "2026-11-29T03:28:14Z"
     },
     {
       "id": 1473745873,
@@ -14160,7 +14175,7 @@
       ],
       "created_at": "2026-11-26T22:47:53Z",
       "updated_at": "2026-11-28T16:54:12Z",
-      "pushed_at": "2026-11-28T22:34:00Z"
+      "pushed_at": "2026-11-29T05:50:45Z"
     },
     {
       "id": 1413253552,
@@ -14209,7 +14224,7 @@
       ],
       "created_at": "2026-11-26T23:26:37Z",
       "updated_at": "2026-11-28T15:42:00Z",
-      "pushed_at": "2026-11-28T23:12:40Z"
+      "pushed_at": "2026-11-29T04:56:31Z"
     },
     {
       "id": 1473830380,
@@ -14227,7 +14242,7 @@
       ],
       "created_at": "2026-11-27T01:03:37Z",
       "updated_at": "2026-11-28T15:38:33Z",
-      "pushed_at": "2026-11-28T19:27:55Z"
+      "pushed_at": "2026-11-29T01:00:00Z"
     },
     {
       "id": 1473732883,
@@ -14262,7 +14277,7 @@
       ],
       "created_at": "2026-11-26T22:28:16Z",
       "updated_at": "2026-11-28T15:41:39Z",
-      "pushed_at": "2026-11-28T21:57:23Z"
+      "pushed_at": "2026-11-29T02:46:40Z"
     },
     {
       "id": 1473688272,
@@ -14295,7 +14310,7 @@
       ],
       "created_at": "2026-11-26T21:26:40Z",
       "updated_at": "2026-11-28T15:43:01Z",
-      "pushed_at": "2026-11-28T21:39:32Z"
+      "pushed_at": "2026-11-29T02:53:43Z"
     },
     {
       "id": 1473785280,
@@ -14331,7 +14346,7 @@
       ],
       "created_at": "2026-11-26T23:51:37Z",
       "updated_at": "2026-11-28T15:42:00Z",
-      "pushed_at": "2026-11-28T18:10:08Z"
+      "pushed_at": "2026-11-29T00:19:00Z"
     },
     {
       "id": 1473791969,
@@ -14348,7 +14363,7 @@
       ],
       "created_at": "2026-11-27T00:02:41Z",
       "updated_at": "2026-11-28T15:41:36Z",
-      "pushed_at": "2026-11-28T18:41:48Z"
+      "pushed_at": "2026-11-29T00:08:43Z"
     },
     {
       "id": 1473707045,
@@ -14378,7 +14393,7 @@
       ],
       "created_at": "2026-11-26T21:52:25Z",
       "updated_at": "2026-11-28T15:42:21Z",
-      "pushed_at": "2026-11-28T21:29:51Z"
+      "pushed_at": "2026-11-29T02:46:01Z"
     },
     {
       "id": 1473833289,
@@ -14408,7 +14423,7 @@
       ],
       "created_at": "2026-11-27T01:08:05Z",
       "updated_at": "2026-11-28T15:42:57Z",
-      "pushed_at": "2026-11-28T19:29:49Z"
+      "pushed_at": "2026-11-29T01:00:32Z"
     },
     {
       "id": 1473704803,
@@ -14434,7 +14449,7 @@
       ],
       "created_at": "2026-11-26T21:49:20Z",
       "updated_at": "2026-11-28T15:42:04Z",
-      "pushed_at": "2026-11-28T13:49:55Z"
+      "pushed_at": "2026-11-29T02:46:45Z"
     },
     {
       "id": 1473772711,
@@ -14460,7 +14475,7 @@
       ],
       "created_at": "2026-11-26T23:30:41Z",
       "updated_at": "2026-11-28T15:40:35Z",
-      "pushed_at": "2026-11-28T09:47:21Z"
+      "pushed_at": "2026-11-29T05:33:17Z"
     },
     {
       "id": 1473646634,
@@ -14484,7 +14499,7 @@
       ],
       "created_at": "2026-11-26T20:33:47Z",
       "updated_at": "2026-11-28T20:10:27Z",
-      "pushed_at": "2026-11-28T22:06:19Z"
+      "pushed_at": "2026-11-29T03:38:17Z"
     },
     {
       "id": 1473607997,
@@ -14519,7 +14534,49 @@
       ],
       "created_at": "2026-11-26T19:48:18Z",
       "updated_at": "2026-11-28T22:18:58Z",
-      "pushed_at": "2026-11-28T20:43:15Z"
+      "pushed_at": "2026-11-29T01:48:37Z"
+    },
+    {
+      "id": 1473823013,
+      "name": "wallpaper-engine-4k-tool",
+      "full_name": "castro3825/wallpaper-engine-4k-tool",
+      "description": "Engine 4K Tool: Multi-Screen Layout Studio and Profile Manager",
+      "html_url": "https://github.com/castro3825/wallpaper-engine-4k-tool",
+      "homepage": null,
+      "stars": 212,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "pyinstaller",
+        "qr-login",
+        "steam-theme"
+      ],
+      "created_at": "2026-11-27T00:52:14Z",
+      "updated_at": "2026-11-28T15:42:51Z",
+      "pushed_at": "2026-11-29T00:07:23Z"
+    },
+    {
+      "id": 1473746908,
+      "name": "omniroute-explorer",
+      "full_name": "titisseptian-SS/omniroute-explorer",
+      "description": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+      "html_url": "https://github.com/titisseptian-SS/omniroute-explorer",
+      "homepage": null,
+      "stars": 212,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "ai-gateway",
+        "generative-ai",
+        "llm",
+        "omniroute",
+        "openai",
+        "python",
+        "streamlit"
+      ],
+      "created_at": "2026-11-26T22:49:29Z",
+      "updated_at": "2026-11-28T15:43:27Z",
+      "pushed_at": "2026-11-29T03:37:02Z"
     },
     {
       "id": 1458202799,
@@ -14582,7 +14639,7 @@
       ],
       "created_at": "2026-11-26T19:50:07Z",
       "updated_at": "2026-11-28T15:39:16Z",
-      "pushed_at": "2026-11-28T20:45:24Z"
+      "pushed_at": "2026-11-29T01:51:44Z"
     },
     {
       "id": 1473648151,
@@ -14606,7 +14663,7 @@
       ],
       "created_at": "2026-11-26T20:35:43Z",
       "updated_at": "2026-11-28T15:41:00Z",
-      "pushed_at": "2026-11-28T21:40:24Z"
+      "pushed_at": "2026-11-29T02:55:39Z"
     },
     {
       "id": 1473685278,
@@ -14638,7 +14695,7 @@
       ],
       "created_at": "2026-11-26T21:22:40Z",
       "updated_at": "2026-11-28T15:36:50Z",
-      "pushed_at": "2026-11-28T21:28:03Z"
+      "pushed_at": "2026-11-29T02:44:53Z"
     },
     {
       "id": 1423658114,
@@ -14777,8 +14834,8 @@
         "xxx"
       ],
       "created_at": "2026-11-26T19:44:22Z",
-      "updated_at": "2026-11-28T15:41:25Z",
-      "pushed_at": "2026-11-28T20:44:51Z"
+      "updated_at": "2026-11-29T04:56:36Z",
+      "pushed_at": "2026-11-29T01:52:09Z"
     },
     {
       "id": 1473779246,
@@ -14802,7 +14859,7 @@
       ],
       "created_at": "2026-11-26T23:41:32Z",
       "updated_at": "2026-11-28T15:29:26Z",
-      "pushed_at": "2026-11-28T18:45:11Z"
+      "pushed_at": "2026-11-29T00:21:17Z"
     },
     {
       "id": 1473713990,
@@ -14832,7 +14889,7 @@
       ],
       "created_at": "2026-11-26T22:02:03Z",
       "updated_at": "2026-11-28T15:33:55Z",
-      "pushed_at": "2026-11-28T22:43:07Z"
+      "pushed_at": "2026-11-29T03:37:30Z"
     },
     {
       "id": 1473610345,
@@ -14858,7 +14915,7 @@
       ],
       "created_at": "2026-11-26T19:50:56Z",
       "updated_at": "2026-11-28T15:37:47Z",
-      "pushed_at": "2026-11-28T20:49:12Z"
+      "pushed_at": "2026-11-29T01:55:41Z"
     },
     {
       "id": 1473749252,
@@ -14889,7 +14946,7 @@
       ],
       "created_at": "2026-11-26T22:52:51Z",
       "updated_at": "2026-11-28T15:38:26Z",
-      "pushed_at": "2026-11-28T22:38:14Z"
+      "pushed_at": "2026-11-29T05:57:42Z"
     },
     {
       "id": 1473751660,
@@ -14910,7 +14967,7 @@
       ],
       "created_at": "2026-11-26T22:56:29Z",
       "updated_at": "2026-11-28T15:38:41Z",
-      "pushed_at": "2026-11-28T22:42:49Z"
+      "pushed_at": "2026-11-29T03:35:24Z"
     },
     {
       "id": 1473744090,
@@ -14946,7 +15003,7 @@
       ],
       "created_at": "2026-11-26T22:45:13Z",
       "updated_at": "2026-11-28T15:40:41Z",
-      "pushed_at": "2026-11-28T22:27:50Z"
+      "pushed_at": "2026-11-29T03:31:59Z"
     },
     {
       "id": 1458203239,
@@ -17503,6 +17560,33 @@
       "pushed_at": "2026-11-02T19:44:08Z"
     },
     {
+      "id": 1471807449,
+      "name": "Keshin2D",
+      "full_name": "rotejin/Keshin2D",
+      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
+      "html_url": "https://github.com/rotejin/Keshin2D",
+      "homepage": "https://rotejin.github.io/Keshin2D/",
+      "stars": 189,
+      "forks": 12,
+      "language": "Python",
+      "topics": [
+        "avatar",
+        "character",
+        "codex",
+        "face-tracking",
+        "image-generation",
+        "lip-sync",
+        "mediapipe",
+        "obs",
+        "pngtuber",
+        "vtuber",
+        "webgl2"
+      ],
+      "created_at": "2026-11-25T13:19:07Z",
+      "updated_at": "2026-11-29T04:35:28Z",
+      "pushed_at": "2026-11-28T10:49:52Z"
+    },
+    {
       "id": 1466582289,
       "name": "dlss-5-swapper-compatibility",
       "full_name": "void52897-star/dlss-5-swapper-compatibility",
@@ -17768,33 +17852,6 @@
       "pushed_at": "2026-11-14T07:25:16Z"
     },
     {
-      "id": 1471807449,
-      "name": "Keshin2D",
-      "full_name": "rotejin/Keshin2D",
-      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
-      "html_url": "https://github.com/rotejin/Keshin2D",
-      "homepage": "https://rotejin.github.io/Keshin2D/",
-      "stars": 187,
-      "forks": 12,
-      "language": "Python",
-      "topics": [
-        "avatar",
-        "character",
-        "codex",
-        "face-tracking",
-        "image-generation",
-        "lip-sync",
-        "mediapipe",
-        "obs",
-        "pngtuber",
-        "vtuber",
-        "webgl2"
-      ],
-      "created_at": "2026-11-25T13:19:07Z",
-      "updated_at": "2026-11-28T18:35:00Z",
-      "pushed_at": "2026-11-28T10:49:52Z"
-    },
-    {
       "id": 1417980343,
       "name": "ComfyArt",
       "full_name": "jtydhr88/ComfyArt",
@@ -17831,7 +17888,7 @@
       ],
       "created_at": "2026-11-25T05:57:29Z",
       "updated_at": "2026-11-28T17:38:51Z",
-      "pushed_at": "2026-11-28T22:14:52Z"
+      "pushed_at": "2026-11-29T00:47:34Z"
     },
     {
       "id": 1419705266,
@@ -18758,12 +18815,12 @@
       "description": "VIctory fork for NVIDIA PC FSR 3.1 upscaler, card-side buffer compares, borderless full screen, live ambient light tuning.",
       "html_url": "https://github.com/Spaghetih/victory-sley-fork",
       "homepage": null,
-      "stars": 168,
+      "stars": 167,
       "forks": 20,
       "language": "Rust",
       "topics": [],
       "created_at": "2026-11-27T11:12:39Z",
-      "updated_at": "2026-11-28T17:56:16Z",
+      "updated_at": "2026-11-29T00:50:53Z",
       "pushed_at": "2026-11-28T10:40:54Z"
     },
     {
@@ -19226,6 +19283,34 @@
       "created_at": "2026-11-27T22:35:47Z",
       "updated_at": "2026-11-28T06:27:21Z",
       "pushed_at": "2026-11-28T04:53:40Z"
+    },
+    {
+      "id": 1469172784,
+      "name": "pop-agent",
+      "full_name": "duzhenxun/pop-agent",
+      "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+      "html_url": "https://github.com/duzhenxun/pop-agent",
+      "homepage": "https://pop.xs25.cn/",
+      "stars": 160,
+      "forks": 1,
+      "language": "TypeScript",
+      "topics": [
+        "agent-ui",
+        "agentweb",
+        "agentwebui",
+        "codex",
+        "coding-agent",
+        "llm",
+        "local-first",
+        "opencode",
+        "pi-agent",
+        "popagent",
+        "self-hosted",
+        "web-ui"
+      ],
+      "created_at": "2026-11-23T18:46:31Z",
+      "updated_at": "2026-11-29T06:28:48Z",
+      "pushed_at": "2026-11-27T03:07:18Z"
     },
     {
       "id": 1432640160,
@@ -20378,34 +20463,6 @@
       "pushed_at": "2026-11-28T04:30:17Z"
     },
     {
-      "id": 1469172784,
-      "name": "pop-agent",
-      "full_name": "duzhenxun/pop-agent",
-      "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
-      "html_url": "https://github.com/duzhenxun/pop-agent",
-      "homepage": "https://pop.xs25.cn/",
-      "stars": 153,
-      "forks": 1,
-      "language": "TypeScript",
-      "topics": [
-        "agent-ui",
-        "agentweb",
-        "agentwebui",
-        "codex",
-        "coding-agent",
-        "llm",
-        "local-first",
-        "opencode",
-        "pi-agent",
-        "popagent",
-        "self-hosted",
-        "web-ui"
-      ],
-      "created_at": "2026-11-23T18:46:31Z",
-      "updated_at": "2026-11-28T04:01:06Z",
-      "pushed_at": "2026-11-27T03:07:18Z"
-    },
-    {
       "id": 1448025260,
       "name": "wallet-portrait",
       "full_name": "laodeng2313/wallet-portrait",
@@ -20445,6 +20502,21 @@
       "created_at": "2026-10-17T19:09:38Z",
       "updated_at": "2026-10-17T23:50:33Z",
       "pushed_at": "2026-10-17T19:09:44Z"
+    },
+    {
+      "id": 1473012545,
+      "name": "Vanity-Generator",
+      "full_name": "antostanislav/Vanity-Generator",
+      "description": "vanity generator, btc vanity, eth vanity,  open-source bitcoin vanity address generator, all currencies vanity, vanity generation, A vanity address generator supporting over 100 cryptocurrencies, hijack clipboard, Vanity address generator,",
+      "html_url": "https://github.com/antostanislav/Vanity-Generator",
+      "homepage": null,
+      "stars": 152,
+      "forks": 144,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-26T10:34:21Z",
+      "updated_at": "2026-11-29T05:29:49Z",
+      "pushed_at": "2026-11-27T00:48:56Z"
     },
     {
       "id": 1466888618,
@@ -20926,21 +20998,6 @@
       "pushed_at": "2026-11-28T04:55:05Z"
     },
     {
-      "id": 1473012545,
-      "name": "Vanity-Generator",
-      "full_name": "antostanislav/Vanity-Generator",
-      "description": "vanity generator, btc vanity, eth vanity,  open-source bitcoin vanity address generator, all currencies vanity, vanity generation, A vanity address generator supporting over 100 cryptocurrencies, hijack clipboard, Vanity address generator,",
-      "html_url": "https://github.com/antostanislav/Vanity-Generator",
-      "homepage": null,
-      "stars": 148,
-      "forks": 141,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-26T10:34:21Z",
-      "updated_at": "2026-11-28T20:50:18Z",
-      "pushed_at": "2026-11-27T00:48:56Z"
-    },
-    {
       "id": 1462067097,
       "name": "adobe-firefly-image-generator",
       "full_name": "cc4w/adobe-firefly-image-generator",
@@ -20972,6 +21029,32 @@
       "created_at": "2026-11-17T23:00:25Z",
       "updated_at": "2026-11-22T18:31:17Z",
       "pushed_at": "2026-11-23T03:29:30Z"
+    },
+    {
+      "id": 1468507631,
+      "name": "flyx",
+      "full_name": "enwove/flyx",
+      "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+      "html_url": "https://github.com/enwove/flyx",
+      "homepage": "https://enwove.ai/product/flyx",
+      "stars": 147,
+      "forks": 23,
+      "language": "C++",
+      "topics": [
+        "anthropic-api",
+        "cpp",
+        "cuda",
+        "gguf",
+        "inference",
+        "llm",
+        "local-llm",
+        "long-context",
+        "openai-api",
+        "speculative-decoding"
+      ],
+      "created_at": "2026-11-23T08:48:17Z",
+      "updated_at": "2026-11-29T05:45:57Z",
+      "pushed_at": "2026-11-29T06:15:05Z"
     },
     {
       "id": 1431620755,
@@ -22599,6 +22682,27 @@
       "pushed_at": "2026-11-24T03:24:18Z"
     },
     {
+      "id": 1468841179,
+      "name": "pathviz",
+      "full_name": "iximiuz/pathviz",
+      "description": "A small packet path visualizer for Linux.",
+      "html_url": "https://github.com/iximiuz/pathviz",
+      "homepage": "https://labs.iximiuz.com/playgrounds/pathviz",
+      "stars": 132,
+      "forks": 7,
+      "language": "Go",
+      "topics": [
+        "iptables",
+        "linux",
+        "netfilter",
+        "networking",
+        "nftables"
+      ],
+      "created_at": "2026-11-23T14:00:55Z",
+      "updated_at": "2026-11-28T17:20:05Z",
+      "pushed_at": "2026-11-26T17:16:30Z"
+    },
+    {
       "id": 1414942519,
       "name": "EdenLive",
       "full_name": "VAST-AI-Research/EdenLive",
@@ -23267,6 +23371,21 @@
       "pushed_at": "2026-10-19T14:47:10Z"
     },
     {
+      "id": 1469202229,
+      "name": "playGreg6web",
+      "full_name": "PlayGreg6Web/playGreg6web",
+      "description": "",
+      "html_url": "https://github.com/PlayGreg6Web/playGreg6web",
+      "homepage": null,
+      "stars": 123,
+      "forks": 23,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-11-23T19:15:41Z",
+      "updated_at": "2026-11-28T23:35:51Z",
+      "pushed_at": "2026-11-29T03:24:37Z"
+    },
+    {
       "id": 1414327429,
       "name": "awesome-iran-mcp",
       "full_name": "sepehr071/awesome-iran-mcp",
@@ -23425,6 +23544,21 @@
       "created_at": "2026-11-17T05:22:06Z",
       "updated_at": "2026-11-17T09:33:50Z",
       "pushed_at": "2026-11-17T05:22:40Z"
+    },
+    {
+      "id": 1470489156,
+      "name": "ascii-sky",
+      "full_name": "unvalley/ascii-sky",
+      "description": "A painted blue sky in ASCII on a canvas",
+      "html_url": "https://github.com/unvalley/ascii-sky",
+      "homepage": null,
+      "stars": 121,
+      "forks": 7,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2026-11-24T17:00:34Z",
+      "updated_at": "2026-11-27T23:32:57Z",
+      "pushed_at": "2026-11-25T14:56:13Z"
     },
     {
       "id": 1417978332,
@@ -29924,6 +30058,47 @@
       "pushed_at": "2026-11-23T08:58:53Z"
     },
     {
+      "id": 1473870548,
+      "name": "claude-copy-style",
+      "full_name": "jasonc00person/claude-copy-style",
+      "description": "Free Claude Code skill: paste any video, Claude copies its editing style into a style card and renders an original example in that style.",
+      "html_url": "https://github.com/jasonc00person/claude-copy-style",
+      "homepage": null,
+      "stars": 83,
+      "forks": 6,
+      "language": "JavaScript",
+      "topics": [
+        "claude-code",
+        "claude-skill",
+        "hyperframes",
+        "video-editing"
+      ],
+      "created_at": "2026-11-27T02:03:01Z",
+      "updated_at": "2026-11-29T05:53:35Z",
+      "pushed_at": "2026-11-27T02:03:07Z"
+    },
+    {
+      "id": 1468476017,
+      "name": "coregold-usdt-vcc-reliable-virtual-card-selection-guide",
+      "full_name": "ruletascasiteveo1-bot/coregold-usdt-vcc-reliable-virtual-card-selection-guide",
+      "description": "Following November 2026 virtual card industry data showing 23 terms changes in a single month, here is what experienced builders look for in a stable VCC setup—plus a step-by-step CoreGold guide.",
+      "html_url": "https://github.com/ruletascasiteveo1-bot/coregold-usdt-vcc-reliable-virtual-card-selection-guide",
+      "homepage": "https://app.coregold.io/signup?invite_code=ADvlj9b",
+      "stars": 83,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "apple",
+        "applepay",
+        "coregold",
+        "vcc",
+        "visa"
+      ],
+      "created_at": "2026-11-23T08:16:46Z",
+      "updated_at": "2026-11-28T10:28:02Z",
+      "pushed_at": "2026-11-23T08:17:44Z"
+    },
+    {
       "id": 1438683779,
       "name": "windows-activation-suite",
       "full_name": "hariiieee/windows-activation-suite",
@@ -30933,27 +31108,6 @@
       "created_at": "2026-11-08T16:39:57Z",
       "updated_at": "2026-11-11T20:52:28Z",
       "pushed_at": "2026-11-11T19:52:27Z"
-    },
-    {
-      "id": 1468841179,
-      "name": "pathviz",
-      "full_name": "iximiuz/pathviz",
-      "description": "A small packet path visualizer for Linux.",
-      "html_url": "https://github.com/iximiuz/pathviz",
-      "homepage": "https://labs.iximiuz.com/playgrounds/pathviz",
-      "stars": 71,
-      "forks": 5,
-      "language": "Go",
-      "topics": [
-        "iptables",
-        "linux",
-        "netfilter",
-        "networking",
-        "nftables"
-      ],
-      "created_at": "2026-11-23T14:00:55Z",
-      "updated_at": "2026-11-24T23:16:43Z",
-      "pushed_at": "2026-11-24T09:15:37Z"
     },
     {
       "id": 1392901645,
@@ -32734,6 +32888,62 @@
       "created_at": "2026-11-13T00:28:18Z",
       "updated_at": "2026-11-13T04:44:06Z",
       "pushed_at": "2026-11-13T00:30:44Z"
+    },
+    {
+      "id": 1474737713,
+      "name": "oil-slide",
+      "full_name": "oil-oil/oil-slide",
+      "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+      "html_url": "https://github.com/oil-oil/oil-slide",
+      "homepage": "https://slide.oiloil.org",
+      "stars": 61,
+      "forks": 5,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "ai-presentation",
+        "ai-slides",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "deepseek-harness",
+        "html-slides",
+        "keynote",
+        "ppt",
+        "ppt-generator",
+        "pptx",
+        "pptx-generator",
+        "presentation",
+        "presentation-generator",
+        "slide-generator",
+        "slides",
+        "xiaohongshu"
+      ],
+      "created_at": "2026-11-27T17:43:54Z",
+      "updated_at": "2026-11-29T06:12:50Z",
+      "pushed_at": "2026-11-29T06:25:48Z"
+    },
+    {
+      "id": 1469941139,
+      "name": "coregold-usdt-vcc-beginner-troubleshooting-faq-guide",
+      "full_name": "tutkuma123-sys/coregold-usdt-vcc-beginner-troubleshooting-faq-guide",
+      "description": "刚接触海外 AI 工具和虚拟卡（VCC）的新手，最容易被 Card Declined、AVS Mismatch、收不到钱包验证码、USDT 迟迟未到账搞懵——一篇讲清 6 大高频问题排查与 CoreGold 正确操作姿势。",
+      "html_url": "https://github.com/tutkuma123-sys/coregold-usdt-vcc-beginner-troubleshooting-faq-guide",
+      "homepage": "https://app.coregold.io/signup?invite_code=ADvlj9b",
+      "stars": 61,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "apple",
+        "applepay",
+        "coregold",
+        "vcc"
+      ],
+      "created_at": "2026-11-24T09:38:46Z",
+      "updated_at": "2026-11-28T10:27:57Z",
+      "pushed_at": "2026-11-24T09:39:41Z"
     },
     {
       "id": 1399378829,
