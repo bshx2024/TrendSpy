@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/1 04:58:21",
-  "total_repos": 1679,
+  "fetched_at": "2026/12/1 18:29:43",
+  "total_repos": 1692,
   "repos": [
     {
       "id": 1476474556,
@@ -1466,41 +1466,6 @@
       "pushed_at": "2026-11-26T20:59:03Z"
     },
     {
-      "id": 1477145361,
-      "name": "liveportrait-webui",
-      "full_name": "Graysons504/liveportrait-webui",
-      "description": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
-      "html_url": "https://github.com/Graysons504/liveportrait-webui",
-      "homepage": null,
-      "stars": 520,
-      "forks": 15,
-      "language": "Python",
-      "topics": [
-        "comfyui",
-        "cuda",
-        "download",
-        "fp8",
-        "liveportrait",
-        "liveportrait-2026",
-        "liveportrait-installer",
-        "liveportrait-portable",
-        "liveportrait-pro",
-        "liveportrait-setup",
-        "liveportrait-webui",
-        "liveportrait-windows",
-        "liveportraitpro-installer",
-        "local-ai",
-        "ollama",
-        "portable",
-        "stable-diffusion",
-        "webui",
-        "windows-x64"
-      ],
-      "created_at": "2026-11-29T23:11:10Z",
-      "updated_at": "2026-11-30T20:11:25Z",
-      "pushed_at": "2026-11-29T23:49:32Z"
-    },
-    {
       "id": 1455742253,
       "name": "blender-ai-copilot-studio",
       "full_name": "credoksopho1984/blender-ai-copilot-studio",
@@ -1573,32 +1538,39 @@
       "pushed_at": "2026-11-18T15:31:01Z"
     },
     {
-      "id": 1477320751,
-      "name": "oobabooga-webui",
-      "full_name": "mays69426/oobabooga-webui",
-      "description": "Oobabooga, Oobabooga Download Free Windows x64, Oobabooga Pro Portable Setup Studio Edition, Oobabooga Webui",
-      "html_url": "https://github.com/mays69426/oobabooga-webui",
+      "id": 1477145361,
+      "name": "liveportrait-webui",
+      "full_name": "Graysons504/liveportrait-webui",
+      "description": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
+      "html_url": "https://github.com/Graysons504/liveportrait-webui",
       "homepage": null,
-      "stars": 511,
-      "forks": 0,
+      "stars": 510,
+      "forks": 14,
       "language": "Python",
       "topics": [
-        "desktop",
+        "comfyui",
+        "cuda",
         "download",
-        "free",
-        "oobabooga",
-        "oobabooga-webui",
+        "fp8",
+        "liveportrait",
+        "liveportrait-2026",
+        "liveportrait-installer",
+        "liveportrait-portable",
+        "liveportrait-pro",
+        "liveportrait-setup",
+        "liveportrait-webui",
+        "liveportrait-windows",
+        "liveportraitpro-installer",
+        "local-ai",
+        "ollama",
         "portable",
-        "pro",
-        "setup",
-        "studio",
+        "stable-diffusion",
         "webui",
-        "windows",
-        "x64"
+        "windows-x64"
       ],
-      "created_at": "2026-11-30T03:35:52Z",
-      "updated_at": "2026-11-30T20:11:40Z",
-      "pushed_at": "2026-11-30T03:36:22Z"
+      "created_at": "2026-11-29T23:11:10Z",
+      "updated_at": "2026-12-01T09:31:31Z",
+      "pushed_at": "2026-11-29T23:49:32Z"
     },
     {
       "id": 1455751043,
@@ -1770,6 +1742,34 @@
       "created_at": "2026-11-12T19:32:22Z",
       "updated_at": "2026-11-18T20:44:10Z",
       "pushed_at": "2026-11-15T13:28:54Z"
+    },
+    {
+      "id": 1477320751,
+      "name": "oobabooga-webui",
+      "full_name": "mays69426/oobabooga-webui",
+      "description": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
+      "html_url": "https://github.com/mays69426/oobabooga-webui",
+      "homepage": null,
+      "stars": 500,
+      "forks": 15,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "llm",
+        "ollama",
+        "oobabooga",
+        "oobabooga-2026",
+        "oobabooga-installer",
+        "oobabooga-portable",
+        "oobabooga-pro",
+        "oobabooga-setup",
+        "oobabooga-webui",
+        "oobabooga-windows",
+        "stable-diffusion"
+      ],
+      "created_at": "2026-11-30T03:35:52Z",
+      "updated_at": "2026-12-01T09:32:15Z",
+      "pushed_at": "2026-11-30T03:36:22Z"
     },
     {
       "id": 1428439343,
@@ -2863,6 +2863,32 @@
       "pushed_at": "2026-10-12T17:16:34Z"
     },
     {
+      "id": 1476749632,
+      "name": "unprompted",
+      "full_name": "mocasus/unprompted",
+      "description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "html_url": "https://github.com/mocasus/unprompted",
+      "homepage": null,
+      "stars": 473,
+      "forks": 3,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "cursor-rules",
+        "design-tokens",
+        "hermes-agent",
+        "openclaw",
+        "ui-design",
+        "web-design"
+      ],
+      "created_at": "2026-11-29T15:09:21Z",
+      "updated_at": "2026-12-01T09:45:29Z",
+      "pushed_at": "2026-11-30T05:36:29Z"
+    },
+    {
       "id": 1419211419,
       "name": "nsh",
       "full_name": "longbridge/nsh",
@@ -2910,32 +2936,6 @@
       "created_at": "2026-11-19T11:06:16Z",
       "updated_at": "2026-11-25T12:24:48Z",
       "pushed_at": "2026-11-19T11:54:58Z"
-    },
-    {
-      "id": 1476749632,
-      "name": "unprompted",
-      "full_name": "mocasus/unprompted",
-      "description": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
-      "html_url": "https://github.com/mocasus/unprompted",
-      "homepage": null,
-      "stars": 464,
-      "forks": 3,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "anti-slop",
-        "antigravity",
-        "claude-code",
-        "cursor-rules",
-        "design-tokens",
-        "hermes-agent",
-        "openclaw",
-        "ui-design",
-        "web-design"
-      ],
-      "created_at": "2026-11-29T15:09:21Z",
-      "updated_at": "2026-11-30T19:41:24Z",
-      "pushed_at": "2026-11-30T05:36:29Z"
     },
     {
       "id": 1423410732,
@@ -5756,6 +5756,21 @@
       "pushed_at": "2026-10-02T03:38:49Z"
     },
     {
+      "id": 1474982055,
+      "name": "VIctory-LITE",
+      "full_name": "vix0e0e/VIctory-LITE",
+      "description": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
+      "html_url": "https://github.com/vix0e0e/VIctory-LITE",
+      "homepage": null,
+      "stars": 388,
+      "forks": 52,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-11-27T22:52:49Z",
+      "updated_at": "2026-12-01T09:48:02Z",
+      "pushed_at": "2026-12-01T06:14:43Z"
+    },
+    {
       "id": 1448760852,
       "name": "samfw-tool-desktop",
       "full_name": "johnampire818-dev/samfw-tool-desktop",
@@ -5998,21 +6013,6 @@
       "created_at": "2026-10-28T22:54:22Z",
       "updated_at": "2026-11-03T14:46:28Z",
       "pushed_at": "2026-10-30T20:47:47Z"
-    },
-    {
-      "id": 1474982055,
-      "name": "VIctory-LITE",
-      "full_name": "vix0e0e/VIctory-LITE",
-      "description": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
-      "html_url": "https://github.com/vix0e0e/VIctory-LITE",
-      "homepage": null,
-      "stars": 379,
-      "forks": 49,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-11-27T22:52:49Z",
-      "updated_at": "2026-11-30T20:50:31Z",
-      "pushed_at": "2026-11-29T06:08:13Z"
     },
     {
       "id": 1432731313,
@@ -6687,6 +6687,28 @@
       "created_at": "2026-11-27T15:27:54Z",
       "updated_at": "2026-11-27T22:33:06Z",
       "pushed_at": "2026-11-27T15:28:38Z"
+    },
+    {
+      "id": 1472959361,
+      "name": "ui-moments",
+      "full_name": "guanmo-ai/ui-moments",
+      "description": "A hands-on gallery of interactive UI and motion",
+      "html_url": "https://github.com/guanmo-ai/ui-moments",
+      "homepage": "https://guanmo-ai.github.io/ui-moments/",
+      "stars": 362,
+      "forks": 44,
+      "language": "JavaScript",
+      "topics": [
+        "animation",
+        "design",
+        "gallery",
+        "micro-interactions",
+        "motion",
+        "ui"
+      ],
+      "created_at": "2026-11-26T09:44:40Z",
+      "updated_at": "2026-12-01T10:17:45Z",
+      "pushed_at": "2026-11-28T07:20:00Z"
     },
     {
       "id": 1436420580,
@@ -8950,28 +8972,6 @@
       "pushed_at": "2026-11-17T20:40:59Z"
     },
     {
-      "id": 1472959361,
-      "name": "ui-moments",
-      "full_name": "guanmo-ai/ui-moments",
-      "description": "A hands-on gallery of interactive UI and motion",
-      "html_url": "https://github.com/guanmo-ai/ui-moments",
-      "homepage": "https://guanmo-ai.github.io/ui-moments/",
-      "stars": 328,
-      "forks": 42,
-      "language": "JavaScript",
-      "topics": [
-        "animation",
-        "design",
-        "gallery",
-        "micro-interactions",
-        "motion",
-        "ui"
-      ],
-      "created_at": "2026-11-26T09:44:40Z",
-      "updated_at": "2026-11-30T20:18:36Z",
-      "pushed_at": "2026-11-28T07:20:00Z"
-    },
-    {
       "id": 1466910135,
       "name": "task-bar-hero-auto-battler-macro-loot-portable-x64",
       "full_name": "oliverwrightx2091g8/task-bar-hero-auto-battler-macro-loot-portable-x64",
@@ -9605,6 +9605,36 @@
       "created_at": "2026-11-10T16:08:54Z",
       "updated_at": "2026-11-10T21:27:59Z",
       "pushed_at": "2026-11-10T16:09:02Z"
+    },
+    {
+      "id": 1473781940,
+      "name": "clara",
+      "full_name": "sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "html_url": "https://github.com/sherwinvishesh/clara",
+      "homepage": "https://sherwinvishesh.github.io/clara/",
+      "stars": 305,
+      "forks": 142,
+      "language": "TypeScript",
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
+        "mcp",
+        "model-context-protocol",
+        "project-management",
+        "typescript"
+      ],
+      "created_at": "2026-11-26T23:46:06Z",
+      "updated_at": "2026-12-01T10:27:38Z",
+      "pushed_at": "2026-12-01T04:20:13Z"
     },
     {
       "id": 1457165749,
@@ -12775,36 +12805,6 @@
       "pushed_at": "2026-11-13T13:59:50Z"
     },
     {
-      "id": 1477256337,
-      "name": "rvc-v2-voice-changer-webui-x64",
-      "full_name": "spindlemarble/rvc-v2-voice-changer-webui-x64",
-      "description": "RVC Voice Changer, RVC Voice Changer Download Free Windows x64, RVC Voice Changer Pro Portable Setup Studio Edition, Rvc Voice Changer Webui",
-      "html_url": "https://github.com/spindlemarble/rvc-v2-voice-changer-webui-x64",
-      "homepage": null,
-      "stars": 265,
-      "forks": 18,
-      "language": "Python",
-      "topics": [
-        "changer",
-        "desktop",
-        "download",
-        "free",
-        "portable",
-        "pro",
-        "rvc",
-        "rvc-v2-voice-changer-webui",
-        "setup",
-        "v2",
-        "voice",
-        "webui",
-        "windows",
-        "x64"
-      ],
-      "created_at": "2026-11-30T02:07:22Z",
-      "updated_at": "2026-11-30T20:11:44Z",
-      "pushed_at": "2026-11-30T02:07:45Z"
-    },
-    {
       "id": 1456744150,
       "name": "fieldkit-awesome-osint-list",
       "full_name": "memoryswordsmanlaud/fieldkit-awesome-osint-list",
@@ -12892,40 +12892,34 @@
       "pushed_at": "2026-11-06T15:13:37Z"
     },
     {
-      "id": 1477315941,
-      "name": "stable-diffusion-webui-portable",
-      "full_name": "piotrhanson15/stable-diffusion-webui-portable",
-      "description": "Stable Diffusion WebUI, Stable Diffusion WebUI Windows x64 Portable, Stable Diffusion WebUI Local AI WebUI FP8 CUDA Download, Stable Diffusion Webui",
-      "html_url": "https://github.com/piotrhanson15/stable-diffusion-webui-portable",
+      "id": 1477256337,
+      "name": "rvc-v2-voice-changer-webui-x64",
+      "full_name": "spindlemarble/rvc-v2-voice-changer-webui-x64",
+      "description": "RVC Voice Changer, RVC Voice Changer Download Free Windows x64, RVC Voice Changer Pro Portable Setup Studio Edition, Rvc Voice Changer Webui",
+      "html_url": "https://github.com/spindlemarble/rvc-v2-voice-changer-webui-x64",
       "homepage": null,
-      "stars": 258,
-      "forks": 4,
+      "stars": 260,
+      "forks": 17,
       "language": "Python",
       "topics": [
-        "comfyui",
-        "cuda",
-        "diffusion",
+        "changer",
+        "desktop",
         "download",
-        "fp8",
-        "local-ai",
+        "free",
         "portable",
-        "stable",
-        "stable-diffusion",
-        "stable-diffusion-2026",
-        "stable-diffusion-portable",
-        "stable-diffusion-webui",
-        "stable-diffusion-webui-installer",
-        "stable-diffusion-webui-portable",
-        "stable-diffusion-webui-setup",
-        "stable-diffusion-webui-windows",
-        "stable-diffusion-windows",
-        "stablediffusionwebui-install",
+        "pro",
+        "rvc",
+        "rvc-v2-voice-changer-webui",
+        "setup",
+        "v2",
+        "voice",
         "webui",
-        "windows-x64"
+        "windows",
+        "x64"
       ],
-      "created_at": "2026-11-30T03:29:19Z",
-      "updated_at": "2026-11-30T20:11:51Z",
-      "pushed_at": "2026-11-30T03:29:40Z"
+      "created_at": "2026-11-30T02:07:22Z",
+      "updated_at": "2026-12-01T09:31:59Z",
+      "pushed_at": "2026-11-30T02:07:45Z"
     },
     {
       "id": 1442056769,
@@ -12949,6 +12943,34 @@
       "created_at": "2026-11-01T17:19:30Z",
       "updated_at": "2026-11-07T21:56:16Z",
       "pushed_at": "2026-11-05T23:20:32Z"
+    },
+    {
+      "id": 1477315941,
+      "name": "stable-diffusion-webui-portable",
+      "full_name": "piotrhanson15/stable-diffusion-webui-portable",
+      "description": "Stable Diffusion Webui, Stable Diffusion Webui Windows, Stable Diffusion Webui, Stable Diffusion WebUI",
+      "html_url": "https://github.com/piotrhanson15/stable-diffusion-webui-portable",
+      "homepage": null,
+      "stars": 255,
+      "forks": 9,
+      "language": "Python",
+      "topics": [
+        "stable",
+        "stable-diffusion",
+        "stable-diffusion-2026",
+        "stable-diffusion-portable",
+        "stable-diffusion-webui",
+        "stable-diffusion-webui-installer",
+        "stable-diffusion-webui-portable",
+        "stable-diffusion-webui-setup",
+        "stable-diffusion-webui-windows",
+        "stable-diffusion-windows",
+        "stablediffusionwebui",
+        "stablediffusionwebui-install"
+      ],
+      "created_at": "2026-11-30T03:29:19Z",
+      "updated_at": "2026-11-30T22:21:10Z",
+      "pushed_at": "2026-11-30T03:29:40Z"
     },
     {
       "id": 1477318942,
@@ -13287,6 +13309,21 @@
       "pushed_at": "2026-11-30T02:13:02Z"
     },
     {
+      "id": 1472874299,
+      "name": "mcp",
+      "full_name": "es-ine/mcp",
+      "description": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
+      "html_url": "https://github.com/es-ine/mcp",
+      "homepage": null,
+      "stars": 251,
+      "forks": 14,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-26T08:25:48Z",
+      "updated_at": "2026-12-01T10:26:05Z",
+      "pushed_at": "2026-11-27T09:42:52Z"
+    },
+    {
       "id": 1448047566,
       "name": "phone-to-webcam",
       "full_name": "PackArtisanMold/phone-to-webcam",
@@ -13371,42 +13408,6 @@
       "created_at": "2026-11-30T03:58:36Z",
       "updated_at": "2026-11-30T05:32:21Z",
       "pushed_at": "2026-11-30T03:58:57Z"
-    },
-    {
-      "id": 1477317887,
-      "name": "text-generation-webui-fp8",
-      "full_name": "dijkstra403/text-generation-webui-fp8",
-      "description": "Text Generation WebUI, Text Generation WebUI Windows x64 Portable, Text Generation WebUI Local AI WebUI FP8 CUDA Download, Text Generation Webui Fp8",
-      "html_url": "https://github.com/dijkstra403/text-generation-webui-fp8",
-      "homepage": null,
-      "stars": 248,
-      "forks": 0,
-      "language": "Python",
-      "topics": [
-        "comfyui",
-        "cuda",
-        "download",
-        "fp8",
-        "generation",
-        "local-ai",
-        "portable",
-        "text",
-        "text-generation",
-        "text-generation-2026",
-        "text-generation-portable",
-        "text-generation-webui",
-        "text-generation-webui-fp8",
-        "text-generation-webui-installer",
-        "text-generation-webui-portable",
-        "text-generation-webui-setup",
-        "text-generation-webui-windows",
-        "text-generation-windows",
-        "webui",
-        "windows-x64"
-      ],
-      "created_at": "2026-11-30T03:31:56Z",
-      "updated_at": "2026-11-30T20:11:51Z",
-      "pushed_at": "2026-11-30T03:32:17Z"
     },
     {
       "id": 1437694471,
@@ -13598,41 +13599,6 @@
       "pushed_at": "2026-11-30T00:21:13Z"
     },
     {
-      "id": 1477058071,
-      "name": "koboldcpp-webui",
-      "full_name": "echowheat99/koboldcpp-webui",
-      "description": "KoboldCPP, KoboldCPP Windows x64 Portable, KoboldCPP Local AI WebUI FP8 CUDA Download, Koboldcpp Webui",
-      "html_url": "https://github.com/echowheat99/koboldcpp-webui",
-      "homepage": null,
-      "stars": 245,
-      "forks": 6,
-      "language": "Python",
-      "topics": [
-        "comfyui",
-        "cuda",
-        "download",
-        "fp8",
-        "koboldcpp",
-        "koboldcpp-2026",
-        "koboldcpp-installer",
-        "koboldcpp-portable",
-        "koboldcpp-pro",
-        "koboldcpp-pro-patcher",
-        "koboldcpp-setup",
-        "koboldcpp-webui",
-        "koboldcpp-windows",
-        "koboldcpppropatcher",
-        "koboldcpppropatcher-installe",
-        "local-ai",
-        "portable",
-        "webui",
-        "windows-x64"
-      ],
-      "created_at": "2026-11-29T21:02:34Z",
-      "updated_at": "2026-11-30T20:11:12Z",
-      "pushed_at": "2026-11-29T23:49:00Z"
-    },
-    {
       "id": 1467045710,
       "name": "hyperliquid-perp-market-maker-bot-2026",
       "full_name": "marksantoshq2002g9/hyperliquid-perp-market-maker-bot-2026",
@@ -13744,21 +13710,6 @@
       "pushed_at": "2026-11-29T23:49:08Z"
     },
     {
-      "id": 1472874299,
-      "name": "mcp",
-      "full_name": "es-ine/mcp",
-      "description": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
-      "html_url": "https://github.com/es-ine/mcp",
-      "homepage": null,
-      "stars": 244,
-      "forks": 13,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-26T08:25:48Z",
-      "updated_at": "2026-11-30T19:34:23Z",
-      "pushed_at": "2026-11-27T09:42:52Z"
-    },
-    {
       "id": 1433297111,
       "name": "Zero-Breach-Toolkit",
       "full_name": "interplains/Zero-Breach-Toolkit",
@@ -13787,6 +13738,69 @@
       "created_at": "2026-11-02T19:14:51Z",
       "updated_at": "2026-11-06T10:50:18Z",
       "pushed_at": "2026-11-02T22:36:33Z"
+    },
+    {
+      "id": 1477317887,
+      "name": "text-generation-webui-fp8",
+      "full_name": "dijkstra403/text-generation-webui-fp8",
+      "description": "Text Generation Webui Fp8, Text Generation Webui Fp8 Windows, Text Generation Webui Fp8, Text Generation WebUI",
+      "html_url": "https://github.com/dijkstra403/text-generation-webui-fp8",
+      "homepage": null,
+      "stars": 242,
+      "forks": 17,
+      "language": "Python",
+      "topics": [
+        "text",
+        "text-generation",
+        "text-generation-2026",
+        "text-generation-portable",
+        "text-generation-webui",
+        "text-generation-webui-fp8",
+        "text-generation-webui-installer",
+        "text-generation-webui-portable",
+        "text-generation-webui-setup",
+        "text-generation-webui-windows",
+        "text-generation-windows",
+        "textgenerationwebui-studio"
+      ],
+      "created_at": "2026-11-30T03:31:56Z",
+      "updated_at": "2026-12-01T09:32:14Z",
+      "pushed_at": "2026-11-30T03:32:17Z"
+    },
+    {
+      "id": 1477058071,
+      "name": "koboldcpp-webui",
+      "full_name": "echowheat99/koboldcpp-webui",
+      "description": "KoboldCPP, KoboldCPP Windows x64 Portable, KoboldCPP Local AI WebUI FP8 CUDA Download, Koboldcpp Webui",
+      "html_url": "https://github.com/echowheat99/koboldcpp-webui",
+      "homepage": null,
+      "stars": 242,
+      "forks": 5,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "cuda",
+        "download",
+        "fp8",
+        "koboldcpp",
+        "koboldcpp-2026",
+        "koboldcpp-installer",
+        "koboldcpp-portable",
+        "koboldcpp-pro",
+        "koboldcpp-pro-patcher",
+        "koboldcpp-setup",
+        "koboldcpp-webui",
+        "koboldcpp-windows",
+        "koboldcpppropatcher",
+        "koboldcpppropatcher-installe",
+        "local-ai",
+        "portable",
+        "webui",
+        "windows-x64"
+      ],
+      "created_at": "2026-11-29T21:02:34Z",
+      "updated_at": "2026-11-30T22:20:55Z",
+      "pushed_at": "2026-11-29T23:49:00Z"
     },
     {
       "id": 1446390889,
@@ -13922,6 +13936,34 @@
       "pushed_at": "2026-11-30T00:19:31Z"
     },
     {
+      "id": 1478404109,
+      "name": "elevenlabs-desktop-webui",
+      "full_name": "marsh156/elevenlabs-desktop-webui",
+      "description": "ElevenLabs, ElevenLabs Download Free Windows x64, ElevenLabs Pro Portable Studio Setup, Elevenlabs Webui",
+      "html_url": "https://github.com/marsh156/elevenlabs-desktop-webui",
+      "homepage": null,
+      "stars": 236,
+      "forks": 17,
+      "language": "Python",
+      "topics": [
+        "download",
+        "elevenlabs",
+        "elevenlabs-desktop-webui",
+        "elevenlabs-download",
+        "elevenlabs-free",
+        "elevenlabs-portable",
+        "elevenlabs-pro",
+        "elevenlabs-setup",
+        "free",
+        "portable",
+        "pro",
+        "setup"
+      ],
+      "created_at": "2026-11-30T20:25:21Z",
+      "updated_at": "2026-11-30T22:28:46Z",
+      "pushed_at": "2026-11-30T20:25:44Z"
+    },
+    {
       "id": 1426280410,
       "name": "FreeMyTvWebOS",
       "full_name": "danielthejoker18/FreeMyTvWebOS",
@@ -14010,6 +14052,28 @@
       "created_at": "2026-11-30T02:12:42Z",
       "updated_at": "2026-11-30T03:48:21Z",
       "pushed_at": "2026-11-30T02:13:03Z"
+    },
+    {
+      "id": 1474398429,
+      "name": "agent-desktop-fleet",
+      "full_name": "CodeGeek04/agent-desktop-fleet",
+      "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "html_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "homepage": null,
+      "stars": 234,
+      "forks": 22,
+      "language": "Go",
+      "topics": [
+        "ai-agents",
+        "computer-use",
+        "mcp",
+        "microvm",
+        "model-context-protocol",
+        "sandbox"
+      ],
+      "created_at": "2026-11-27T12:19:13Z",
+      "updated_at": "2026-12-01T10:24:52Z",
+      "pushed_at": "2026-11-28T01:29:44Z"
     },
     {
       "id": 1428345942,
@@ -14477,28 +14541,6 @@
       "pushed_at": "2026-11-30T03:21:31Z"
     },
     {
-      "id": 1474398429,
-      "name": "agent-desktop-fleet",
-      "full_name": "CodeGeek04/agent-desktop-fleet",
-      "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
-      "html_url": "https://github.com/CodeGeek04/agent-desktop-fleet",
-      "homepage": null,
-      "stars": 227,
-      "forks": 22,
-      "language": "Go",
-      "topics": [
-        "ai-agents",
-        "computer-use",
-        "mcp",
-        "microvm",
-        "model-context-protocol",
-        "sandbox"
-      ],
-      "created_at": "2026-11-27T12:19:13Z",
-      "updated_at": "2026-11-30T20:04:26Z",
-      "pushed_at": "2026-11-28T01:29:44Z"
-    },
-    {
       "id": 1467888924,
       "name": "solana-memecoin-pump-fun-volume-booster-cetaven",
       "full_name": "guygamer527/solana-memecoin-pump-fun-volume-booster-cetaven",
@@ -14627,42 +14669,6 @@
       "pushed_at": "2026-11-05T10:22:34Z"
     },
     {
-      "id": 1477358350,
-      "name": "rabby-wallet-tools-sniper-bot",
-      "full_name": "valley38/rabby-wallet-tools-sniper-bot",
-      "description": "Rabby Wallet Tools, Rabby Wallet Tools Trading Bot, Rabby Wallet Tools Sniper Bot Copy Trade MEV CLI, Rabby Wallet Tools Sniper Bot Open Source",
-      "html_url": "https://github.com/valley38/rabby-wallet-tools-sniper-bot",
-      "homepage": null,
-      "stars": 222,
-      "forks": 0,
-      "language": "TypeScript",
-      "topics": [
-        "bot",
-        "bundler",
-        "cli",
-        "copy-trading",
-        "crypto-bot",
-        "mev-bot",
-        "rabby",
-        "rabby-wallet",
-        "rabby-wallet-2026",
-        "rabby-wallet-portable",
-        "rabby-wallet-tools",
-        "rabby-wallet-tools-github",
-        "rabby-wallet-tools-sniper-bot",
-        "rabby-wallet-windows",
-        "sniper",
-        "sniper-bot",
-        "solana",
-        "tools",
-        "trading-bot",
-        "wallet"
-      ],
-      "created_at": "2026-11-30T04:26:36Z",
-      "updated_at": "2026-11-30T20:11:23Z",
-      "pushed_at": "2026-11-30T04:26:58Z"
-    },
-    {
       "id": 1432256203,
       "name": "webframe",
       "full_name": "tractordev/webframe",
@@ -14753,41 +14759,6 @@
       "created_at": "2026-11-06T17:24:57Z",
       "updated_at": "2026-11-06T19:43:31Z",
       "pushed_at": "2026-11-06T17:25:03Z"
-    },
-    {
-      "id": 1477252984,
-      "name": "deepseek-v3-webui-x64",
-      "full_name": "Vojtechs199/deepseek-v3-webui-x64",
-      "description": "DeepSeek, DeepSeek Windows x64 Portable, DeepSeek Local AI WebUI FP8 CUDA Download, Deepseek V3 Webui",
-      "html_url": "https://github.com/Vojtechs199/deepseek-v3-webui-x64",
-      "homepage": null,
-      "stars": 220,
-      "forks": 22,
-      "language": "Python",
-      "topics": [
-        "comfyui",
-        "cuda",
-        "deepseek",
-        "deepseek-v3",
-        "deepseek-v3-2026",
-        "deepseek-v3-installer",
-        "deepseek-v3-portable",
-        "deepseek-v3-pro",
-        "deepseek-v3-setup",
-        "deepseek-v3-webui",
-        "deepseek-v3-webui-x64",
-        "deepseek-v3-windows",
-        "download",
-        "fp8",
-        "local-ai",
-        "portable",
-        "v3",
-        "webui",
-        "windows-x64"
-      ],
-      "created_at": "2026-11-30T02:02:23Z",
-      "updated_at": "2026-11-30T20:11:42Z",
-      "pushed_at": "2026-11-30T02:02:44Z"
     },
     {
       "id": 1448543492,
@@ -14895,32 +14866,32 @@
       "pushed_at": "2026-11-06T17:23:56Z"
     },
     {
-      "id": 1478354187,
-      "name": "final-fantasy-xiv-online-trainer",
-      "full_name": "Nash679/final-fantasy-xiv-online-trainer",
-      "description": "FINAL FANTASY XIV Online Cheat, FINAL FANTASY XIV Online Cheats, FINAL FANTASY XIV Online Hack, FINAL FANTASY XIV Online Trainer, FINAL FANTASY XIV Online Mod Menu, FINAL FANTASY XIV Online ESP Aimbot Wallhack Overlay, Final Fantasy Xiv Online Trainer",
-      "html_url": "https://github.com/Nash679/final-fantasy-xiv-online-trainer",
+      "id": 1477358350,
+      "name": "rabby-wallet-tools-sniper-bot",
+      "full_name": "valley38/rabby-wallet-tools-sniper-bot",
+      "description": "Rabby Wallet Tools Sniper Bot, Rabby Wallet Tools Sniper Bot Windows, Rabby Wallet Tools Sniper Bot, Rabby Wallet Tools",
+      "html_url": "https://github.com/valley38/rabby-wallet-tools-sniper-bot",
       "homepage": null,
-      "stars": 220,
-      "forks": 11,
-      "language": "C++",
+      "stars": 219,
+      "forks": 20,
+      "language": "TypeScript",
       "topics": [
-        "cheat",
-        "cheats",
-        "final-fantasy-xiv-online",
-        "final-fantasy-xiv-online-aimbot",
-        "final-fantasy-xiv-online-cheat",
-        "final-fantasy-xiv-online-cheats",
-        "final-fantasy-xiv-online-esp",
-        "final-fantasy-xiv-online-hack",
-        "final-fantasy-xiv-online-mod-menu",
-        "final-fantasy-xiv-online-overlay",
-        "final-fantasy-xiv-online-trainer",
-        "final-fantasy-xiv-online-wallhack"
+        "rabby",
+        "rabby-wallet",
+        "rabby-wallet-2026",
+        "rabby-wallet-portable",
+        "rabby-wallet-tools",
+        "rabby-wallet-tools-bot",
+        "rabby-wallet-tools-github",
+        "rabby-wallet-tools-sniper-bot",
+        "rabby-wallet-windows",
+        "rabbywallettoolspro",
+        "rabbywallettoolspro-installe",
+        "solana-trading-bot"
       ],
-      "created_at": "2026-11-30T19:38:09Z",
-      "updated_at": "2026-11-30T20:10:38Z",
-      "pushed_at": "2026-11-30T19:38:31Z"
+      "created_at": "2026-11-30T04:26:36Z",
+      "updated_at": "2026-12-01T09:32:24Z",
+      "pushed_at": "2026-11-30T04:26:58Z"
     },
     {
       "id": 1475099788,
@@ -15052,6 +15023,69 @@
       "pushed_at": "2026-11-28T04:53:47Z"
     },
     {
+      "id": 1473607997,
+      "name": "ai-nsfw-art-generator",
+      "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
+      "description": "AI NSFW Art Generator: Craft Custom Adult Artwork with Prompt Styles and Visual Workflows",
+      "html_url": "https://github.com/zsedrtgyhjn/ai-nsfw-art-generator",
+      "homepage": null,
+      "stars": 218,
+      "forks": 1,
+      "language": "HTML",
+      "topics": [
+        "adult-api",
+        "ai-chat-review",
+        "ai-futanari-generator",
+        "ai-generator-tools",
+        "ai-roleplay",
+        "free-ai-software",
+        "free-video-generator",
+        "glm-api",
+        "henta",
+        "nomi-ai",
+        "nsfw-character-api",
+        "nsfw-video-api",
+        "nudity",
+        "rule34xxx",
+        "sex",
+        "spicyapi",
+        "uncensored-ai-image-video-generator",
+        "uncensored-ai-model",
+        "uncensored-model"
+      ],
+      "created_at": "2026-11-26T19:48:18Z",
+      "updated_at": "2026-12-01T08:31:24Z",
+      "pushed_at": "2026-11-30T23:55:01Z"
+    },
+    {
+      "id": 1478354187,
+      "name": "final-fantasy-xiv-online-trainer",
+      "full_name": "Nash679/final-fantasy-xiv-online-trainer",
+      "description": "FINAL FANTASY XIV Online Cheat, FINAL FANTASY XIV Online Cheats, FINAL FANTASY XIV Online Hack, FINAL FANTASY XIV Online Trainer, FINAL FANTASY XIV Online Mod Menu, FINAL FANTASY XIV Online ESP Aimbot Wallhack Overlay, Final Fantasy Xiv Online Trainer",
+      "html_url": "https://github.com/Nash679/final-fantasy-xiv-online-trainer",
+      "homepage": null,
+      "stars": 217,
+      "forks": 11,
+      "language": "C++",
+      "topics": [
+        "cheat",
+        "cheats",
+        "final-fantasy-xiv-online",
+        "final-fantasy-xiv-online-aimbot",
+        "final-fantasy-xiv-online-cheat",
+        "final-fantasy-xiv-online-cheats",
+        "final-fantasy-xiv-online-esp",
+        "final-fantasy-xiv-online-hack",
+        "final-fantasy-xiv-online-mod-menu",
+        "final-fantasy-xiv-online-overlay",
+        "final-fantasy-xiv-online-trainer",
+        "final-fantasy-xiv-online-wallhack"
+      ],
+      "created_at": "2026-11-30T19:38:09Z",
+      "updated_at": "2026-11-30T22:28:43Z",
+      "pushed_at": "2026-11-30T19:38:31Z"
+    },
+    {
       "id": 1475099442,
       "name": "text-generation-webui-oobabooga-desktop-suite",
       "full_name": "CarolynWeiss18645/text-generation-webui-oobabooga-desktop-suite",
@@ -15105,6 +15139,41 @@
       "created_at": "2026-11-21T23:48:14Z",
       "updated_at": "2026-11-22T01:57:14Z",
       "pushed_at": "2026-11-21T23:48:42Z"
+    },
+    {
+      "id": 1477252984,
+      "name": "deepseek-v3-webui-x64",
+      "full_name": "Vojtechs199/deepseek-v3-webui-x64",
+      "description": "DeepSeek, DeepSeek Windows x64 Portable, DeepSeek Local AI WebUI FP8 CUDA Download, Deepseek V3 Webui",
+      "html_url": "https://github.com/Vojtechs199/deepseek-v3-webui-x64",
+      "homepage": null,
+      "stars": 216,
+      "forks": 21,
+      "language": "Python",
+      "topics": [
+        "comfyui",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "deepseek-v3-2026",
+        "deepseek-v3-installer",
+        "deepseek-v3-portable",
+        "deepseek-v3-pro",
+        "deepseek-v3-setup",
+        "deepseek-v3-webui",
+        "deepseek-v3-webui-x64",
+        "deepseek-v3-windows",
+        "download",
+        "fp8",
+        "local-ai",
+        "portable",
+        "v3",
+        "webui",
+        "windows-x64"
+      ],
+      "created_at": "2026-11-30T02:02:23Z",
+      "updated_at": "2026-11-30T22:49:32Z",
+      "pushed_at": "2026-11-30T02:02:44Z"
     },
     {
       "id": 1477255280,
@@ -15164,41 +15233,6 @@
       "pushed_at": "2026-10-19T15:18:07Z"
     },
     {
-      "id": 1473607997,
-      "name": "ai-nsfw-art-generator",
-      "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
-      "description": "AI NSFW Art Generator: Craft Custom Adult Artwork with Prompt Styles and Visual Workflows",
-      "html_url": "https://github.com/zsedrtgyhjn/ai-nsfw-art-generator",
-      "homepage": null,
-      "stars": 216,
-      "forks": 1,
-      "language": "HTML",
-      "topics": [
-        "adult-api",
-        "ai-chat-review",
-        "ai-futanari-generator",
-        "ai-generator-tools",
-        "ai-roleplay",
-        "free-ai-software",
-        "free-video-generator",
-        "glm-api",
-        "henta",
-        "nomi-ai",
-        "nsfw-character-api",
-        "nsfw-video-api",
-        "nudity",
-        "rule34xxx",
-        "sex",
-        "spicyapi",
-        "uncensored-ai-image-video-generator",
-        "uncensored-ai-model",
-        "uncensored-model"
-      ],
-      "created_at": "2026-11-26T19:48:18Z",
-      "updated_at": "2026-11-30T09:22:07Z",
-      "pushed_at": "2026-11-30T10:55:56Z"
-    },
-    {
       "id": 1390509008,
       "name": "awesome-ai-motion",
       "full_name": "guanmo-ai/awesome-ai-motion",
@@ -15221,6 +15255,70 @@
       "created_at": "2026-09-27T08:53:43Z",
       "updated_at": "2026-10-03T21:08:24Z",
       "pushed_at": "2026-10-02T19:26:50Z"
+    },
+    {
+      "id": 1472254254,
+      "name": "transmit-5",
+      "full_name": "skypro87/transmit-5",
+      "description": "Transmit 5: dual-pane file transfer client for Windows 10/11, with SFTP and S3 connections, sync browsing, batch queue transfers and file preview for web developers managing remote servers.",
+      "html_url": "https://github.com/skypro87/transmit-5",
+      "homepage": "https://skypro87.github.io/transmit-5/",
+      "stars": 215,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "art-net",
+        "desktop-app",
+        "education",
+        "productivity",
+        "software",
+        "software-engineering",
+        "transmit",
+        "utilities",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "created_at": "2026-11-25T19:33:17Z",
+      "updated_at": "2026-12-01T10:16:03Z",
+      "pushed_at": "2026-11-28T18:29:27Z"
+    },
+    {
+      "id": 1475723306,
+      "name": "docker-desktop-business",
+      "full_name": "SotoAmira/docker-desktop-business",
+      "description": "Docker Desktop Business for Windows 10/11. Builds, runs and shares containerized applications from a single desktop interface, letting developers package services with their dependencies and test them locally before deploying to production.",
+      "html_url": "https://github.com/SotoAmira/docker-desktop-business",
+      "homepage": "https://sotoamira.github.io/docker-desktop-business/",
+      "stars": 215,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "business",
+        "business-card",
+        "desktop",
+        "desktop-ai",
+        "desktop-app",
+        "desktop-apps",
+        "desktop-files",
+        "docker",
+        "docker-api",
+        "docker-desktop-business",
+        "docker-desktop-business-download",
+        "docker-desktop-business-free",
+        "docker-desktop-business-installer",
+        "docker-desktop-business-setup",
+        "docker-desktop-business-windows",
+        "docker-image",
+        "docker-swarm",
+        "dockerfile",
+        "dockerfiles",
+        "dockerized"
+      ],
+      "created_at": "2026-11-28T15:31:50Z",
+      "updated_at": "2026-12-01T10:24:31Z",
+      "pushed_at": "2026-11-28T17:16:43Z"
     },
     {
       "id": 1475099641,
@@ -15323,7 +15421,7 @@
       ],
       "created_at": "2026-11-26T22:43:34Z",
       "updated_at": "2026-11-28T15:41:18Z",
-      "pushed_at": "2026-11-30T10:55:07Z"
+      "pushed_at": "2026-11-30T23:53:23Z"
     },
     {
       "id": 1473705681,
@@ -15358,7 +15456,7 @@
       ],
       "created_at": "2026-11-26T21:50:36Z",
       "updated_at": "2026-11-28T15:41:48Z",
-      "pushed_at": "2026-11-30T11:09:53Z"
+      "pushed_at": "2026-12-01T01:14:18Z"
     },
     {
       "id": 1473825503,
@@ -15373,7 +15471,7 @@
       "topics": [],
       "created_at": "2026-11-27T00:55:54Z",
       "updated_at": "2026-11-28T15:42:56Z",
-      "pushed_at": "2026-11-30T11:06:27Z"
+      "pushed_at": "2026-12-01T01:07:56Z"
     },
     {
       "id": 1473662941,
@@ -15407,7 +15505,7 @@
       ],
       "created_at": "2026-11-26T20:53:38Z",
       "updated_at": "2026-11-28T15:42:11Z",
-      "pushed_at": "2026-11-29T20:00:40Z"
+      "pushed_at": "2026-12-01T04:29:24Z"
     },
     {
       "id": 1473832824,
@@ -15438,7 +15536,7 @@
       ],
       "created_at": "2026-11-27T01:07:22Z",
       "updated_at": "2026-11-28T15:42:29Z",
-      "pushed_at": "2026-11-29T19:06:30Z"
+      "pushed_at": "2026-12-01T01:42:58Z"
     },
     {
       "id": 1478356066,
@@ -15467,6 +15565,151 @@
       "created_at": "2026-11-30T19:39:45Z",
       "updated_at": "2026-11-30T20:16:56Z",
       "pushed_at": "2026-11-30T19:40:08Z"
+    },
+    {
+      "id": 1473742344,
+      "name": "mintmousse-console",
+      "full_name": "siceloheaven-bit/mintmousse-console",
+      "description": "MintMousse Console: A polished web console for streamlined project contribution.",
+      "html_url": "https://github.com/siceloheaven-bit/mintmousse-console",
+      "homepage": null,
+      "stars": 214,
+      "forks": 1,
+      "language": "HTML",
+      "topics": [
+        "2d-game-framework",
+        "2d-games",
+        "2d-graphics",
+        "action-game",
+        "combat",
+        "g3d",
+        "graphics",
+        "library",
+        "roguelike",
+        "roguelike-game",
+        "shooter-game",
+        "story"
+      ],
+      "created_at": "2026-11-26T22:42:34Z",
+      "updated_at": "2026-12-01T05:16:46Z",
+      "pushed_at": "2026-12-01T06:34:36Z"
+    },
+    {
+      "id": 1473264507,
+      "name": "AgntX-Hunter",
+      "full_name": "Monesgoda/AgntX-Hunter",
+      "description": "penetration-testing / Bug Hunting / Red team  agent framework for OpenCode — 17 scope-gated agents, evidence-first validation, mandatory human review.",
+      "html_url": "https://github.com/Monesgoda/AgntX-Hunter",
+      "homepage": null,
+      "stars": 214,
+      "forks": 44,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-26T14:22:37Z",
+      "updated_at": "2026-12-01T10:02:18Z",
+      "pushed_at": "2026-11-30T03:51:42Z"
+    },
+    {
+      "id": 1472253286,
+      "name": "marmoset-viewer",
+      "full_name": "shyammorozov/marmoset-viewer",
+      "description": "Marmoset Viewer: real-time 3D model presentation tool for Windows 10/11, with PBR material rendering, interactive turntable views, annotated callouts and embedded web viewer output for product showcases and 3D art portfolios.",
+      "html_url": "https://github.com/shyammorozov/marmoset-viewer",
+      "homepage": "https://shyammorozov.github.io/marmoset-viewer/",
+      "stars": 214,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-marmoset-toolbag",
+        "download-marmoset-toolbag",
+        "free-marmoset-toolbag",
+        "marmoset",
+        "marmoset-2024",
+        "marmoset-2025",
+        "marmoset-2027",
+        "marmoset-business",
+        "marmoset-exe",
+        "marmoset-hexels-3",
+        "marmoset-msi",
+        "marmoset-plus",
+        "marmoset-premium",
+        "marmoset-studio",
+        "marmoset-toolbag",
+        "marmoset-toolbag-5",
+        "viewer",
+        "viewer-cloud",
+        "viewer-cloud-sdk",
+        "viewerjs"
+      ],
+      "created_at": "2026-11-25T19:32:16Z",
+      "updated_at": "2026-12-01T09:55:55Z",
+      "pushed_at": "2026-11-28T18:29:23Z"
+    },
+    {
+      "id": 1473738241,
+      "name": "VIctory-macOS-halfwave50",
+      "full_name": "halfwave50/VIctory-macOS-halfwave50",
+      "description": "VIctory for Apple Silicon Macs: runs the Xbox Series build of GTA VI (GTA 6) with Wine + D3DMetal. World, sunlight, shadows and saves work; 2–5 fps on an M4 Pro, tested on M2–M5. Source only, bring your own game.",
+      "html_url": "https://github.com/halfwave50/VIctory-macOS-halfwave50",
+      "homepage": null,
+      "stars": 214,
+      "forks": 35,
+      "language": "Rust",
+      "topics": [
+        "apple-silicon",
+        "apple-silicon-mac",
+        "d3dmetal",
+        "game-porting-toolkit",
+        "gta-6",
+        "gta-vi",
+        "gta6",
+        "gta6-mac",
+        "mac-gaming",
+        "macos",
+        "metal",
+        "victory",
+        "wine",
+        "xbox-series"
+      ],
+      "created_at": "2026-11-26T22:36:17Z",
+      "updated_at": "2026-12-01T10:25:33Z",
+      "pushed_at": "2026-12-01T09:19:12Z"
+    },
+    {
+      "id": 1475750973,
+      "name": "autocad-lt-2026",
+      "full_name": "ZainabBozkurt/autocad-lt-2026",
+      "description": "Autocad LT 2026 for Windows 10/11. Drafts and edits 2D drawings with precise lines, arcs and dimensions, then annotates and plots construction or floor plans for sharing with clients and contractors.",
+      "html_url": "https://github.com/ZainabBozkurt/autocad-lt-2026",
+      "homepage": "https://zainabbozkurt.github.io/autocad-lt-2026/",
+      "stars": 214,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "autocad",
+        "autocad-2026-updates",
+        "autocad-2026-windows",
+        "autocad-creative-tools",
+        "autocad-design-hub",
+        "autocad-editing",
+        "autocad-license-2026",
+        "autocad-lt-2026",
+        "autocad-lt-2026-download",
+        "autocad-lt-2026-free",
+        "autocad-lt-2026-installer",
+        "autocad-lt-2026-setup",
+        "autocad-lt-2026-windows",
+        "autocad-photo-tools",
+        "autocad-resources",
+        "autocad-skill-building",
+        "autocad-user-network",
+        "autocad-ww",
+        "autocad-x64",
+        "autocad2026-install"
+      ],
+      "created_at": "2026-11-28T16:01:27Z",
+      "updated_at": "2026-12-01T10:11:53Z",
+      "pushed_at": "2026-11-28T17:16:56Z"
     },
     {
       "id": 1448545486,
@@ -15533,7 +15776,7 @@
       ],
       "created_at": "2026-11-26T20:51:06Z",
       "updated_at": "2026-11-28T15:37:36Z",
-      "pushed_at": "2026-11-30T20:01:15Z"
+      "pushed_at": "2026-12-01T09:33:02Z"
     },
     {
       "id": 1473737275,
@@ -15560,35 +15803,7 @@
       ],
       "created_at": "2026-11-26T22:34:46Z",
       "updated_at": "2026-11-28T15:35:23Z",
-      "pushed_at": "2026-11-30T10:50:44Z"
-    },
-    {
-      "id": 1473742344,
-      "name": "mintmousse-console",
-      "full_name": "siceloheaven-bit/mintmousse-console",
-      "description": "MintMousse Console: A polished web console for streamlined project contribution.",
-      "html_url": "https://github.com/siceloheaven-bit/mintmousse-console",
-      "homepage": null,
-      "stars": 213,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [
-        "2d-game-framework",
-        "2d-games",
-        "2d-graphics",
-        "action-game",
-        "combat",
-        "g3d",
-        "graphics",
-        "library",
-        "roguelike",
-        "roguelike-game",
-        "shooter-game",
-        "story"
-      ],
-      "created_at": "2026-11-26T22:42:34Z",
-      "updated_at": "2026-11-28T15:39:42Z",
-      "pushed_at": "2026-11-30T15:00:34Z"
+      "pushed_at": "2026-11-30T23:50:18Z"
     },
     {
       "id": 1473614008,
@@ -15610,7 +15825,7 @@
       ],
       "created_at": "2026-11-26T19:55:07Z",
       "updated_at": "2026-11-28T15:38:49Z",
-      "pushed_at": "2026-11-29T23:31:07Z"
+      "pushed_at": "2026-12-01T08:08:11Z"
     },
     {
       "id": 1473788266,
@@ -15646,7 +15861,7 @@
       ],
       "created_at": "2026-11-26T23:56:36Z",
       "updated_at": "2026-11-28T15:40:50Z",
-      "pushed_at": "2026-11-29T17:38:46Z"
+      "pushed_at": "2026-11-30T21:12:53Z"
     },
     {
       "id": 1473749432,
@@ -15661,7 +15876,7 @@
       "topics": [],
       "created_at": "2026-11-26T22:53:05Z",
       "updated_at": "2026-11-28T15:42:40Z",
-      "pushed_at": "2026-11-29T21:08:13Z"
+      "pushed_at": "2026-12-01T05:29:14Z"
     },
     {
       "id": 1473745873,
@@ -15695,7 +15910,7 @@
       ],
       "created_at": "2026-11-26T22:47:53Z",
       "updated_at": "2026-11-28T16:54:12Z",
-      "pushed_at": "2026-11-29T23:35:40Z"
+      "pushed_at": "2026-12-01T09:25:09Z"
     },
     {
       "id": 1477054033,
@@ -15724,6 +15939,34 @@
       "created_at": "2026-11-29T20:57:08Z",
       "updated_at": "2026-11-30T02:27:11Z",
       "pushed_at": "2026-11-29T23:48:51Z"
+    },
+    {
+      "id": 1475789779,
+      "name": "pika-art-pro",
+      "full_name": "webstudiocode9/pika-art-pro",
+      "description": "Pika Art Pro for Windows 10/11. Generates AI images and videos from text prompts, edits results with upscaling and background removal, and exports finished artwork for print or social media.",
+      "html_url": "https://github.com/webstudiocode9/pika-art-pro",
+      "homepage": "https://webstudiocode9.github.io/pika-art-pro/",
+      "stars": 213,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "pika-art",
+        "pika-art-download",
+        "pika-art-free",
+        "pika-art-installer",
+        "pika-art-pro",
+        "pika-art-pro-download",
+        "pika-art-pro-free",
+        "pika-art-pro-installer",
+        "pika-art-pro-setup",
+        "pika-art-pro-windows",
+        "pika-art-setup",
+        "pika-art-windows"
+      ],
+      "created_at": "2026-11-28T16:43:56Z",
+      "updated_at": "2026-12-01T10:22:25Z",
+      "pushed_at": "2026-11-28T17:17:13Z"
     },
     {
       "id": 1477327690,
@@ -15829,7 +16072,7 @@
       ],
       "created_at": "2026-11-26T23:26:37Z",
       "updated_at": "2026-11-28T15:42:00Z",
-      "pushed_at": "2026-11-30T14:47:32Z"
+      "pushed_at": "2026-12-01T05:22:25Z"
     },
     {
       "id": 1473830380,
@@ -15847,7 +16090,7 @@
       ],
       "created_at": "2026-11-27T01:03:37Z",
       "updated_at": "2026-11-28T15:38:33Z",
-      "pushed_at": "2026-11-30T18:04:14Z"
+      "pushed_at": "2026-12-01T08:49:35Z"
     },
     {
       "id": 1473732883,
@@ -15882,7 +16125,7 @@
       ],
       "created_at": "2026-11-26T22:28:16Z",
       "updated_at": "2026-11-28T15:41:39Z",
-      "pushed_at": "2026-11-30T10:49:08Z"
+      "pushed_at": "2026-11-30T23:50:20Z"
     },
     {
       "id": 1473688272,
@@ -15915,7 +16158,7 @@
       ],
       "created_at": "2026-11-26T21:26:40Z",
       "updated_at": "2026-11-28T15:43:01Z",
-      "pushed_at": "2026-11-30T13:08:48Z"
+      "pushed_at": "2026-12-01T04:32:26Z"
     },
     {
       "id": 1473785280,
@@ -16104,7 +16347,7 @@
       ],
       "created_at": "2026-11-26T20:33:47Z",
       "updated_at": "2026-11-28T20:10:27Z",
-      "pushed_at": "2026-11-30T15:10:12Z"
+      "pushed_at": "2026-12-01T06:40:54Z"
     },
     {
       "id": 1473823013,
@@ -16156,7 +16399,7 @@
       "html_url": "https://github.com/j-reach/agnes-video-generator",
       "homepage": null,
       "stars": 212,
-      "forks": 0,
+      "forks": 1,
       "language": "HTML",
       "topics": [
         "agnes",
@@ -16172,7 +16415,73 @@
       ],
       "created_at": "2026-11-26T19:50:56Z",
       "updated_at": "2026-11-30T20:56:55Z",
-      "pushed_at": "2026-11-30T11:19:02Z"
+      "pushed_at": "2026-12-01T01:32:35Z"
+    },
+    {
+      "id": 1472254512,
+      "name": "izotope-iris-2",
+      "full_name": "rain-loud-1985/izotope-iris-2",
+      "description": "Izotope Iris 2: spectral sampling synthesizer plugin for Windows 10/11, with spectral filter sculpting, sample layer blending, visual spectrum editing and modulation routing for electronic music production.",
+      "html_url": "https://github.com/rain-loud-1985/izotope-iris-2",
+      "homepage": "https://rain-loud-1985.github.io/izotope-iris-2/",
+      "stars": 212,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "audio",
+        "audio-effects",
+        "audio-plugin",
+        "audio-processing",
+        "compressor",
+        "daw",
+        "dsp",
+        "equalizer",
+        "izotope-2026",
+        "izotope-desktop",
+        "izotope-download",
+        "izotope-nectar",
+        "izotope-ozone",
+        "izotope-rx",
+        "izotope-rx-10",
+        "izotope-rx-11",
+        "izotope-rx-free",
+        "izotope-rx-pc",
+        "izotope-trial",
+        "izotope-windows"
+      ],
+      "created_at": "2026-11-25T19:33:32Z",
+      "updated_at": "2026-12-01T10:23:51Z",
+      "pushed_at": "2026-11-28T18:29:14Z"
+    },
+    {
+      "id": 1475796875,
+      "name": "mcdsp-fb-6500-v7",
+      "full_name": "RizkiM4rtins66/mcdsp-fb-6500-v7",
+      "description": "Mcdsp Fb 6500 V7 for Windows 10/11. Mixes and masters audio with a filter bank plugin, letting you shape frequencies across multiple bands for precise tonal control in music production.",
+      "html_url": "https://github.com/RizkiM4rtins66/mcdsp-fb-6500-v7",
+      "homepage": "https://rizkim4rtins66.github.io/mcdsp-fb-6500-v7/",
+      "stars": 212,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "mcdsp-fb-6500-v7",
+        "mcdsp-fb-6500-v7-download",
+        "mcdsp-fb-6500-v7-free",
+        "mcdsp-fb-6500-v7-installer",
+        "mcdsp-fb-6500-v7-setup",
+        "mcdsp-fb-6500-v7-windows",
+        "productivity",
+        "software",
+        "software-engineering",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "created_at": "2026-11-28T16:51:24Z",
+      "updated_at": "2026-12-01T10:13:41Z",
+      "pushed_at": "2026-11-28T17:17:16Z"
     },
     {
       "id": 1458202799,
@@ -16235,7 +16544,7 @@
       ],
       "created_at": "2026-11-26T19:50:07Z",
       "updated_at": "2026-11-28T15:39:16Z",
-      "pushed_at": "2026-11-30T11:01:01Z"
+      "pushed_at": "2026-12-01T01:00:35Z"
     },
     {
       "id": 1473648151,
@@ -16292,6 +16601,33 @@
       "created_at": "2026-11-26T21:22:40Z",
       "updated_at": "2026-11-28T15:36:50Z",
       "pushed_at": "2026-11-29T19:42:59Z"
+    },
+    {
+      "id": 1471807449,
+      "name": "Keshin2D",
+      "full_name": "rotejin/Keshin2D",
+      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
+      "html_url": "https://github.com/rotejin/Keshin2D",
+      "homepage": "https://rotejin.github.io/Keshin2D/",
+      "stars": 211,
+      "forks": 19,
+      "language": "Python",
+      "topics": [
+        "avatar",
+        "character",
+        "codex",
+        "face-tracking",
+        "image-generation",
+        "lip-sync",
+        "mediapipe",
+        "obs",
+        "pngtuber",
+        "vtuber",
+        "webgl2"
+      ],
+      "created_at": "2026-11-25T13:19:07Z",
+      "updated_at": "2026-12-01T08:27:45Z",
+      "pushed_at": "2026-11-28T10:49:52Z"
     },
     {
       "id": 1423658114,
@@ -16455,7 +16791,7 @@
       ],
       "created_at": "2026-11-26T23:41:32Z",
       "updated_at": "2026-11-28T15:29:26Z",
-      "pushed_at": "2026-11-30T07:34:39Z"
+      "pushed_at": "2026-11-30T21:04:36Z"
     },
     {
       "id": 1473713990,
@@ -16516,7 +16852,7 @@
       ],
       "created_at": "2026-11-26T22:52:51Z",
       "updated_at": "2026-11-28T15:38:26Z",
-      "pushed_at": "2026-11-30T20:42:13Z"
+      "pushed_at": "2026-12-01T09:29:55Z"
     },
     {
       "id": 1473751660,
@@ -16876,33 +17212,6 @@
       "pushed_at": "2026-11-22T00:50:53Z"
     },
     {
-      "id": 1471807449,
-      "name": "Keshin2D",
-      "full_name": "rotejin/Keshin2D",
-      "description": "キャラクターの絵をブラウザで動かす 2D アバター。絵 1 枚から、自分のキャラクターのモデルも作れます",
-      "html_url": "https://github.com/rotejin/Keshin2D",
-      "homepage": "https://rotejin.github.io/Keshin2D/",
-      "stars": 208,
-      "forks": 19,
-      "language": "Python",
-      "topics": [
-        "avatar",
-        "character",
-        "codex",
-        "face-tracking",
-        "image-generation",
-        "lip-sync",
-        "mediapipe",
-        "obs",
-        "pngtuber",
-        "vtuber",
-        "webgl2"
-      ],
-      "created_at": "2026-11-25T13:19:07Z",
-      "updated_at": "2026-11-30T12:20:22Z",
-      "pushed_at": "2026-11-28T10:49:52Z"
-    },
-    {
       "id": 1415436686,
       "name": "ssbu-recomp",
       "full_name": "Denkishi/ssbu-recomp",
@@ -16931,6 +17240,36 @@
       "created_at": "2026-11-03T17:36:59Z",
       "updated_at": "2026-11-09T14:28:32Z",
       "pushed_at": "2026-11-07T14:41:46Z"
+    },
+    {
+      "id": 1475788489,
+      "name": "synthesia-studio-2026",
+      "full_name": "yildirim-lata1997/synthesia-studio-2026",
+      "description": "Synthesia Studio 2026 for Windows 10/11. Generates AI avatar videos from typed scripts, letting you pick a presenter, add slides or voiceovers and export finished training clips without a camera or studio.",
+      "html_url": "https://github.com/yildirim-lata1997/synthesia-studio-2026",
+      "homepage": "https://yildirim-lata1997.github.io/synthesia-studio-2026/",
+      "stars": 207,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "software",
+        "software-engineering",
+        "synthesia",
+        "synthesia-studio-2026",
+        "synthesia-studio-2026-download",
+        "synthesia-studio-2026-free",
+        "synthesia-studio-2026-installer",
+        "synthesia-studio-2026-setup",
+        "synthesia-studio-2026-windows",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "created_at": "2026-11-28T16:42:30Z",
+      "updated_at": "2026-12-01T10:04:06Z",
+      "pushed_at": "2026-11-28T17:17:10Z"
     },
     {
       "id": 1440615468,
@@ -16967,6 +17306,42 @@
       "created_at": "2026-10-31T07:24:32Z",
       "updated_at": "2026-11-01T12:46:37Z",
       "pushed_at": "2026-10-31T07:24:37Z"
+    },
+    {
+      "id": 1472262893,
+      "name": "jetbrains-mps",
+      "full_name": "snowgit4329/jetbrains-mps",
+      "description": "Jetbrains Mps: language-oriented programming environment for Windows 10/11, with projectional editing, domain-specific language builders, constraint and type system rules and generator transformations for software language engineers.",
+      "html_url": "https://github.com/snowgit4329/jetbrains-mps",
+      "homepage": "https://snowgit4329.github.io/jetbrains-mps/",
+      "stars": 206,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "android-studio",
+        "jetbrains",
+        "jetbrains-academy",
+        "jetbrains-clion",
+        "jetbrains-compose",
+        "jetbrains-datagrip",
+        "jetbrains-desktop",
+        "jetbrains-exposed",
+        "jetbrains-fleet",
+        "jetbrains-goland",
+        "jetbrains-idea",
+        "jetbrains-ides",
+        "jetbrains-intellij",
+        "jetbrains-mono",
+        "jetbrains-mps",
+        "jetbrains-plugin",
+        "jetbrains-plugins",
+        "jetbrains-pycharm",
+        "jetbrains-rider",
+        "jetbrains-theme"
+      ],
+      "created_at": "2026-11-25T19:41:56Z",
+      "updated_at": "2026-12-01T10:26:36Z",
+      "pushed_at": "2026-11-28T18:29:27Z"
     },
     {
       "id": 1466003525,
@@ -17221,6 +17596,34 @@
       "pushed_at": "2026-10-17T19:10:52Z"
     },
     {
+      "id": 1475692177,
+      "name": "fliki-ai-pro",
+      "full_name": "gaokelechi05/fliki-ai-pro",
+      "description": "Fliki AI Pro for Windows 10/11. Turns text prompts, scripts and blog posts into narrated videos with AI voices, avatars and stock clips, and lets you edit scenes, captions and music before exporting.",
+      "html_url": "https://github.com/gaokelechi05/fliki-ai-pro",
+      "homepage": "https://gaokelechi05.github.io/fliki-ai-pro/",
+      "stars": 203,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "fliki-ai",
+        "fliki-ai-download",
+        "fliki-ai-free",
+        "fliki-ai-installer",
+        "fliki-ai-pro",
+        "fliki-ai-pro-download",
+        "fliki-ai-pro-free",
+        "fliki-ai-pro-installer",
+        "fliki-ai-pro-setup",
+        "fliki-ai-pro-windows",
+        "fliki-ai-setup",
+        "fliki-ai-windows"
+      ],
+      "created_at": "2026-11-28T14:59:02Z",
+      "updated_at": "2026-12-01T10:27:38Z",
+      "pushed_at": "2026-11-28T17:16:27Z"
+    },
+    {
       "id": 1376284519,
       "name": "jev-gateway",
       "full_name": "vinilana/jev-gateway",
@@ -17272,32 +17675,40 @@
       "pushed_at": "2026-10-02T04:15:42Z"
     },
     {
-      "id": 1477183229,
-      "name": "my-avatar-script-hub",
-      "full_name": "switchforge1817/my-avatar-script-hub",
-      "description": "My Avatar! My Avatar Script, My Avatar Script, My Avatar!, My Avatar Script",
-      "html_url": "https://github.com/switchforge1817/my-avatar-script-hub",
-      "homepage": null,
-      "stars": 201,
-      "forks": 12,
-      "language": "Lua",
+      "id": 1472261698,
+      "name": "game-maker-studio-2",
+      "full_name": "shortsoft03/game-maker-studio-2",
+      "description": "Game Maker Studio 2: 2D game development environment for Windows 10/11, with drag-and-drop room editor, GML scripting, sprite and animation tools and built-in physics for indie game developers.",
+      "html_url": "https://github.com/shortsoft03/game-maker-studio-2",
+      "homepage": "https://shortsoft03.github.io/game-maker-studio-2/",
+      "stars": 202,
+      "forks": 1,
+      "language": "Rust",
       "topics": [
-        "my",
-        "my-avatar",
-        "my-avatar-autofarm",
-        "my-avatar-roblox",
-        "my-avatar-script",
-        "my-avatar-script-hub",
-        "my-avatar-script-pastebin",
-        "my-avatar-scripthub",
-        "my-script",
-        "myavatarrobloxscript-setup",
-        "roblox-script",
-        "roblox-scripts"
+        "beat-maker",
+        "desktop-app",
+        "filmmaker",
+        "gamemaker",
+        "gamemaker-8",
+        "gamemaker-projects",
+        "gamemaker-snippets",
+        "gamemaker-studio-2-3",
+        "gamemaker-syntax",
+        "gamemaker8",
+        "gamemakerstudio",
+        "gamemakerstudio2",
+        "maker",
+        "productivity",
+        "software",
+        "software-engineering",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
       ],
-      "created_at": "2026-11-30T00:14:02Z",
-      "updated_at": "2026-11-30T20:11:11Z",
-      "pushed_at": "2026-11-30T00:14:26Z"
+      "created_at": "2026-11-25T19:40:48Z",
+      "updated_at": "2026-12-01T10:26:33Z",
+      "pushed_at": "2026-11-28T18:29:23Z"
     },
     {
       "id": 1466022306,
@@ -17599,6 +18010,90 @@
       "created_at": "2026-11-13T14:50:38Z",
       "updated_at": "2026-11-19T09:38:43Z",
       "pushed_at": "2026-11-15T10:32:04Z"
+    },
+    {
+      "id": 1475774170,
+      "name": "vidnoz-ai-pro",
+      "full_name": "Sync-north/vidnoz-ai-pro",
+      "description": "Vidnoz AI Pro for Windows 10/11. Generates talking avatar videos, clones voices and translates clips into dozens of languages, helping creators produce training, promo and social media content without a camera or studio.",
+      "html_url": "https://github.com/Sync-north/vidnoz-ai-pro",
+      "homepage": "https://sync-north.github.io/vidnoz-ai-pro/",
+      "stars": 201,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "vidnoz-ai",
+        "vidnoz-ai-download",
+        "vidnoz-ai-free",
+        "vidnoz-ai-installer",
+        "vidnoz-ai-pro",
+        "vidnoz-ai-pro-download",
+        "vidnoz-ai-pro-free",
+        "vidnoz-ai-pro-installer",
+        "vidnoz-ai-pro-setup",
+        "vidnoz-ai-pro-windows",
+        "vidnoz-ai-setup",
+        "vidnoz-ai-windows"
+      ],
+      "created_at": "2026-11-28T16:26:39Z",
+      "updated_at": "2026-12-01T10:26:06Z",
+      "pushed_at": "2026-11-28T17:17:07Z"
+    },
+    {
+      "id": 1472246934,
+      "name": "rpg-maker-mz",
+      "full_name": "Scriptbestwolf/rpg-maker-mz",
+      "description": "Rpg Maker Mz: 2D game creation engine for Windows 10/11, with event-driven map editor, built-in character generator, plugin support and turn-based battle system for indie RPG developers.",
+      "html_url": "https://github.com/Scriptbestwolf/rpg-maker-mz",
+      "homepage": "https://scriptbestwolf.github.io/rpg-maker-mz/",
+      "stars": 201,
+      "forks": 1,
+      "language": "Rust",
+      "topics": [
+        "beat-maker",
+        "desktop-app",
+        "filmmaker",
+        "maker",
+        "productivity",
+        "software",
+        "software-engineering",
+        "utilities",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "created_at": "2026-11-25T19:25:41Z",
+      "updated_at": "2026-12-01T09:48:43Z",
+      "pushed_at": "2026-11-28T18:28:57Z"
+    },
+    {
+      "id": 1477183229,
+      "name": "my-avatar-script-hub",
+      "full_name": "switchforge1817/my-avatar-script-hub",
+      "description": "My Avatar! My Avatar Script, My Avatar Script, My Avatar!, My Avatar Script",
+      "html_url": "https://github.com/switchforge1817/my-avatar-script-hub",
+      "homepage": null,
+      "stars": 200,
+      "forks": 12,
+      "language": "Lua",
+      "topics": [
+        "my",
+        "my-avatar",
+        "my-avatar-autofarm",
+        "my-avatar-roblox",
+        "my-avatar-script",
+        "my-avatar-script-hub",
+        "my-avatar-script-pastebin",
+        "my-avatar-scripthub",
+        "my-script",
+        "myavatarrobloxscript-setup",
+        "roblox-script",
+        "roblox-scripts"
+      ],
+      "created_at": "2026-11-30T00:14:02Z",
+      "updated_at": "2026-12-01T09:31:39Z",
+      "pushed_at": "2026-11-30T00:14:26Z"
     },
     {
       "id": 1405554378,
@@ -18523,6 +19018,36 @@
       "pushed_at": "2026-11-25T11:49:36Z"
     },
     {
+      "id": 1472262548,
+      "name": "openscad",
+      "full_name": "nunes1545/openscad",
+      "description": "Openscad: parametric 3D CAD modeler for Windows 10/11, with script-based geometry, real-time preview, customizer parameters and STL export for makers and 3D printing workflows.",
+      "html_url": "https://github.com/nunes1545/openscad",
+      "homepage": "https://nunes1545.github.io/openscad/",
+      "stars": 200,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "openscad",
+        "openscad-extension",
+        "openscad-language",
+        "openscad-language-support",
+        "openscad-library",
+        "productivity",
+        "software",
+        "software-engineering",
+        "utilities",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app"
+      ],
+      "created_at": "2026-11-25T19:41:37Z",
+      "updated_at": "2026-12-01T10:24:20Z",
+      "pushed_at": "2026-11-28T18:29:04Z"
+    },
+    {
       "id": 1437373656,
       "name": "SketchUp-Pro",
       "full_name": "ScalarGrouse/SketchUp-Pro",
@@ -18706,7 +19231,7 @@
       "description": "Temu3 Code (temu3code.com) — Independent 18-language public-record archive, Tmail inbox, original X receipts, and 61-meme arsenal auditing pingdotgg/t3code & @theo.",
       "html_url": "https://github.com/realchendahuang/temu3code",
       "homepage": "https://temu3code.com",
-      "stars": 196,
+      "stars": 198,
       "forks": 12,
       "language": "TypeScript",
       "topics": [
@@ -18720,7 +19245,7 @@
         "telemetry"
       ],
       "created_at": "2026-11-25T05:57:29Z",
-      "updated_at": "2026-11-30T18:47:19Z",
+      "updated_at": "2026-12-01T05:21:00Z",
       "pushed_at": "2026-11-29T09:47:19Z"
     },
     {
@@ -18820,34 +19345,6 @@
       "created_at": "2026-11-25T19:40:33Z",
       "updated_at": "2026-11-29T23:15:03Z",
       "pushed_at": "2026-11-25T19:40:41Z"
-    },
-    {
-      "id": 1477174760,
-      "name": "catalog-avatar-creator-autofarm-script",
-      "full_name": "dyercherrypick/catalog-avatar-creator-autofarm-script",
-      "description": "Catalog Avatar Creator Autofarm Script, Catalog Avatar Creator Autofarm Script Windows, Catalog Avatar Creator Autofarm Script, Catalog Avatar Creator",
-      "html_url": "https://github.com/dyercherrypick/catalog-avatar-creator-autofarm-script",
-      "homepage": null,
-      "stars": 195,
-      "forks": 20,
-      "language": "Lua",
-      "topics": [
-        "catalog",
-        "catalog-avatar",
-        "catalog-avatar-creator",
-        "catalog-avatar-creator-autofarm",
-        "catalog-avatar-creator-autofarm-scr",
-        "catalog-avatar-creator-script",
-        "catalog-avatar-creator-script-paste",
-        "catalog-avatar-roblox",
-        "catalog-avatar-script",
-        "catalog-script",
-        "roblox-script",
-        "roblox-scripts"
-      ],
-      "created_at": "2026-11-29T23:59:07Z",
-      "updated_at": "2026-11-30T20:11:25Z",
-      "pushed_at": "2026-11-29T23:59:28Z"
     },
     {
       "id": 1475099433,
@@ -19089,6 +19586,34 @@
       "created_at": "2026-11-21T13:33:21Z",
       "updated_at": "2026-11-21T14:10:20Z",
       "pushed_at": "2026-11-21T13:34:36Z"
+    },
+    {
+      "id": 1477174760,
+      "name": "catalog-avatar-creator-autofarm-script",
+      "full_name": "dyercherrypick/catalog-avatar-creator-autofarm-script",
+      "description": "Catalog Avatar Creator Autofarm Script, Catalog Avatar Creator Autofarm Script Windows, Catalog Avatar Creator Autofarm Script, Catalog Avatar Creator",
+      "html_url": "https://github.com/dyercherrypick/catalog-avatar-creator-autofarm-script",
+      "homepage": null,
+      "stars": 191,
+      "forks": 16,
+      "language": "Lua",
+      "topics": [
+        "catalog",
+        "catalog-avatar",
+        "catalog-avatar-creator",
+        "catalog-avatar-creator-autofarm",
+        "catalog-avatar-creator-autofarm-scr",
+        "catalog-avatar-creator-script",
+        "catalog-avatar-creator-script-paste",
+        "catalog-avatar-roblox",
+        "catalog-avatar-script",
+        "catalog-script",
+        "roblox-script",
+        "roblox-scripts"
+      ],
+      "created_at": "2026-11-29T23:59:07Z",
+      "updated_at": "2026-11-30T22:21:08Z",
+      "pushed_at": "2026-11-29T23:59:28Z"
     },
     {
       "id": 1477057067,
@@ -19861,21 +20386,6 @@
       "created_at": "2026-11-28T02:18:36Z",
       "updated_at": "2026-11-28T06:48:29Z",
       "pushed_at": "2026-11-28T04:56:34Z"
-    },
-    {
-      "id": 1473264507,
-      "name": "AgntX-Hunter",
-      "full_name": "Monesgoda/AgntX-Hunter",
-      "description": "penetration-testing / Bug Hunting / Red team  agent framework for OpenCode — 17 scope-gated agents, evidence-first validation, mandatory human review.",
-      "html_url": "https://github.com/Monesgoda/AgntX-Hunter",
-      "homepage": null,
-      "stars": 179,
-      "forks": 38,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-26T14:22:37Z",
-      "updated_at": "2026-11-28T05:36:00Z",
-      "pushed_at": "2026-11-26T15:32:21Z"
     },
     {
       "id": 1474620427,
@@ -30689,34 +31199,6 @@
       "pushed_at": "2026-10-27T16:50:31Z"
     },
     {
-      "id": 1475774170,
-      "name": "vidnoz-ai-pro",
-      "full_name": "Sync-north/vidnoz-ai-pro",
-      "description": "Vidnoz AI Pro for Windows 10/11. Generates talking avatar videos, clones voices and translates clips into dozens of languages, helping creators produce training, promo and social media content without a camera or studio.",
-      "html_url": "https://github.com/Sync-north/vidnoz-ai-pro",
-      "homepage": "https://sync-north.github.io/vidnoz-ai-pro/",
-      "stars": 89,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "vidnoz-ai",
-        "vidnoz-ai-download",
-        "vidnoz-ai-free",
-        "vidnoz-ai-installer",
-        "vidnoz-ai-pro",
-        "vidnoz-ai-pro-download",
-        "vidnoz-ai-pro-free",
-        "vidnoz-ai-pro-installer",
-        "vidnoz-ai-pro-setup",
-        "vidnoz-ai-pro-windows",
-        "vidnoz-ai-setup",
-        "vidnoz-ai-windows"
-      ],
-      "created_at": "2026-11-28T16:26:39Z",
-      "updated_at": "2026-11-29T23:30:11Z",
-      "pushed_at": "2026-11-28T17:17:07Z"
-    },
-    {
       "id": 1469554725,
       "name": "fiddler-everywhere-fasaron",
       "full_name": "cfiset41-lab/fiddler-everywhere-fasaron",
@@ -30976,42 +31458,6 @@
       "created_at": "2026-11-19T10:11:49Z",
       "updated_at": "2026-11-24T17:26:35Z",
       "pushed_at": "2026-11-20T11:08:57Z"
-    },
-    {
-      "id": 1472262893,
-      "name": "jetbrains-mps",
-      "full_name": "snowgit4329/jetbrains-mps",
-      "description": "Jetbrains Mps: language-oriented programming environment for Windows 10/11, with projectional editing, domain-specific language builders, constraint and type system rules and generator transformations for software language engineers.",
-      "html_url": "https://github.com/snowgit4329/jetbrains-mps",
-      "homepage": "https://snowgit4329.github.io/jetbrains-mps/",
-      "stars": 88,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "android-studio",
-        "jetbrains",
-        "jetbrains-academy",
-        "jetbrains-clion",
-        "jetbrains-compose",
-        "jetbrains-datagrip",
-        "jetbrains-desktop",
-        "jetbrains-exposed",
-        "jetbrains-fleet",
-        "jetbrains-goland",
-        "jetbrains-idea",
-        "jetbrains-ides",
-        "jetbrains-intellij",
-        "jetbrains-mono",
-        "jetbrains-mps",
-        "jetbrains-plugin",
-        "jetbrains-plugins",
-        "jetbrains-pycharm",
-        "jetbrains-rider",
-        "jetbrains-theme"
-      ],
-      "created_at": "2026-11-25T19:41:56Z",
-      "updated_at": "2026-11-29T23:10:27Z",
-      "pushed_at": "2026-11-28T18:29:27Z"
     },
     {
       "id": 1402924075,
@@ -31593,64 +32039,6 @@
       "created_at": "2026-11-13T04:58:13Z",
       "updated_at": "2026-11-19T11:27:12Z",
       "pushed_at": "2026-11-19T05:47:52Z"
-    },
-    {
-      "id": 1472246934,
-      "name": "rpg-maker-mz",
-      "full_name": "Scriptbestwolf/rpg-maker-mz",
-      "description": "Rpg Maker Mz: 2D game creation engine for Windows 10/11, with event-driven map editor, built-in character generator, plugin support and turn-based battle system for indie RPG developers.",
-      "html_url": "https://github.com/Scriptbestwolf/rpg-maker-mz",
-      "homepage": "https://scriptbestwolf.github.io/rpg-maker-mz/",
-      "stars": 84,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "beat-maker",
-        "desktop-app",
-        "filmmaker",
-        "maker",
-        "productivity",
-        "software",
-        "software-engineering",
-        "utilities",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-app"
-      ],
-      "created_at": "2026-11-25T19:25:41Z",
-      "updated_at": "2026-11-29T23:36:33Z",
-      "pushed_at": "2026-11-28T18:28:57Z"
-    },
-    {
-      "id": 1472262548,
-      "name": "openscad",
-      "full_name": "nunes1545/openscad",
-      "description": "Openscad: parametric 3D CAD modeler for Windows 10/11, with script-based geometry, real-time preview, customizer parameters and STL export for makers and 3D printing workflows.",
-      "html_url": "https://github.com/nunes1545/openscad",
-      "homepage": "https://nunes1545.github.io/openscad/",
-      "stars": 84,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "openscad",
-        "openscad-extension",
-        "openscad-language",
-        "openscad-language-support",
-        "openscad-library",
-        "productivity",
-        "software",
-        "software-engineering",
-        "utilities",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-app"
-      ],
-      "created_at": "2026-11-25T19:41:37Z",
-      "updated_at": "2026-11-29T23:42:05Z",
-      "pushed_at": "2026-11-28T18:29:04Z"
     },
     {
       "id": 1434014736,
