@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/9 01:54:42",
-  "total_repos": 1912,
+  "fetched_at": "2026/12/9 11:29:05",
+  "total_repos": 1920,
   "repos": [
     {
       "id": 1476474556,
@@ -3270,6 +3270,21 @@
       "pushed_at": "2026-10-18T06:48:08Z"
     },
     {
+      "id": 1482823965,
+      "name": "openboard",
+      "full_name": "igorsyrbu/openboard",
+      "description": "A native macOS project management tool",
+      "html_url": "https://github.com/igorsyrbu/openboard",
+      "homepage": "https://igorsyrbu.github.io/openboard/",
+      "stars": 427,
+      "forks": 92,
+      "language": "Swift",
+      "topics": [],
+      "created_at": "2026-12-04T00:10:37Z",
+      "updated_at": "2026-12-09T02:58:59Z",
+      "pushed_at": "2026-12-09T03:12:19Z"
+    },
+    {
       "id": 1425938162,
       "name": "ai-jailbreaks",
       "full_name": "AndreSzymanski15/ai-jailbreaks",
@@ -3846,21 +3861,6 @@
       "created_at": "2026-11-21T12:31:38Z",
       "updated_at": "2026-11-23T06:28:50Z",
       "pushed_at": "2026-11-21T12:36:53Z"
-    },
-    {
-      "id": 1482823965,
-      "name": "openboard",
-      "full_name": "igorsyrbu/openboard",
-      "description": "A native macOS project management tool",
-      "html_url": "https://github.com/igorsyrbu/openboard",
-      "homepage": "https://igorsyrbu.github.io/openboard/",
-      "stars": 410,
-      "forks": 90,
-      "language": "C#",
-      "topics": [],
-      "created_at": "2026-12-04T00:10:37Z",
-      "updated_at": "2026-12-08T17:29:36Z",
-      "pushed_at": "2026-12-08T12:11:59Z"
     },
     {
       "id": 1466769365,
@@ -13736,6 +13736,32 @@
       "pushed_at": "2026-11-28T17:16:37Z"
     },
     {
+      "id": 1484305484,
+      "name": "quantum-safe",
+      "full_name": "DrCintas/quantum-safe",
+      "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
+      "html_url": "https://github.com/DrCintas/quantum-safe",
+      "homepage": null,
+      "stars": 286,
+      "forks": 49,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "crypto-agility",
+        "cryptography",
+        "ml-dsa",
+        "ml-kem",
+        "post-quantum",
+        "pqc",
+        "security",
+        "tls"
+      ],
+      "created_at": "2026-12-05T04:43:34Z",
+      "updated_at": "2026-12-09T03:16:37Z",
+      "pushed_at": "2026-12-07T16:57:19Z"
+    },
+    {
       "id": 1469979028,
       "name": "unigine-heaven",
       "full_name": "greydeeplogic/unigine-heaven",
@@ -14060,6 +14086,42 @@
       "pushed_at": "2026-11-22T01:58:04Z"
     },
     {
+      "id": 1481865329,
+      "name": "designtaste",
+      "full_name": "ethanplusai/designtaste",
+      "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "html_url": "https://github.com/ethanplusai/designtaste",
+      "homepage": "https://designtaste.wtf",
+      "stars": 277,
+      "forks": 28,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude-code",
+        "codex",
+        "curated-list",
+        "cursor",
+        "design-gallery",
+        "design-inspiration",
+        "design-skills",
+        "design-systems",
+        "design-taste",
+        "frontend",
+        "mcp",
+        "model-context-protocol",
+        "moodboard",
+        "open-source",
+        "skill",
+        "skills",
+        "ui-design",
+        "web-design"
+      ],
+      "created_at": "2026-12-03T08:39:35Z",
+      "updated_at": "2026-12-09T02:31:51Z",
+      "pushed_at": "2026-12-08T18:44:37Z"
+    },
+    {
       "id": 1467130518,
       "name": "pump-fun-volume-bump-bot-pro",
       "full_name": "kylebrowncodef1/pump-fun-volume-bump-bot-pro",
@@ -14149,32 +14211,6 @@
       "created_at": "2026-11-24T12:29:13Z",
       "updated_at": "2026-11-27T03:57:50Z",
       "pushed_at": "2026-11-25T11:52:56Z"
-    },
-    {
-      "id": 1484305484,
-      "name": "quantum-safe",
-      "full_name": "DrCintas/quantum-safe",
-      "description": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
-      "html_url": "https://github.com/DrCintas/quantum-safe",
-      "homepage": null,
-      "stars": 274,
-      "forks": 47,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "crypto-agility",
-        "cryptography",
-        "ml-dsa",
-        "ml-kem",
-        "post-quantum",
-        "pqc",
-        "security",
-        "tls"
-      ],
-      "created_at": "2026-12-05T04:43:34Z",
-      "updated_at": "2026-12-08T17:22:14Z",
-      "pushed_at": "2026-12-07T16:57:19Z"
     },
     {
       "id": 1448033453,
@@ -14388,6 +14424,21 @@
       "pushed_at": "2026-11-13T13:59:50Z"
     },
     {
+      "id": 1486474236,
+      "name": "Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+      "full_name": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+      "description": "Independent PHOTON reconstruction and .photon tools.",
+      "html_url": "https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
+      "homepage": null,
+      "stars": 266,
+      "forks": 44,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-07T03:05:35Z",
+      "updated_at": "2026-12-09T03:22:12Z",
+      "pushed_at": "2026-12-08T22:32:26Z"
+    },
+    {
       "id": 1456744150,
       "name": "fieldkit-awesome-osint-list",
       "full_name": "memoryswordsmanlaud/fieldkit-awesome-osint-list",
@@ -14503,21 +14554,6 @@
       "created_at": "2026-11-30T02:07:22Z",
       "updated_at": "2026-12-01T09:31:59Z",
       "pushed_at": "2026-11-30T02:07:45Z"
-    },
-    {
-      "id": 1486474236,
-      "name": "Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-      "full_name": "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-      "description": "Independent PHOTON reconstruction and .photon tools.",
-      "html_url": "https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
-      "homepage": null,
-      "stars": 260,
-      "forks": 43,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-07T03:05:35Z",
-      "updated_at": "2026-12-08T17:45:54Z",
-      "pushed_at": "2026-12-08T12:17:31Z"
     },
     {
       "id": 1442056769,
@@ -15010,6 +15046,21 @@
       "pushed_at": "2026-11-23T19:20:47Z"
     },
     {
+      "id": 1481509577,
+      "name": "webgpu-virtual-mesh",
+      "full_name": "ericflo/webgpu-virtual-mesh",
+      "description": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
+      "html_url": "https://github.com/ericflo/webgpu-virtual-mesh",
+      "homepage": "https://webgpu-virtual-mesh.neuralcolumn.com/",
+      "stars": 250,
+      "forks": 23,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2026-12-03T01:39:02Z",
+      "updated_at": "2026-12-09T00:09:44Z",
+      "pushed_at": "2026-12-09T02:58:41Z"
+    },
+    {
       "id": 1477337745,
       "name": "gpt2-webui",
       "full_name": "Jeffereyn163/gpt2-webui",
@@ -15128,21 +15179,6 @@
       "created_at": "2026-11-30T02:08:10Z",
       "updated_at": "2026-11-30T03:17:32Z",
       "pushed_at": "2026-11-30T02:08:32Z"
-    },
-    {
-      "id": 1481509577,
-      "name": "webgpu-virtual-mesh",
-      "full_name": "ericflo/webgpu-virtual-mesh",
-      "description": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
-      "html_url": "https://github.com/ericflo/webgpu-virtual-mesh",
-      "homepage": "https://webgpu-virtual-mesh.neuralcolumn.com/",
-      "stars": 248,
-      "forks": 23,
-      "language": "TypeScript",
-      "topics": [],
-      "created_at": "2026-12-03T01:39:02Z",
-      "updated_at": "2026-12-08T15:44:01Z",
-      "pushed_at": "2026-12-05T22:37:31Z"
     },
     {
       "id": 1442779224,
@@ -15470,7 +15506,7 @@
       ],
       "created_at": "2026-12-08T00:44:40Z",
       "updated_at": "2026-12-08T08:49:40Z",
-      "pushed_at": "2026-12-08T00:44:46Z"
+      "pushed_at": "2026-12-08T23:42:56Z"
     },
     {
       "id": 1487775468,
@@ -15498,43 +15534,7 @@
       ],
       "created_at": "2026-12-08T00:44:29Z",
       "updated_at": "2026-12-08T08:49:40Z",
-      "pushed_at": "2026-12-08T00:44:35Z"
-    },
-    {
-      "id": 1481865329,
-      "name": "designtaste",
-      "full_name": "ethanplusai/designtaste",
-      "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
-      "html_url": "https://github.com/ethanplusai/designtaste",
-      "homepage": "https://designtaste.wtf",
-      "stars": 241,
-      "forks": 24,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agents",
-        "chatgpt",
-        "claude-code",
-        "codex",
-        "curated-list",
-        "cursor",
-        "design-gallery",
-        "design-inspiration",
-        "design-skills",
-        "design-systems",
-        "design-taste",
-        "frontend",
-        "mcp",
-        "model-context-protocol",
-        "moodboard",
-        "open-source",
-        "skill",
-        "skills",
-        "ui-design",
-        "web-design"
-      ],
-      "created_at": "2026-12-03T08:39:35Z",
-      "updated_at": "2026-12-08T17:21:57Z",
-      "pushed_at": "2026-12-08T16:18:22Z"
+      "pushed_at": "2026-12-08T23:42:53Z"
     },
     {
       "id": 1446390889,
@@ -16281,12 +16281,12 @@
       "description": "Google Play Billing 9.1.0 multi-line subscription tool",
       "html_url": "https://github.com/florianjsun/google-one-multiline",
       "homepage": null,
-      "stars": 225,
-      "forks": 35,
+      "stars": 228,
+      "forks": 36,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-03T16:49:49Z",
-      "updated_at": "2026-12-08T14:17:10Z",
+      "updated_at": "2026-12-09T01:00:12Z",
       "pushed_at": "2026-12-06T01:08:32Z"
     },
     {
@@ -18065,6 +18065,21 @@
       "created_at": "2026-11-25T13:19:07Z",
       "updated_at": "2026-12-01T08:27:45Z",
       "pushed_at": "2026-11-28T10:49:52Z"
+    },
+    {
+      "id": 1486787509,
+      "name": "OpenDJI",
+      "full_name": "LAP87/OpenDJI",
+      "description": "Open research, ADB root, Sparrow2 SDR/analog tools, and modding framework for DJI Goggles N3 & Goggles 3",
+      "html_url": "https://github.com/LAP87/OpenDJI",
+      "homepage": null,
+      "stars": 211,
+      "forks": 55,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-12-07T09:00:05Z",
+      "updated_at": "2026-12-09T03:20:29Z",
+      "pushed_at": "2026-12-08T19:54:37Z"
     },
     {
       "id": 1423658114,
@@ -20737,21 +20752,6 @@
       "created_at": "2026-11-27T17:43:54Z",
       "updated_at": "2026-12-03T14:32:03Z",
       "pushed_at": "2026-12-03T06:33:57Z"
-    },
-    {
-      "id": 1486787509,
-      "name": "OpenDJI",
-      "full_name": "LAP87/OpenDJI",
-      "description": "Open research, ADB root, Sparrow2 SDR/analog tools, and modding framework for DJI Goggles N3 & Goggles 3",
-      "html_url": "https://github.com/LAP87/OpenDJI",
-      "homepage": null,
-      "stars": 197,
-      "forks": 49,
-      "language": "C",
-      "topics": [],
-      "created_at": "2026-12-07T09:00:05Z",
-      "updated_at": "2026-12-08T17:22:59Z",
-      "pushed_at": "2026-12-08T15:08:10Z"
     },
     {
       "id": 1444168015,
@@ -27553,6 +27553,21 @@
       "pushed_at": "2026-12-03T21:59:06Z"
     },
     {
+      "id": 1484992966,
+      "name": "hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
+      "full_name": "RobRun-free-cheat/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
+      "description": "Download HWID Changer 2026 Full Edition for Windows 10 & 11 – Free Hardware ID Manager Tool",
+      "html_url": "https://github.com/RobRun-free-cheat/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
+      "homepage": null,
+      "stars": 142,
+      "forks": 4,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-05T18:33:39Z",
+      "updated_at": "2026-12-08T20:56:20Z",
+      "pushed_at": "2026-12-05T18:35:32Z"
+    },
+    {
       "id": 1403810477,
       "name": "ai-iso-skill",
       "full_name": "MrBongoC/ai-iso-skill",
@@ -27877,6 +27892,32 @@
       "created_at": "2026-10-29T07:16:14Z",
       "updated_at": "2026-10-29T17:56:43Z",
       "pushed_at": "2026-10-29T07:16:25Z"
+    },
+    {
+      "id": 1485598667,
+      "name": "ai-vision-lab",
+      "full_name": "borealisalastor-byte/ai-vision-lab",
+      "description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
+      "html_url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+      "homepage": "https://borealisalastor-byte.github.io/ai-vision-lab/",
+      "stars": 139,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "browser-demo",
+        "computer-vision",
+        "everyday-objects",
+        "github-pages",
+        "object-detection",
+        "onnx",
+        "open-vocabulary",
+        "pytorch",
+        "webassembly",
+        "yolo-world"
+      ],
+      "created_at": "2026-12-06T09:33:49Z",
+      "updated_at": "2026-12-09T03:04:25Z",
+      "pushed_at": "2026-12-08T23:58:50Z"
     },
     {
       "id": 1466967473,
@@ -28288,6 +28329,31 @@
       "created_at": "2026-10-20T09:35:08Z",
       "updated_at": "2026-10-26T20:44:42Z",
       "pushed_at": "2026-10-26T00:48:52Z"
+    },
+    {
+      "id": 1485631751,
+      "name": "GemBridge",
+      "full_name": "mingzi206-gh/GemBridge",
+      "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+      "html_url": "https://github.com/mingzi206-gh/GemBridge",
+      "homepage": "https://pypi.org/project/gembridge/",
+      "stars": 134,
+      "forks": 15,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "developer-tools",
+        "gemini",
+        "mcp",
+        "oauth2",
+        "sqlite",
+        "tailscale",
+        "tailscale-funnel"
+      ],
+      "created_at": "2026-12-06T10:15:39Z",
+      "updated_at": "2026-12-09T03:28:22Z",
+      "pushed_at": "2026-12-08T10:18:24Z"
     },
     {
       "id": 1390688516,
@@ -28707,6 +28773,32 @@
       "pushed_at": "2026-11-22T19:49:56Z"
     },
     {
+      "id": 1485695793,
+      "name": "explainer-video",
+      "full_name": "kaomei/explainer-video",
+      "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.",
+      "html_url": "https://github.com/kaomei/explainer-video",
+      "homepage": "https://kaomei.github.io/explainer-video/",
+      "stars": 129,
+      "forks": 31,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "code-animation",
+        "codex",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "motion-graphics",
+        "threejs",
+        "webgl"
+      ],
+      "created_at": "2026-12-06T11:32:02Z",
+      "updated_at": "2026-12-09T03:27:46Z",
+      "pushed_at": "2026-12-06T14:11:19Z"
+    },
+    {
       "id": 1385750356,
       "name": "paperclip-guide",
       "full_name": "theNetworkChuck/paperclip-guide",
@@ -29122,6 +29214,32 @@
       "pushed_at": "2026-11-08T05:22:11Z"
     },
     {
+      "id": 1486227478,
+      "name": "capsule-club-ui",
+      "full_name": "finktheartist/capsule-club-ui",
+      "description": "Playful 3D cel-shaded gacha UI components with 50 holographic die-cut vinyl stickers, WebGL2 MRT ink outlines, studio foley audio, and zero-build Web Components.",
+      "html_url": "https://github.com/finktheartist/capsule-club-ui",
+      "homepage": "https://finktheartist.github.io/capsule-club-ui/",
+      "stars": 125,
+      "forks": 12,
+      "language": "HTML",
+      "topics": [
+        "3d-ui",
+        "cel-shading",
+        "custom-elements",
+        "gacha",
+        "holographic",
+        "micro-interactions",
+        "threejs",
+        "web-components",
+        "webgl2",
+        "zero-build"
+      ],
+      "created_at": "2026-12-06T21:08:07Z",
+      "updated_at": "2026-12-09T03:28:55Z",
+      "pushed_at": "2026-12-07T00:42:15Z"
+    },
+    {
       "id": 1441693752,
       "name": "SP-Flash-Tool",
       "full_name": "Fusenamoon77/SP-Flash-Tool",
@@ -29386,47 +29504,6 @@
       "created_at": "2026-11-30T18:39:14Z",
       "updated_at": "2026-12-06T19:30:02Z",
       "pushed_at": "2026-12-06T13:00:29Z"
-    },
-    {
-      "id": 1485598667,
-      "name": "ai-vision-lab",
-      "full_name": "borealisalastor-byte/ai-vision-lab",
-      "description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
-      "html_url": "https://github.com/borealisalastor-byte/ai-vision-lab",
-      "homepage": "https://borealisalastor-byte.github.io/ai-vision-lab/",
-      "stars": 122,
-      "forks": 0,
-      "language": "Python",
-      "topics": [
-        "browser-demo",
-        "computer-vision",
-        "everyday-objects",
-        "github-pages",
-        "object-detection",
-        "onnx",
-        "open-vocabulary",
-        "pytorch",
-        "webassembly",
-        "yolo-world"
-      ],
-      "created_at": "2026-12-06T09:33:49Z",
-      "updated_at": "2026-12-08T17:23:23Z",
-      "pushed_at": "2026-12-08T13:13:31Z"
-    },
-    {
-      "id": 1484992966,
-      "name": "hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
-      "full_name": "RobRun-free-cheat/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
-      "description": "Download HWID Changer 2026 Full Edition for Windows 10 & 11 – Free Hardware ID Manager Tool",
-      "html_url": "https://github.com/RobRun-free-cheat/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg",
-      "homepage": null,
-      "stars": 122,
-      "forks": 4,
-      "language": null,
-      "topics": [],
-      "created_at": "2026-12-05T18:33:39Z",
-      "updated_at": "2026-12-08T08:31:34Z",
-      "pushed_at": "2026-12-05T18:35:32Z"
     },
     {
       "id": 1444273487,
@@ -30463,6 +30540,21 @@
       "pushed_at": "2026-12-06T01:18:42Z"
     },
     {
+      "id": 1487595322,
+      "name": "dew",
+      "full_name": "computer-agent-labs/dew",
+      "description": "Dew, a web browser for macOS",
+      "html_url": "https://github.com/computer-agent-labs/dew",
+      "homepage": "https://dewbrowser.com",
+      "stars": 119,
+      "forks": 7,
+      "language": "Swift",
+      "topics": [],
+      "created_at": "2026-12-07T20:52:26Z",
+      "updated_at": "2026-12-08T21:30:51Z",
+      "pushed_at": "2026-12-09T02:56:01Z"
+    },
+    {
       "id": 1427856225,
       "name": "php2shell-protection",
       "full_name": "syhunt/php2shell-protection",
@@ -30684,6 +30776,31 @@
       "pushed_at": "2026-12-06T12:58:46Z"
     },
     {
+      "id": 1487058594,
+      "name": "vhs-productions",
+      "full_name": "dmitrykurash/vhs-productions",
+      "description": "69 analogue video filters for the browser (VHS tape, CRT tubes, video-synth instruments, lens, film, transitions) and the editor from vhs.productions. WebGL 2 shaders and React components.",
+      "html_url": "https://github.com/dmitrykurash/vhs-productions",
+      "homepage": "https://www.vhs.productions",
+      "stars": 117,
+      "forks": 13,
+      "language": "TypeScript",
+      "topics": [
+        "crt",
+        "glitch",
+        "glsl",
+        "motion-design",
+        "remotion",
+        "shaders",
+        "vhs",
+        "video-filters",
+        "webgl2"
+      ],
+      "created_at": "2026-12-07T13:06:46Z",
+      "updated_at": "2026-12-08T23:13:08Z",
+      "pushed_at": "2026-12-07T14:12:21Z"
+    },
+    {
       "id": 1434890202,
       "name": "noalloc",
       "full_name": "theconsensuslabs/noalloc",
@@ -30884,6 +31001,27 @@
       "created_at": "2026-12-02T19:53:47Z",
       "updated_at": "2026-12-07T10:27:14Z",
       "pushed_at": "2026-12-08T06:12:31Z"
+    },
+    {
+      "id": 1483704360,
+      "name": "airusb",
+      "full_name": "M-Abozaid/airusb",
+      "description": "Share a USB printer, scanner or flash drive over Wi-Fi with an ESP32-S3 (USB/IP, ESPHome). 400-700 KB/s.  https://www.youtube.com/shorts/Lf9IfXzM9x8",
+      "html_url": "https://github.com/M-Abozaid/airusb",
+      "homepage": null,
+      "stars": 114,
+      "forks": 7,
+      "language": "C++",
+      "topics": [
+        "esp32-s3",
+        "esphome",
+        "printer",
+        "usb-over-ip",
+        "usbip"
+      ],
+      "created_at": "2026-12-04T15:52:55Z",
+      "updated_at": "2026-12-09T02:29:30Z",
+      "pushed_at": "2026-12-07T14:56:05Z"
     },
     {
       "id": 1380729698,
@@ -31520,21 +31658,6 @@
       "pushed_at": "2026-12-05T23:54:31Z"
     },
     {
-      "id": 1487595322,
-      "name": "dew",
-      "full_name": "computer-agent-labs/dew",
-      "description": "Dew, a web browser for macOS",
-      "html_url": "https://github.com/computer-agent-labs/dew",
-      "homepage": "https://dewbrowser.com",
-      "stars": 112,
-      "forks": 7,
-      "language": "Swift",
-      "topics": [],
-      "created_at": "2026-12-07T20:52:26Z",
-      "updated_at": "2026-12-08T17:53:42Z",
-      "pushed_at": "2026-12-08T09:57:03Z"
-    },
-    {
       "id": 1456585042,
       "name": "amber-osint-web-archive",
       "full_name": "CityGrubWedge/amber-osint-web-archive",
@@ -31625,31 +31748,6 @@
       "pushed_at": "2026-11-12T14:31:20Z"
     },
     {
-      "id": 1487058594,
-      "name": "vhs-productions",
-      "full_name": "dmitrykurash/vhs-productions",
-      "description": "69 analogue video filters for the browser (VHS tape, CRT tubes, video-synth instruments, lens, film, transitions) and the editor from vhs.productions. WebGL 2 shaders and React components.",
-      "html_url": "https://github.com/dmitrykurash/vhs-productions",
-      "homepage": "https://www.vhs.productions",
-      "stars": 111,
-      "forks": 13,
-      "language": "TypeScript",
-      "topics": [
-        "crt",
-        "glitch",
-        "glsl",
-        "motion-design",
-        "remotion",
-        "shaders",
-        "vhs",
-        "video-filters",
-        "webgl2"
-      ],
-      "created_at": "2026-12-07T13:06:46Z",
-      "updated_at": "2026-12-08T17:18:17Z",
-      "pushed_at": "2026-12-07T14:12:21Z"
-    },
-    {
       "id": 1379139682,
       "name": "polytech-tree",
       "full_name": "secwind7/polytech-tree",
@@ -31735,32 +31833,6 @@
       "created_at": "2026-10-29T01:58:11Z",
       "updated_at": "2026-11-04T22:25:49Z",
       "pushed_at": "2026-11-03T06:04:16Z"
-    },
-    {
-      "id": 1486227478,
-      "name": "capsule-club-ui",
-      "full_name": "finktheartist/capsule-club-ui",
-      "description": "Playful 3D cel-shaded gacha UI components with 50 holographic die-cut vinyl stickers, WebGL2 MRT ink outlines, studio foley audio, and zero-build Web Components.",
-      "html_url": "https://github.com/finktheartist/capsule-club-ui",
-      "homepage": "https://finktheartist.github.io/capsule-club-ui/",
-      "stars": 110,
-      "forks": 11,
-      "language": "HTML",
-      "topics": [
-        "3d-ui",
-        "cel-shading",
-        "custom-elements",
-        "gacha",
-        "holographic",
-        "micro-interactions",
-        "threejs",
-        "web-components",
-        "webgl2",
-        "zero-build"
-      ],
-      "created_at": "2026-12-06T21:08:07Z",
-      "updated_at": "2026-12-08T17:43:10Z",
-      "pushed_at": "2026-12-07T00:42:15Z"
     },
     {
       "id": 1387885716,
@@ -32101,27 +32173,6 @@
       "pushed_at": "2026-11-24T03:59:12Z"
     },
     {
-      "id": 1483704360,
-      "name": "airusb",
-      "full_name": "M-Abozaid/airusb",
-      "description": "Share a USB printer, scanner or flash drive over Wi-Fi with an ESP32-S3 (USB/IP, ESPHome). 400-700 KB/s.  https://www.youtube.com/shorts/Lf9IfXzM9x8",
-      "html_url": "https://github.com/M-Abozaid/airusb",
-      "homepage": null,
-      "stars": 108,
-      "forks": 7,
-      "language": "C++",
-      "topics": [
-        "esp32-s3",
-        "esphome",
-        "printer",
-        "usb-over-ip",
-        "usbip"
-      ],
-      "created_at": "2026-12-04T15:52:55Z",
-      "updated_at": "2026-12-08T17:30:42Z",
-      "pushed_at": "2026-12-07T14:56:05Z"
-    },
-    {
       "id": 1387850278,
       "name": "simfleet",
       "full_name": "entropyconquers/simfleet",
@@ -32454,32 +32505,6 @@
       "created_at": "2026-11-19T04:37:19Z",
       "updated_at": "2026-11-25T00:29:52Z",
       "pushed_at": "2026-11-24T14:32:48Z"
-    },
-    {
-      "id": 1485695793,
-      "name": "explainer-video",
-      "full_name": "kaomei/explainer-video",
-      "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.",
-      "html_url": "https://github.com/kaomei/explainer-video",
-      "homepage": "https://kaomei.github.io/explainer-video/",
-      "stars": 107,
-      "forks": 25,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "code-animation",
-        "codex",
-        "explainer-video",
-        "faceless-youtube",
-        "google-antigravity",
-        "motion-graphics",
-        "threejs",
-        "webgl"
-      ],
-      "created_at": "2026-12-06T11:32:02Z",
-      "updated_at": "2026-12-08T17:14:51Z",
-      "pushed_at": "2026-12-06T14:11:19Z"
     },
     {
       "id": 1377007152,
@@ -34148,6 +34173,21 @@
       "pushed_at": "2026-11-16T08:53:25Z"
     },
     {
+      "id": 1481506456,
+      "name": "XuperTV-webOS-Desktop",
+      "full_name": "Jeremy200045/XuperTV-webOS-Desktop",
+      "description": "XuperTV para Windows (base 3.1.97) sin emulador: Modo Fluido 1080p (sin 4K), aceleración GPU D3D11/NV12 sin microcortes, barra unificada para mouse (velocidad 0.75x-4x, subtítulos, adelanto libre, pantalla completa), catálogo completo (+9.800 títulos) y TV en vivo con 245 canales de Argentina.",
+      "html_url": "https://github.com/Jeremy200045/XuperTV-webOS-Desktop",
+      "homepage": null,
+      "stars": 101,
+      "forks": 11,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-03T01:34:55Z",
+      "updated_at": "2026-12-09T01:56:54Z",
+      "pushed_at": "2026-12-07T03:50:55Z"
+    },
+    {
       "id": 1405556648,
       "name": "Cinebench",
       "full_name": "sensationviceroyvolt/Cinebench",
@@ -34792,6 +34832,64 @@
       "pushed_at": "2026-11-24T04:02:40Z"
     },
     {
+      "id": 1488834752,
+      "name": "ROB-RUN-Aim-ESP",
+      "full_name": "InspectionPliers/ROB-RUN-Aim-ESP",
+      "description": "ROB-RUN-Aim-ESP combines tunable aiming, player and item visual filters, and stackable-item duplication for Windows players.",
+      "html_url": "https://github.com/InspectionPliers/ROB-RUN-Aim-ESP",
+      "homepage": null,
+      "stars": 100,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "rob-run-aim-cheats",
+        "rob-run-aim-wh",
+        "rob-run-aimbot",
+        "rob-run-aimbot-download",
+        "rob-run-cheats-2026",
+        "rob-run-cheats-download",
+        "rob-run-dupe",
+        "rob-run-dupe-tool",
+        "rob-run-exploit",
+        "rob-run-overlay",
+        "rob-run-wallhack",
+        "rob-run-wh",
+        "rob-run-windows"
+      ],
+      "created_at": "2026-12-08T17:55:24Z",
+      "updated_at": "2026-12-08T18:35:15Z",
+      "pushed_at": "2026-12-08T17:55:44Z"
+    },
+    {
+      "id": 1488793274,
+      "name": "ROB-RUN-Aim-WH-Cheats",
+      "full_name": "BeastStorekeeperPlan/ROB-RUN-Aim-WH-Cheats",
+      "description": "ROB-RUN-Aim-WH-Cheats provides adjustable aim assistance, visual overlays, and a stackable-item duplication tool for Rob Run on Windows.",
+      "html_url": "https://github.com/BeastStorekeeperPlan/ROB-RUN-Aim-WH-Cheats",
+      "homepage": null,
+      "stars": 100,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "rob-run-aim-cheats",
+        "rob-run-aim-wh",
+        "rob-run-aimbot",
+        "rob-run-aimbot-download",
+        "rob-run-cheats-2026",
+        "rob-run-cheats-download",
+        "rob-run-dupe",
+        "rob-run-dupe-tool",
+        "rob-run-exploit",
+        "rob-run-overlay",
+        "rob-run-wallhack",
+        "rob-run-wh",
+        "rob-run-windows"
+      ],
+      "created_at": "2026-12-08T17:19:25Z",
+      "updated_at": "2026-12-08T19:28:45Z",
+      "pushed_at": "2026-12-08T17:19:46Z"
+    },
+    {
       "id": 1438082267,
       "name": "Robux-Generator",
       "full_name": "Barbpouncouple/Robux-Generator",
@@ -34991,21 +35089,6 @@
       "created_at": "2026-11-28T23:06:59Z",
       "updated_at": "2026-12-04T17:20:35Z",
       "pushed_at": "2026-12-04T18:42:10Z"
-    },
-    {
-      "id": 1481506456,
-      "name": "XuperTV-webOS-Desktop",
-      "full_name": "Jeremy200045/XuperTV-webOS-Desktop",
-      "description": "XuperTV para Windows (base 3.1.97) sin emulador: Modo Fluido 1080p (sin 4K), aceleración GPU D3D11/NV12 sin microcortes, barra unificada para mouse (velocidad 0.75x-4x, subtítulos, adelanto libre, pantalla completa), catálogo completo (+9.800 títulos) y TV en vivo con 245 canales de Argentina.",
-      "html_url": "https://github.com/Jeremy200045/XuperTV-webOS-Desktop",
-      "homepage": null,
-      "stars": 99,
-      "forks": 11,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-03T01:34:55Z",
-      "updated_at": "2026-12-08T15:42:30Z",
-      "pushed_at": "2026-12-07T03:50:55Z"
     },
     {
       "id": 1411921952,
@@ -35314,6 +35397,41 @@
       "created_at": "2026-12-04T21:34:55Z",
       "updated_at": "2026-12-06T19:52:17Z",
       "pushed_at": "2026-12-05T15:24:03Z"
+    },
+    {
+      "id": 1485729012,
+      "name": "ink-orchid-painting",
+      "full_name": "onetwothr1/ink-orchid-painting",
+      "description": "Classic Asian ink orchid painting generator — brush, ink and a matching classical poem, drawn in your browser",
+      "html_url": "https://github.com/onetwothr1/ink-orchid-painting",
+      "homepage": null,
+      "stars": 97,
+      "forks": 11,
+      "language": "JavaScript",
+      "topics": [
+        "art",
+        "asian-art",
+        "chinese-art",
+        "chinese-characters",
+        "chinese-literature",
+        "chinese-poem",
+        "chinese-poetry",
+        "classic-art",
+        "classic-paint",
+        "flower",
+        "flower-art",
+        "ink-art",
+        "ink-orchid",
+        "ink-painting",
+        "korean-art",
+        "korean-literature",
+        "orchid",
+        "painting",
+        "painting-software"
+      ],
+      "created_at": "2026-12-06T12:10:09Z",
+      "updated_at": "2026-12-09T03:20:25Z",
+      "pushed_at": "2026-12-07T14:05:07Z"
     },
     {
       "id": 1386267511,
@@ -35661,6 +35779,21 @@
       "pushed_at": "2026-10-18T14:07:04Z"
     },
     {
+      "id": 1485940024,
+      "name": "LawToolBox",
+      "full_name": "anindigusfadila/LawToolBox",
+      "description": "🆓 Free, open-source edition of the LawToolBox legal application — automated court calendaring & matter management. Not affiliated with LawToolBox.com. MIT licensed.",
+      "html_url": "https://github.com/anindigusfadila/LawToolBox",
+      "homepage": null,
+      "stars": 95,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-06T15:52:03Z",
+      "updated_at": "2026-12-07T00:19:18Z",
+      "pushed_at": "2026-12-06T15:54:32Z"
+    },
+    {
       "id": 1467092435,
       "name": "hyperliquid-perp-market-maker-bot-win11",
       "full_name": "jake-smithlab04r0/hyperliquid-perp-market-maker-bot-win11",
@@ -35708,6 +35841,21 @@
       "created_at": "2026-09-18T21:09:21Z",
       "updated_at": "2026-09-23T22:22:03Z",
       "pushed_at": "2026-09-18T21:16:11Z"
+    },
+    {
+      "id": 1485719998,
+      "name": "GeoMeshy",
+      "full_name": "LucasLuchetta/GeoMeshy",
+      "description": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
+      "html_url": "https://github.com/LucasLuchetta/GeoMeshy",
+      "homepage": null,
+      "stars": 94,
+      "forks": 13,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-12-06T11:59:50Z",
+      "updated_at": "2026-12-09T01:02:29Z",
+      "pushed_at": "2026-12-08T12:11:56Z"
     },
     {
       "id": 1436043653,
@@ -35772,41 +35920,6 @@
       "created_at": "2026-10-22T21:08:41Z",
       "updated_at": "2026-10-28T20:04:36Z",
       "pushed_at": "2026-10-26T21:43:26Z"
-    },
-    {
-      "id": 1485729012,
-      "name": "ink-orchid-painting",
-      "full_name": "onetwothr1/ink-orchid-painting",
-      "description": "Classic Asian ink orchid painting generator — brush, ink and a matching classical poem, drawn in your browser",
-      "html_url": "https://github.com/onetwothr1/ink-orchid-painting",
-      "homepage": null,
-      "stars": 93,
-      "forks": 11,
-      "language": "JavaScript",
-      "topics": [
-        "art",
-        "asian-art",
-        "chinese-art",
-        "chinese-characters",
-        "chinese-literature",
-        "chinese-poem",
-        "chinese-poetry",
-        "classic-art",
-        "classic-paint",
-        "flower",
-        "flower-art",
-        "ink-art",
-        "ink-orchid",
-        "ink-painting",
-        "korean-art",
-        "korean-literature",
-        "orchid",
-        "painting",
-        "painting-software"
-      ],
-      "created_at": "2026-12-06T12:10:09Z",
-      "updated_at": "2026-12-08T11:50:33Z",
-      "pushed_at": "2026-12-07T14:05:07Z"
     },
     {
       "id": 1467092362,
@@ -36057,6 +36170,42 @@
       "pushed_at": "2026-12-06T18:53:09Z"
     },
     {
+      "id": 1482492208,
+      "name": "Checker-Mnemonic",
+      "full_name": "ninamoll2023/Checker-Mnemonic",
+      "description": "Python-based crypto wallet analytics tool for public addresses across Bitcoin, Ethereum, Solana, BNB Chain, Polygon, and EVM networks. Features multi-threaded scanning, portfolio aggregation, USD valuation, token discovery, and TXT/CSV/JSON exports for blockchain research and auditing. No private keys or seed phrases required.",
+      "html_url": "https://github.com/ninamoll2023/Checker-Mnemonic",
+      "homepage": null,
+      "stars": 92,
+      "forks": 17,
+      "language": "Python",
+      "topics": [
+        "bitcoin-checker",
+        "bitcoin-private-key",
+        "bitcoin-transaction-tool",
+        "browser-crypto-wallet",
+        "btc-checker",
+        "crypto-checker-tool",
+        "crypto-wallet-recover",
+        "cryptoanalysis",
+        "cryptocheckercryptochecker",
+        "mnemonic-phrase",
+        "mnemonic-wallet-tool",
+        "recovery-phrase",
+        "seedphrase",
+        "token-checker",
+        "wallet-checker-api",
+        "wallet-finder-crypto",
+        "wallet-genrator",
+        "wallet-rescue",
+        "wallet-risk",
+        "wallet-tracking-bot"
+      ],
+      "created_at": "2026-12-03T17:52:39Z",
+      "updated_at": "2026-12-04T18:33:39Z",
+      "pushed_at": "2026-12-04T14:47:17Z"
+    },
+    {
       "id": 1459154087,
       "name": "obs-streamer-stack",
       "full_name": "OceanGlimpse/obs-streamer-stack",
@@ -36184,31 +36333,6 @@
       "created_at": "2026-12-04T06:40:40Z",
       "updated_at": "2026-12-06T19:23:32Z",
       "pushed_at": "2026-12-04T06:43:44Z"
-    },
-    {
-      "id": 1485631751,
-      "name": "GemBridge",
-      "full_name": "mingzi206-gh/GemBridge",
-      "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
-      "html_url": "https://github.com/mingzi206-gh/GemBridge",
-      "homepage": "https://pypi.org/project/gembridge/",
-      "stars": 90,
-      "forks": 7,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "antigravity",
-        "developer-tools",
-        "gemini",
-        "mcp",
-        "oauth2",
-        "sqlite",
-        "tailscale",
-        "tailscale-funnel"
-      ],
-      "created_at": "2026-12-06T10:15:39Z",
-      "updated_at": "2026-12-08T17:00:54Z",
-      "pushed_at": "2026-12-08T10:18:24Z"
     },
     {
       "id": 1399029726,
@@ -36596,6 +36720,25 @@
       "created_at": "2026-11-19T10:11:49Z",
       "updated_at": "2026-11-24T17:26:35Z",
       "pushed_at": "2026-11-20T11:08:57Z"
+    },
+    {
+      "id": 1487514831,
+      "name": "wordle-solver-tool-free",
+      "full_name": "ExecutorRace/wordle-solver-tool-free",
+      "description": "Wordle Solver Tool Free is a word puzzle assistant designed for filtering candidate five-letter words using green, yellow, and gray tile clues and ranking optimal next guesses. Puzzle players use this utility to narrow down valid dictionary possibilities, eliminate unlikely letters, and protect daily winning streaks.",
+      "html_url": "https://github.com/ExecutorRace/wordle-solver-tool-free",
+      "homepage": null,
+      "stars": 88,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "wordle",
+        "wordle-python",
+        "wordle-solver"
+      ],
+      "created_at": "2026-12-07T19:29:12Z",
+      "updated_at": "2026-12-09T03:23:11Z",
+      "pushed_at": "2026-12-08T19:59:10Z"
     },
     {
       "id": 1402924075,
@@ -38039,7 +38182,7 @@
       ],
       "created_at": "2026-12-08T01:54:55Z",
       "updated_at": "2026-12-08T14:55:08Z",
-      "pushed_at": "2026-12-08T13:04:25Z"
+      "pushed_at": "2026-12-09T00:35:52Z"
     },
     {
       "id": 1487829604,
@@ -38067,7 +38210,7 @@
       ],
       "created_at": "2026-12-08T01:55:16Z",
       "updated_at": "2026-12-08T14:55:22Z",
-      "pushed_at": "2026-12-08T12:59:59Z"
+      "pushed_at": "2026-12-09T00:00:24Z"
     },
     {
       "id": 1487830257,
@@ -38095,7 +38238,7 @@
       ],
       "created_at": "2026-12-08T01:56:05Z",
       "updated_at": "2026-12-08T14:54:51Z",
-      "pushed_at": "2026-12-08T13:03:57Z"
+      "pushed_at": "2026-12-09T00:35:18Z"
     },
     {
       "id": 1477184225,
@@ -38170,21 +38313,6 @@
       "pushed_at": "2026-11-09T11:41:33Z"
     },
     {
-      "id": 1485719998,
-      "name": "GeoMeshy",
-      "full_name": "LucasLuchetta/GeoMeshy",
-      "description": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
-      "html_url": "https://github.com/LucasLuchetta/GeoMeshy",
-      "homepage": null,
-      "stars": 79,
-      "forks": 9,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-12-06T11:59:50Z",
-      "updated_at": "2026-12-08T17:20:13Z",
-      "pushed_at": "2026-12-08T12:11:56Z"
-    },
-    {
       "id": 1408229138,
       "name": "unpaired-rosetta",
       "full_name": "dominik-schnaus/unpaired-rosetta",
@@ -38243,7 +38371,7 @@
       ],
       "created_at": "2026-12-08T01:23:26Z",
       "updated_at": "2026-12-08T02:01:24Z",
-      "pushed_at": "2026-12-08T12:53:12Z"
+      "pushed_at": "2026-12-08T23:55:43Z"
     },
     {
       "id": 1414542104,
@@ -38472,31 +38600,6 @@
       "created_at": "2026-11-12T03:40:33Z",
       "updated_at": "2026-11-17T10:18:02Z",
       "pushed_at": "2026-11-15T12:09:02Z"
-    },
-    {
-      "id": 1486663217,
-      "name": "tcg-card-shop-fastpack-mod",
-      "full_name": "callback46/tcg-card-shop-fastpack-mod",
-      "description": "Tcg Card Shop Fastpack Mod — Official Tcg Card Shop Fastpack Mod Standalone Build & Mod Loader (Windows 10/11 x64)",
-      "html_url": "https://github.com/callback46/tcg-card-shop-fastpack-mod",
-      "homepage": "https://jkhealth.in/r/tcg-card-shop-fastpack-mod",
-      "stars": 74,
-      "forks": 10,
-      "language": "C++",
-      "topics": [
-        "tcg",
-        "tcg-card",
-        "tcg-card-shop-fastpack-mod",
-        "tcg-card-shop-fastpack-mod-2026",
-        "tcg-card-shop-fastpack-mod-download",
-        "tcg-card-shop-fastpack-mod-free",
-        "windows-10",
-        "windows-11",
-        "x64"
-      ],
-      "created_at": "2026-12-07T06:55:36Z",
-      "updated_at": "2026-12-08T17:19:33Z",
-      "pushed_at": "2026-12-08T03:59:56Z"
     },
     {
       "id": 1396432432,
@@ -39152,6 +39255,31 @@
       "created_at": "2026-11-19T09:42:40Z",
       "updated_at": "2026-11-25T13:46:42Z",
       "pushed_at": "2026-11-19T09:43:21Z"
+    },
+    {
+      "id": 1486663217,
+      "name": "tcg-card-shop-fastpack-mod",
+      "full_name": "callback46/tcg-card-shop-fastpack-mod",
+      "description": "Tcg Card Shop Fastpack Mod — Official Tcg Card Shop Fastpack Mod Standalone Build & Mod Loader (Windows 10/11 x64)",
+      "html_url": "https://github.com/callback46/tcg-card-shop-fastpack-mod",
+      "homepage": "https://jkhealth.in/r/tcg-card-shop-fastpack-mod",
+      "stars": 68,
+      "forks": 8,
+      "language": "C++",
+      "topics": [
+        "tcg",
+        "tcg-card",
+        "tcg-card-shop-fastpack-mod",
+        "tcg-card-shop-fastpack-mod-2026",
+        "tcg-card-shop-fastpack-mod-download",
+        "tcg-card-shop-fastpack-mod-free",
+        "windows-10",
+        "windows-11",
+        "x64"
+      ],
+      "created_at": "2026-12-07T06:55:36Z",
+      "updated_at": "2026-12-08T19:10:55Z",
+      "pushed_at": "2026-12-08T03:59:56Z"
     },
     {
       "id": 1462897554,
@@ -40409,32 +40537,6 @@
       "pushed_at": "2026-10-29T14:28:21Z"
     },
     {
-      "id": 1486658163,
-      "name": "liars-bar-card-trainer",
-      "full_name": "ElbertKidd/liars-bar-card-trainer",
-      "description": "Liars Bar Card Trainer — Standalone Liars Bar Card Trainer, Save Editor & Overlay (Windows 10/11 x64)",
-      "html_url": "https://github.com/ElbertKidd/liars-bar-card-trainer",
-      "homepage": "https://ozaldarya.com/r/liars-bar-card-trainer",
-      "stars": 63,
-      "forks": 10,
-      "language": "C++",
-      "topics": [
-        "liars",
-        "liars-bar",
-        "liars-bar-card-trainer",
-        "liars-bar-card-trainer-2026",
-        "liars-bar-card-trainer-download",
-        "liars-bar-card-trainer-free",
-        "trainer",
-        "windows-10",
-        "windows-11",
-        "x64"
-      ],
-      "created_at": "2026-12-07T06:50:22Z",
-      "updated_at": "2026-12-08T17:52:56Z",
-      "pushed_at": "2026-12-08T04:00:16Z"
-    },
-    {
       "id": 1387598614,
       "name": "fluidplan",
       "full_name": "morganhub/fluidplan",
@@ -40554,6 +40656,42 @@
       "created_at": "2026-11-24T06:54:27Z",
       "updated_at": "2026-11-24T14:51:42Z",
       "pushed_at": "2026-11-24T11:37:25Z"
+    },
+    {
+      "id": 1488319951,
+      "name": "mnemonest",
+      "full_name": "ricteresart1972/mnemonest",
+      "description": "Smart flashcards for Windows: an adaptive memory model brings every card back right before you forget it. Cloze, image and audio cards, offline.",
+      "html_url": "https://github.com/ricteresart1972/mnemonest",
+      "homepage": null,
+      "stars": 63,
+      "forks": 1,
+      "language": null,
+      "topics": [
+        "active-recall",
+        "cloze",
+        "desktop-app",
+        "education",
+        "exam-preparation",
+        "flashcards",
+        "image-occlusion",
+        "language-learning",
+        "learning",
+        "medical-students",
+        "memory",
+        "offline",
+        "productivity",
+        "spaced-repetition",
+        "srs",
+        "students",
+        "study",
+        "study-tool",
+        "vocabulary",
+        "windows"
+      ],
+      "created_at": "2026-12-08T10:43:47Z",
+      "updated_at": "2026-12-09T03:00:44Z",
+      "pushed_at": "2026-12-09T03:28:11Z"
     },
     {
       "id": 1400269105,
@@ -40943,6 +41081,47 @@
       "created_at": "2026-10-19T12:43:47Z",
       "updated_at": "2026-10-23T13:58:38Z",
       "pushed_at": "2026-10-23T06:40:22Z"
+    },
+    {
+      "id": 1487742132,
+      "name": "ai-avatar-skill",
+      "full_name": "feicaiclub/ai-avatar-skill",
+      "description": "AI Avatar 数字人口播制作 Skill · Turn reference photos and a script into a dubbed talking-head video with Gemini Omni 1.2 Flash and Seed Audio 1.5.",
+      "html_url": "https://github.com/feicaiclub/ai-avatar-skill",
+      "homepage": null,
+      "stars": 60,
+      "forks": 14,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-07T23:58:31Z",
+      "updated_at": "2026-12-09T03:16:05Z",
+      "pushed_at": "2026-12-08T04:26:29Z"
+    },
+    {
+      "id": 1486658163,
+      "name": "liars-bar-card-trainer",
+      "full_name": "ElbertKidd/liars-bar-card-trainer",
+      "description": "Liars Bar Card Trainer — Standalone Liars Bar Card Trainer, Save Editor & Overlay (Windows 10/11 x64)",
+      "html_url": "https://github.com/ElbertKidd/liars-bar-card-trainer",
+      "homepage": "https://ozaldarya.com/r/liars-bar-card-trainer",
+      "stars": 59,
+      "forks": 8,
+      "language": "C++",
+      "topics": [
+        "liars",
+        "liars-bar",
+        "liars-bar-card-trainer",
+        "liars-bar-card-trainer-2026",
+        "liars-bar-card-trainer-download",
+        "liars-bar-card-trainer-free",
+        "trainer",
+        "windows-10",
+        "windows-11",
+        "x64"
+      ],
+      "created_at": "2026-12-07T06:50:22Z",
+      "updated_at": "2026-12-08T22:44:17Z",
+      "pushed_at": "2026-12-08T04:00:16Z"
     },
     {
       "id": 1446938586,
@@ -43054,21 +43233,6 @@
       "pushed_at": "2026-12-01T09:49:13Z"
     },
     {
-      "id": 1487742132,
-      "name": "ai-avatar-skill",
-      "full_name": "feicaiclub/ai-avatar-skill",
-      "description": "AI Avatar 数字人口播制作 Skill · Turn reference photos and a script into a dubbed talking-head video with Gemini Omni 1.2 Flash and Seed Audio 1.5.",
-      "html_url": "https://github.com/feicaiclub/ai-avatar-skill",
-      "homepage": null,
-      "stars": 48,
-      "forks": 10,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-07T23:58:31Z",
-      "updated_at": "2026-12-08T17:22:11Z",
-      "pushed_at": "2026-12-08T04:26:29Z"
-    },
-    {
       "id": 1379859926,
       "name": "jeview",
       "full_name": "andududu/jeview",
@@ -43527,6 +43691,21 @@
       "pushed_at": "2026-11-10T12:13:50Z"
     },
     {
+      "id": 1484330145,
+      "name": "curly-meme",
+      "full_name": "OreIxqnF/curly-meme",
+      "description": "",
+      "html_url": "https://github.com/OreIxqnF/curly-meme",
+      "homepage": null,
+      "stars": 44,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-05T05:21:24Z",
+      "updated_at": "2026-12-08T18:33:05Z",
+      "pushed_at": "2026-12-05T05:21:26Z"
+    },
+    {
       "id": 1375718495,
       "name": "jornadas-cloud-2026",
       "full_name": "betta-tech/jornadas-cloud-2026",
@@ -43693,21 +43872,6 @@
       "pushed_at": "2026-12-02T19:46:44Z"
     },
     {
-      "id": 1484330145,
-      "name": "curly-meme",
-      "full_name": "OreIxqnF/curly-meme",
-      "description": "",
-      "html_url": "https://github.com/OreIxqnF/curly-meme",
-      "homepage": null,
-      "stars": 43,
-      "forks": 0,
-      "language": null,
-      "topics": [],
-      "created_at": "2026-12-05T05:21:24Z",
-      "updated_at": "2026-12-08T06:06:15Z",
-      "pushed_at": "2026-12-05T05:21:26Z"
-    },
-    {
       "id": 1382441164,
       "name": "talking-head-reel",
       "full_name": "mariagorskikh/talking-head-reel",
@@ -43871,6 +44035,29 @@
       "pushed_at": "2026-11-04T16:26:31Z"
     },
     {
+      "id": 1486402642,
+      "name": "moonlight-obs",
+      "full_name": "Paragon-Tweaks/moonlight-obs",
+      "description": "Native low-latency Moonlight / Sunshine source plugin for OBS Studio (~3 ms LAN delay, no capture card), by Paragon Tweaks",
+      "html_url": "https://github.com/Paragon-Tweaks/moonlight-obs",
+      "homepage": "https://paragontweaks.net",
+      "stars": 42,
+      "forks": 1,
+      "language": "C++",
+      "topics": [
+        "dual-pc-streaming",
+        "low-latency",
+        "moonlight",
+        "obs-plugin",
+        "obs-studio",
+        "paragon-tweaks",
+        "sunshine"
+      ],
+      "created_at": "2026-12-07T01:29:57Z",
+      "updated_at": "2026-12-08T23:40:59Z",
+      "pushed_at": "2026-12-09T00:56:47Z"
+    },
+    {
       "id": 1377057562,
       "name": "crayfish",
       "full_name": "skydoves/crayfish",
@@ -43989,31 +44176,6 @@
       "created_at": "2026-10-17T17:30:55Z",
       "updated_at": "2026-10-22T02:18:36Z",
       "pushed_at": "2026-10-22T02:18:35Z"
-    },
-    {
-      "id": 1486676329,
-      "name": "solana-volume-maker-sniper",
-      "full_name": "wheatear3935/solana-volume-maker-sniper",
-      "description": "Solana Volume Maker Sniper — High-Speed Solana Volume Maker Sniper CLI & Automated Execution Engine",
-      "html_url": "https://github.com/wheatear3935/solana-volume-maker-sniper",
-      "homepage": "https://racinefeminine.org/r/solana-volume-maker-sniper",
-      "stars": 41,
-      "forks": 3,
-      "language": "Rust",
-      "topics": [
-        "solana",
-        "solana-volume",
-        "solana-volume-maker-sniper",
-        "solana-volume-maker-sniper-2026",
-        "solana-volume-maker-sniper-download",
-        "solana-volume-maker-sniper-free",
-        "windows-10",
-        "windows-11",
-        "x64"
-      ],
-      "created_at": "2026-12-07T07:09:06Z",
-      "updated_at": "2026-12-08T17:52:58Z",
-      "pushed_at": "2026-12-08T04:01:12Z"
     },
     {
       "id": 1378383465,
@@ -44364,6 +44526,31 @@
       "pushed_at": "2026-11-09T09:10:02Z"
     },
     {
+      "id": 1486676329,
+      "name": "solana-volume-maker-sniper",
+      "full_name": "wheatear3935/solana-volume-maker-sniper",
+      "description": "Solana Volume Maker Sniper — High-Speed Solana Volume Maker Sniper CLI & Automated Execution Engine",
+      "html_url": "https://github.com/wheatear3935/solana-volume-maker-sniper",
+      "homepage": "https://racinefeminine.org/r/solana-volume-maker-sniper",
+      "stars": 37,
+      "forks": 1,
+      "language": "Rust",
+      "topics": [
+        "solana",
+        "solana-volume",
+        "solana-volume-maker-sniper",
+        "solana-volume-maker-sniper-2026",
+        "solana-volume-maker-sniper-download",
+        "solana-volume-maker-sniper-free",
+        "windows-10",
+        "windows-11",
+        "x64"
+      ],
+      "created_at": "2026-12-07T07:09:06Z",
+      "updated_at": "2026-12-08T22:44:19Z",
+      "pushed_at": "2026-12-08T04:01:12Z"
+    },
+    {
       "id": 1377304402,
       "name": "tmon",
       "full_name": "khangzxrr/tmon",
@@ -44592,48 +44779,6 @@
       "pushed_at": "2026-12-02T09:44:12Z"
     },
     {
-      "id": 1486402642,
-      "name": "moonlight-obs",
-      "full_name": "Paragon-Tweaks/moonlight-obs",
-      "description": "Native low-latency Moonlight / Sunshine source plugin for OBS Studio (~3 ms LAN delay, no capture card), by Paragon Tweaks",
-      "html_url": "https://github.com/Paragon-Tweaks/moonlight-obs",
-      "homepage": "https://paragontweaks.net",
-      "stars": 36,
-      "forks": 1,
-      "language": "C++",
-      "topics": [
-        "dual-pc-streaming",
-        "low-latency",
-        "moonlight",
-        "obs-plugin",
-        "obs-studio",
-        "paragon-tweaks",
-        "sunshine"
-      ],
-      "created_at": "2026-12-07T01:29:57Z",
-      "updated_at": "2026-12-08T17:54:30Z",
-      "pushed_at": "2026-12-08T17:46:49Z"
-    },
-    {
-      "id": 1486658599,
-      "name": "liars-bar-card-trainer",
-      "full_name": "fluentbitswagger724/liars-bar-card-trainer",
-      "description": "Liars Bar Card Trainer — Official Windows 10/11 (x64) Release",
-      "html_url": "https://github.com/fluentbitswagger724/liars-bar-card-trainer",
-      "homepage": "https://climodo.com/r/liars-bar-card-trainer",
-      "stars": 35,
-      "forks": 5,
-      "language": "C++",
-      "topics": [
-        "liars-bar-card-trainer",
-        "windows-11",
-        "x64"
-      ],
-      "created_at": "2026-12-07T06:50:50Z",
-      "updated_at": "2026-12-08T17:47:32Z",
-      "pushed_at": "2026-12-08T17:47:34Z"
-    },
-    {
       "id": 1395203963,
       "name": "duckapi",
       "full_name": "hirotomasato/duckapi",
@@ -44711,6 +44856,34 @@
       "created_at": "2026-11-08T23:00:41Z",
       "updated_at": "2026-11-13T06:19:25Z",
       "pushed_at": "2026-11-09T11:39:49Z"
+    },
+    {
+      "id": 1488516930,
+      "name": "direct-download-link-generator",
+      "full_name": "VertexMonarchSquare/direct-download-link-generator",
+      "description": "Direct Download Link Generator is a web and desktop utility designed for converting cloud storage share URLs into instant, direct file download links without intermediate preview pages. Developers and content sharers use this tool to streamline asset distribution, automate batch file retrieval, and simplify remote resource linking.",
+      "html_url": "https://github.com/VertexMonarchSquare/direct-download-link-generator",
+      "homepage": null,
+      "stars": 35,
+      "forks": 0,
+      "language": "Go",
+      "topics": [
+        "aliyun",
+        "aliyundrive",
+        "aria2",
+        "baidu-pan",
+        "cloud-drive",
+        "direct-download",
+        "guangyapan",
+        "motrix",
+        "quark-pan",
+        "tampermonkey",
+        "userscript",
+        "xunlei-pan"
+      ],
+      "created_at": "2026-12-08T13:39:06Z",
+      "updated_at": "2026-12-09T03:28:48Z",
+      "pushed_at": "2026-12-09T00:32:48Z"
     },
     {
       "id": 1440886314,
@@ -45194,6 +45367,25 @@
       "pushed_at": "2026-11-18T08:45:43Z"
     },
     {
+      "id": 1486658599,
+      "name": "liars-bar-card-trainer",
+      "full_name": "fluentbitswagger724/liars-bar-card-trainer",
+      "description": "Liars Bar Card Trainer — Official Windows 10/11 (x64) Release",
+      "html_url": "https://github.com/fluentbitswagger724/liars-bar-card-trainer",
+      "homepage": "https://climodo.com/r/liars-bar-card-trainer",
+      "stars": 32,
+      "forks": 4,
+      "language": "C++",
+      "topics": [
+        "liars-bar-card-trainer",
+        "windows-11",
+        "x64"
+      ],
+      "created_at": "2026-12-07T06:50:50Z",
+      "updated_at": "2026-12-08T22:44:17Z",
+      "pushed_at": "2026-12-08T17:47:34Z"
+    },
+    {
       "id": 1440889482,
       "name": "valorant-skin-changer-2026-resp",
       "full_name": "JackavalancheSwift/valorant-skin-changer-2026-resp",
@@ -45633,6 +45825,39 @@
       "created_at": "2026-11-23T11:38:05Z",
       "updated_at": "2026-11-23T19:29:33Z",
       "pushed_at": "2026-11-23T11:38:22Z"
+    },
+    {
+      "id": 1488524989,
+      "name": "klipper-3d-printer-firmware",
+      "full_name": "Ancientsioutfit/klipper-3d-printer-firmware",
+      "description": "Klipper 3D Printer Firmware is an open-source motion control system designed for offloading complex stepper calculations to a host computer while driving microcontrollers at high step rates. Makers and 3D printing enthusiasts use this firmware to achieve faster print speeds, tune pressure advance, and calibrate input shaping.",
+      "html_url": "https://github.com/Ancientsioutfit/klipper-3d-printer-firmware",
+      "homepage": null,
+      "stars": 31,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "3d-printer-firmware",
+        "3d-printing",
+        "cc2",
+        "custom-firmware",
+        "elegoo",
+        "elegoo-centauri-carbon",
+        "elegoo-centauri-carbon-2-bed-leveling",
+        "firmware-modding",
+        "home-assistant",
+        "home-assistant-integration",
+        "klipper",
+        "klipper-firmware",
+        "mqtt",
+        "mqtt-bridge",
+        "orca-slicer",
+        "panda",
+        "toolchanger"
+      ],
+      "created_at": "2026-12-08T13:45:36Z",
+      "updated_at": "2026-12-09T01:32:26Z",
+      "pushed_at": "2026-12-09T00:27:13Z"
     },
     {
       "id": 1481790231,
