@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026/12/18 02:52:45",
+  "fetched_at": "2026/12/18 07:26:49",
   "total_repos": 2119,
   "repos": [
     {
@@ -1305,6 +1305,21 @@
       "pushed_at": "2026-11-11T05:03:33Z"
     },
     {
+      "id": 1493041586,
+      "name": "vodka-rdna",
+      "full_name": "VGLALALA/vodka-rdna",
+      "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
+      "html_url": "https://github.com/VGLALALA/vodka-rdna",
+      "homepage": null,
+      "stars": 546,
+      "forks": 60,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-12-11T18:28:51Z",
+      "updated_at": "2026-12-17T22:36:36Z",
+      "pushed_at": "2026-12-17T19:04:27Z"
+    },
+    {
       "id": 1412022658,
       "name": "awesome-reverse-engineering",
       "full_name": "morluto/awesome-reverse-engineering",
@@ -1399,21 +1414,6 @@
       "created_at": "2026-11-12T20:49:07Z",
       "updated_at": "2026-11-13T19:52:21Z",
       "pushed_at": "2026-11-13T09:24:36Z"
-    },
-    {
-      "id": 1493041586,
-      "name": "vodka-rdna",
-      "full_name": "VGLALALA/vodka-rdna",
-      "description": "VODKA, the Xbox Series compatibility layer, made to run on AMD Radeon cards. A fork of skuza-oss/vodka; early, tested on an RX 7900 XTX.",
-      "html_url": "https://github.com/VGLALALA/vodka-rdna",
-      "homepage": null,
-      "stars": 540,
-      "forks": 60,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-12-11T18:28:51Z",
-      "updated_at": "2026-12-17T18:37:48Z",
-      "pushed_at": "2026-12-17T16:37:31Z"
     },
     {
       "id": 1377938409,
@@ -1971,6 +1971,29 @@
       "created_at": "2026-10-30T23:54:20Z",
       "updated_at": "2026-11-05T20:28:09Z",
       "pushed_at": "2026-10-31T01:34:42Z"
+    },
+    {
+      "id": 1492299338,
+      "name": "awesome-muse-prompts",
+      "full_name": "museaigen/awesome-muse-prompts",
+      "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
+      "html_url": "https://github.com/museaigen/awesome-muse-prompts",
+      "homepage": "https://museaigen.com/gallery",
+      "stars": 493,
+      "forks": 58,
+      "language": null,
+      "topics": [
+        "ai-image-prompts",
+        "ai-video-prompts",
+        "awesome-list",
+        "muse-ai",
+        "muse-image",
+        "muse-video",
+        "text-to-video"
+      ],
+      "created_at": "2026-12-11T06:47:32Z",
+      "updated_at": "2026-12-17T22:48:14Z",
+      "pushed_at": "2026-12-17T06:10:22Z"
     },
     {
       "id": 1455747754,
@@ -2997,29 +3020,6 @@
       "created_at": "2026-11-30T03:35:52Z",
       "updated_at": "2026-12-02T09:23:22Z",
       "pushed_at": "2026-11-30T03:36:22Z"
-    },
-    {
-      "id": 1492299338,
-      "name": "awesome-muse-prompts",
-      "full_name": "museaigen/awesome-muse-prompts",
-      "description": "Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset, and one-click online generation.",
-      "html_url": "https://github.com/museaigen/awesome-muse-prompts",
-      "homepage": "https://museaigen.com/gallery",
-      "stars": 478,
-      "forks": 58,
-      "language": null,
-      "topics": [
-        "ai-image-prompts",
-        "ai-video-prompts",
-        "awesome-list",
-        "muse-ai",
-        "muse-image",
-        "muse-video",
-        "text-to-video"
-      ],
-      "created_at": "2026-12-11T06:47:32Z",
-      "updated_at": "2026-12-17T18:41:27Z",
-      "pushed_at": "2026-12-17T06:10:22Z"
     },
     {
       "id": 1415910250,
@@ -6379,7 +6379,7 @@
         "uncensored-ai-image-video-generator"
       ],
       "created_at": "2026-12-14T13:45:07Z",
-      "updated_at": "2026-12-17T18:25:28Z",
+      "updated_at": "2026-12-17T22:58:25Z",
       "pushed_at": "2026-12-14T13:45:09Z"
     },
     {
@@ -7072,6 +7072,30 @@
       "pushed_at": "2026-11-27T15:28:38Z"
     },
     {
+      "id": 1495058730,
+      "name": "tailfin",
+      "full_name": "felixpy/tailfin",
+      "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
+      "html_url": "https://github.com/felixpy/tailfin",
+      "homepage": null,
+      "stars": 357,
+      "forks": 56,
+      "language": "TypeScript",
+      "topics": [
+        "aviation",
+        "flight-simulator",
+        "terrain",
+        "threejs",
+        "typescript",
+        "volumetric-clouds",
+        "web-audio",
+        "webgpu"
+      ],
+      "created_at": "2026-12-13T13:28:57Z",
+      "updated_at": "2026-12-17T23:20:34Z",
+      "pushed_at": "2026-12-16T16:33:20Z"
+    },
+    {
       "id": 1436420580,
       "name": "LightPost",
       "full_name": "brainstormity/LightPost",
@@ -7335,30 +7359,6 @@
       "created_at": "2026-12-15T16:38:48Z",
       "updated_at": "2026-12-17T14:24:43Z",
       "pushed_at": "2026-12-15T16:44:05Z"
-    },
-    {
-      "id": 1495058730,
-      "name": "tailfin",
-      "full_name": "felixpy/tailfin",
-      "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
-      "html_url": "https://github.com/felixpy/tailfin",
-      "homepage": null,
-      "stars": 351,
-      "forks": 55,
-      "language": "TypeScript",
-      "topics": [
-        "aviation",
-        "flight-simulator",
-        "terrain",
-        "threejs",
-        "typescript",
-        "volumetric-clouds",
-        "web-audio",
-        "webgpu"
-      ],
-      "created_at": "2026-12-13T13:28:57Z",
-      "updated_at": "2026-12-17T17:55:14Z",
-      "pushed_at": "2026-12-16T16:33:20Z"
     },
     {
       "id": 1434973188,
@@ -16673,6 +16673,21 @@
       "pushed_at": "2026-12-06T01:08:32Z"
     },
     {
+      "id": 1495047917,
+      "name": "neos-home-assistant-dashboard-kit",
+      "full_name": "distinctperspective/neos-home-assistant-dashboard-kit",
+      "description": "Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.",
+      "html_url": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
+      "homepage": null,
+      "stars": 231,
+      "forks": 23,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-13T13:18:27Z",
+      "updated_at": "2026-12-17T22:54:10Z",
+      "pushed_at": "2026-12-13T13:36:47Z"
+    },
+    {
       "id": 1445372499,
       "name": "aion-2-trainer-tool",
       "full_name": "BrickOrioleLoad/aion-2-trainer-tool",
@@ -18571,7 +18586,7 @@
       "html_url": "https://github.com/shino369/live2d-from-image",
       "homepage": "https://shino369.github.io/live2d-from-image/",
       "stars": 218,
-      "forks": 14,
+      "forks": 15,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-13T00:03:55Z",
@@ -20546,21 +20561,6 @@
       "pushed_at": "2026-12-06T13:37:13Z"
     },
     {
-      "id": 1495047917,
-      "name": "neos-home-assistant-dashboard-kit",
-      "full_name": "distinctperspective/neos-home-assistant-dashboard-kit",
-      "description": "Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.",
-      "html_url": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
-      "homepage": null,
-      "stars": 207,
-      "forks": 21,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-13T13:18:27Z",
-      "updated_at": "2026-12-17T18:09:16Z",
-      "pushed_at": "2026-12-13T13:36:47Z"
-    },
-    {
       "id": 1440615468,
       "name": "Microsoft-365",
       "full_name": "DistributorFollow23/Microsoft-365",
@@ -20763,8 +20763,8 @@
         "rob-run-undetected"
       ],
       "created_at": "2026-12-16T22:59:24Z",
-      "updated_at": "2026-12-17T17:22:34Z",
-      "pushed_at": "2026-12-17T12:46:52Z"
+      "updated_at": "2026-12-17T21:56:39Z",
+      "pushed_at": "2026-12-17T21:56:39Z"
     },
     {
       "id": 1414287839,
@@ -24538,6 +24538,42 @@
       "pushed_at": "2026-12-17T17:01:17Z"
     },
     {
+      "id": 1494593585,
+      "name": "uad-shadow-hills-mastering-compressor",
+      "full_name": "Darklabsred/uad-shadow-hills-mastering-compressor",
+      "description": "Compresses and masters stereo mixes with dual compression stages and parallel filtering in the Windows plugin Uad Shadow Hills Mastering Compressor.",
+      "html_url": "https://github.com/Darklabsred/uad-shadow-hills-mastering-compressor",
+      "homepage": "https://darklabsred.github.io/uad-shadow-hills-mastering-compressor/",
+      "stars": 190,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "compressor",
+        "ios",
+        "mastering",
+        "uad",
+        "uad-shadow-hills-mastering",
+        "uad-shadow-hills-mastering-compressor",
+        "uad-shadow-hills-mastering-compressor-aax",
+        "uad-shadow-hills-mastering-compressor-au",
+        "uad-shadow-hills-mastering-compressor-demo",
+        "uad-shadow-hills-mastering-compressor-mastering",
+        "uad-shadow-hills-mastering-compressor-mixing",
+        "uad-shadow-hills-mastering-compressor-pc",
+        "uad-shadow-hills-mastering-compressor-plugin",
+        "uad-shadow-hills-mastering-compressor-pro",
+        "uad-shadow-hills-mastering-compressor-review",
+        "uad-shadow-hills-mastering-compressor-tutorial",
+        "uad-shadow-hills-mastering-compressor-vst3",
+        "uad-shadow-hills-mastering-tutorial",
+        "vst3"
+      ],
+      "created_at": "2026-12-13T03:24:27Z",
+      "updated_at": "2026-12-17T12:55:03Z",
+      "pushed_at": "2026-12-17T17:04:57Z"
+    },
+    {
       "id": 1375641268,
       "name": "JevRouter",
       "full_name": "BillionsBobby/JevRouter",
@@ -24638,42 +24674,6 @@
       "created_at": "2026-12-14T00:11:49Z",
       "updated_at": "2026-12-17T12:30:34Z",
       "pushed_at": "2026-12-14T00:13:08Z"
-    },
-    {
-      "id": 1494593585,
-      "name": "uad-shadow-hills-mastering-compressor",
-      "full_name": "Darklabsred/uad-shadow-hills-mastering-compressor",
-      "description": "Compresses and masters stereo mixes with dual compression stages and parallel filtering in the Windows plugin Uad Shadow Hills Mastering Compressor.",
-      "html_url": "https://github.com/Darklabsred/uad-shadow-hills-mastering-compressor",
-      "homepage": "https://darklabsred.github.io/uad-shadow-hills-mastering-compressor/",
-      "stars": 189,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "android",
-        "compressor",
-        "ios",
-        "mastering",
-        "uad",
-        "uad-shadow-hills-mastering",
-        "uad-shadow-hills-mastering-compressor",
-        "uad-shadow-hills-mastering-compressor-aax",
-        "uad-shadow-hills-mastering-compressor-au",
-        "uad-shadow-hills-mastering-compressor-demo",
-        "uad-shadow-hills-mastering-compressor-mastering",
-        "uad-shadow-hills-mastering-compressor-mixing",
-        "uad-shadow-hills-mastering-compressor-pc",
-        "uad-shadow-hills-mastering-compressor-plugin",
-        "uad-shadow-hills-mastering-compressor-pro",
-        "uad-shadow-hills-mastering-compressor-review",
-        "uad-shadow-hills-mastering-compressor-tutorial",
-        "uad-shadow-hills-mastering-compressor-vst3",
-        "uad-shadow-hills-mastering-tutorial",
-        "vst3"
-      ],
-      "created_at": "2026-12-13T03:24:27Z",
-      "updated_at": "2026-12-17T12:30:17Z",
-      "pushed_at": "2026-12-13T03:30:23Z"
     },
     {
       "id": 1495179544,
