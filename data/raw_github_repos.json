@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/21 22:38:27",
-  "total_repos": 2221,
+  "fetched_at": "2026/12/22 06:53:07",
+  "total_repos": 2227,
   "repos": [
     {
       "id": 1476474556,
@@ -1747,6 +1747,21 @@
       "created_at": "2026-12-03T19:33:16Z",
       "updated_at": "2026-12-07T14:52:47Z",
       "pushed_at": "2026-12-07T14:34:26Z"
+    },
+    {
+      "id": 1505450793,
+      "name": "ChipCell",
+      "full_name": "whstudio123/ChipCell",
+      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "html_url": "https://github.com/whstudio123/ChipCell",
+      "homepage": null,
+      "stars": 509,
+      "forks": 101,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-12-21T10:00:52Z",
+      "updated_at": "2026-12-21T22:50:48Z",
+      "pushed_at": "2026-12-21T10:01:31Z"
     },
     {
       "id": 1440965926,
@@ -3579,6 +3594,31 @@
       "pushed_at": "2026-12-17T18:51:53Z"
     },
     {
+      "id": 1501384245,
+      "name": "artex-arsenal-kit",
+      "full_name": "JoasASantos/artex-arsenal-kit",
+      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "html_url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "homepage": null,
+      "stars": 439,
+      "forks": 170,
+      "language": "Python",
+      "topics": [
+        "ai-redteam",
+        "artex",
+        "bugbounty",
+        "mcp",
+        "offensive-security",
+        "pentest",
+        "red-team",
+        "reverse-engineering",
+        "security-tools"
+      ],
+      "created_at": "2026-12-18T00:46:49Z",
+      "updated_at": "2026-12-21T22:51:45Z",
+      "pushed_at": "2026-12-21T12:32:58Z"
+    },
+    {
       "id": 1437812726,
       "name": "shisei",
       "full_name": "wquguru/shisei",
@@ -5120,6 +5160,32 @@
       "pushed_at": "2026-11-21T16:33:05Z"
     },
     {
+      "id": 1504807038,
+      "name": "NemesIIS-Mitigation",
+      "full_name": "cicinauramaya/NemesIIS-Mitigation",
+      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "homepage": null,
+      "stars": 402,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis",
+        "mitigation",
+        "nemesiis",
+        "powershell",
+        "security-hardening",
+        "vulnerability-remediation",
+        "windows-server"
+      ],
+      "created_at": "2026-12-20T20:36:23Z",
+      "updated_at": "2026-12-21T22:50:16Z",
+      "pushed_at": "2026-12-20T20:43:24Z"
+    },
+    {
       "id": 1466700260,
       "name": "berlin-strings-win",
       "full_name": "rodr1guezandrew356/berlin-strings-win",
@@ -5712,6 +5778,35 @@
       "created_at": "2026-11-21T17:03:24Z",
       "updated_at": "2026-11-23T06:35:08Z",
       "pushed_at": "2026-11-21T17:08:12Z"
+    },
+    {
+      "id": 1498726184,
+      "name": "BoltTorrent",
+      "full_name": "Piwqust/BoltTorrent",
+      "description": "A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only through your VPN, with a kill switch.",
+      "html_url": "https://github.com/Piwqust/BoltTorrent",
+      "homepage": null,
+      "stars": 400,
+      "forks": 23,
+      "language": "Rust",
+      "topics": [
+        "bittorrent",
+        "bittorrent-v2",
+        "desktop-app",
+        "gpui",
+        "i2p",
+        "kill-switch",
+        "qbittorrent",
+        "rust",
+        "seeding",
+        "torrent",
+        "torrent-client",
+        "vpn",
+        "windows"
+      ],
+      "created_at": "2026-12-16T04:40:11Z",
+      "updated_at": "2026-12-21T22:36:05Z",
+      "pushed_at": "2026-12-21T17:11:14Z"
     },
     {
       "id": 1421622972,
@@ -6686,6 +6781,42 @@
       "pushed_at": "2026-12-17T16:47:59Z"
     },
     {
+      "id": 1498474649,
+      "name": "character-creator-4-pipeline",
+      "full_name": "freepatch2/character-creator-4-pipeline",
+      "description": "Character Creator 4 Pipeline is a tool that automates exporting rigged characters and animation assets from Character Creator 4 into game engines.",
+      "html_url": "https://github.com/freepatch2/character-creator-4-pipeline",
+      "homepage": "https://freepatch2.github.io/character-creator-4-pipeline/",
+      "stars": 396,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "blender",
+        "character",
+        "character-creator",
+        "character-creator-4-2025",
+        "character-creator-4-pipeline",
+        "character-creator-4-pipeline-beginner-guide",
+        "character-creator-4-pipeline-desktop",
+        "character-creator-4-pipeline-for-beginners",
+        "character-creator-4-pipeline-review",
+        "character-creator-4-pipeline-tutorial",
+        "character-creator-4-pipeline-windows-11",
+        "character-creator-4-x64",
+        "character-creator-pipeline-system-requirements",
+        "controller",
+        "creator-4",
+        "gltf",
+        "iclone",
+        "ocr",
+        "threejs",
+        "unity-3d"
+      ],
+      "created_at": "2026-12-15T23:19:27Z",
+      "updated_at": "2026-12-21T18:30:40Z",
+      "pushed_at": "2026-12-17T16:48:02Z"
+    },
+    {
       "id": 1464125388,
       "name": "prune-debloater",
       "full_name": "cyb3rl00m/prune-debloater",
@@ -6807,42 +6938,6 @@
       "created_at": "2026-12-15T22:55:05Z",
       "updated_at": "2026-12-20T00:58:54Z",
       "pushed_at": "2026-12-17T16:47:35Z"
-    },
-    {
-      "id": 1498474649,
-      "name": "character-creator-4-pipeline",
-      "full_name": "freepatch2/character-creator-4-pipeline",
-      "description": "Character Creator 4 Pipeline is a tool that automates exporting rigged characters and animation assets from Character Creator 4 into game engines.",
-      "html_url": "https://github.com/freepatch2/character-creator-4-pipeline",
-      "homepage": "https://freepatch2.github.io/character-creator-4-pipeline/",
-      "stars": 395,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "blender",
-        "character",
-        "character-creator",
-        "character-creator-4-2025",
-        "character-creator-4-pipeline",
-        "character-creator-4-pipeline-beginner-guide",
-        "character-creator-4-pipeline-desktop",
-        "character-creator-4-pipeline-for-beginners",
-        "character-creator-4-pipeline-review",
-        "character-creator-4-pipeline-tutorial",
-        "character-creator-4-pipeline-windows-11",
-        "character-creator-4-x64",
-        "character-creator-pipeline-system-requirements",
-        "controller",
-        "creator-4",
-        "gltf",
-        "iclone",
-        "ocr",
-        "threejs",
-        "unity-3d"
-      ],
-      "created_at": "2026-12-15T23:19:27Z",
-      "updated_at": "2026-12-20T01:23:00Z",
-      "pushed_at": "2026-12-17T16:48:02Z"
     },
     {
       "id": 1498421336,
@@ -31469,6 +31564,31 @@
       "pushed_at": "2026-12-03T23:38:01Z"
     },
     {
+      "id": 1501148489,
+      "name": "mazat",
+      "full_name": "maravillalabs/mazat",
+      "description": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
+      "html_url": "https://github.com/maravillalabs/mazat",
+      "homepage": "https://mazat.maravilla.fun/",
+      "stars": 163,
+      "forks": 39,
+      "language": "JavaScript",
+      "topics": [
+        "anime",
+        "avatar",
+        "character-editor",
+        "game-development",
+        "mcp",
+        "mtoon",
+        "threejs",
+        "vrm",
+        "webgl"
+      ],
+      "created_at": "2026-12-17T19:47:13Z",
+      "updated_at": "2026-12-21T20:16:53Z",
+      "pushed_at": "2026-12-21T00:34:35Z"
+    },
+    {
       "id": 1391423600,
       "name": "neonplan3d",
       "full_name": "Mastershort/neonplan3d",
@@ -33949,31 +34069,6 @@
       "pushed_at": "2026-11-12T20:03:18Z"
     },
     {
-      "id": 1501148489,
-      "name": "mazat",
-      "full_name": "maravillalabs/mazat",
-      "description": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
-      "html_url": "https://github.com/maravillalabs/mazat",
-      "homepage": "https://mazat.maravilla.fun/",
-      "stars": 150,
-      "forks": 38,
-      "language": "JavaScript",
-      "topics": [
-        "anime",
-        "avatar",
-        "character-editor",
-        "game-development",
-        "mcp",
-        "mtoon",
-        "threejs",
-        "vrm",
-        "webgl"
-      ],
-      "created_at": "2026-12-17T19:47:13Z",
-      "updated_at": "2026-12-21T14:00:53Z",
-      "pushed_at": "2026-12-21T00:34:35Z"
-    },
-    {
       "id": 1418592001,
       "name": "ComfyUI-MangaScreen",
       "full_name": "ashukae/ComfyUI-MangaScreen",
@@ -36275,7 +36370,7 @@
       ],
       "created_at": "2026-12-18T18:48:37Z",
       "updated_at": "2026-12-21T11:30:42Z",
-      "pushed_at": "2026-12-21T06:52:44Z"
+      "pushed_at": "2026-12-21T16:38:01Z"
     },
     {
       "id": 1426805854,
@@ -36381,7 +36476,7 @@
       ],
       "created_at": "2026-12-18T21:38:03Z",
       "updated_at": "2026-12-18T23:25:58Z",
-      "pushed_at": "2026-12-21T07:06:37Z"
+      "pushed_at": "2026-12-21T17:42:07Z"
     },
     {
       "id": 1502401206,
@@ -36398,7 +36493,7 @@
       ],
       "created_at": "2026-12-18T18:15:53Z",
       "updated_at": "2026-12-18T23:26:52Z",
-      "pushed_at": "2026-12-21T06:55:47Z"
+      "pushed_at": "2026-12-21T16:40:20Z"
     },
     {
       "id": 1502398729,
@@ -36418,7 +36513,7 @@
       ],
       "created_at": "2026-12-18T18:13:28Z",
       "updated_at": "2026-12-18T23:25:04Z",
-      "pushed_at": "2026-12-21T06:42:12Z"
+      "pushed_at": "2026-12-21T16:29:33Z"
     },
     {
       "id": 1502392488,
@@ -36435,7 +36530,7 @@
       ],
       "created_at": "2026-12-18T18:07:47Z",
       "updated_at": "2026-12-18T23:25:06Z",
-      "pushed_at": "2026-12-21T07:08:39Z"
+      "pushed_at": "2026-12-21T17:43:18Z"
     },
     {
       "id": 1386719155,
@@ -39755,6 +39850,28 @@
       "created_at": "2026-12-13T15:20:49Z",
       "updated_at": "2026-12-15T02:29:50Z",
       "pushed_at": "2026-12-14T20:15:37Z"
+    },
+    {
+      "id": 1498040530,
+      "name": "bloub",
+      "full_name": "meowsora/bloub",
+      "description": "Animated SVG avatars for vanilla JavaScript, React, Vue, SolidJS, and Svelte.",
+      "html_url": "https://github.com/meowsora/bloub",
+      "homepage": "https://bloub.meowsora.com",
+      "stars": 113,
+      "forks": 9,
+      "language": "TypeScript",
+      "topics": [
+        "animation",
+        "avatar",
+        "morphing",
+        "plush",
+        "react",
+        "svg"
+      ],
+      "created_at": "2026-12-15T16:17:54Z",
+      "updated_at": "2026-12-21T18:13:03Z",
+      "pushed_at": "2026-12-21T18:36:37Z"
     },
     {
       "id": 1449091596,
@@ -43483,6 +43600,42 @@
       "created_at": "2026-11-10T19:49:55Z",
       "updated_at": "2026-11-14T17:53:48Z",
       "pushed_at": "2026-11-16T08:53:25Z"
+    },
+    {
+      "id": 1504160695,
+      "name": "Vidu-S3",
+      "full_name": "zhu-j-faceonlive/Vidu-S3",
+      "description": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
+      "html_url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
+      "homepage": "https://huggingface.co/spaces/Zhu-FaceOnLive/Vidu-S3-Avatar",
+      "stars": 101,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "ai-avatar",
+        "ai-video-generator",
+        "audio-driven",
+        "diffusion-models",
+        "digital-human",
+        "generative-ai",
+        "gradio",
+        "huggingface",
+        "image-to-video",
+        "javascript",
+        "lip-sync",
+        "mcp",
+        "portrait-animation",
+        "python",
+        "real-time",
+        "talking-avatar",
+        "talking-head",
+        "video-editing",
+        "video-generation",
+        "vidu-s3"
+      ],
+      "created_at": "2026-12-20T08:55:16Z",
+      "updated_at": "2026-12-21T22:47:11Z",
+      "pushed_at": "2026-12-20T09:02:44Z"
     },
     {
       "id": 1405556648,
