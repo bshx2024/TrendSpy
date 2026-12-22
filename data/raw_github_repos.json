@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/22 14:00:21",
-  "total_repos": 2271,
+  "fetched_at": "2026/12/22 21:51:51",
+  "total_repos": 2273,
   "repos": [
     {
       "id": 1476474556,
@@ -1231,6 +1231,31 @@
       "created_at": "2026-11-29T15:09:21Z",
       "updated_at": "2026-12-03T14:30:16Z",
       "pushed_at": "2026-12-02T16:00:45Z"
+    },
+    {
+      "id": 1501384245,
+      "name": "artex-arsenal-kit",
+      "full_name": "JoasASantos/artex-arsenal-kit",
+      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "html_url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "homepage": null,
+      "stars": 550,
+      "forks": 217,
+      "language": "Python",
+      "topics": [
+        "ai-redteam",
+        "artex",
+        "bugbounty",
+        "mcp",
+        "offensive-security",
+        "pentest",
+        "red-team",
+        "reverse-engineering",
+        "security-tools"
+      ],
+      "created_at": "2026-12-18T00:46:49Z",
+      "updated_at": "2026-12-22T13:45:26Z",
+      "pushed_at": "2026-12-21T12:32:58Z"
     },
     {
       "id": 1433269248,
@@ -3250,6 +3275,32 @@
       "pushed_at": "2026-12-11T00:38:19Z"
     },
     {
+      "id": 1504807038,
+      "name": "NemesIIS-Mitigation",
+      "full_name": "cicinauramaya/NemesIIS-Mitigation",
+      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "homepage": null,
+      "stars": 469,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis",
+        "mitigation",
+        "nemesiis",
+        "powershell",
+        "security-hardening",
+        "vulnerability-remediation",
+        "windows-server"
+      ],
+      "created_at": "2026-12-20T20:36:23Z",
+      "updated_at": "2026-12-22T13:51:31Z",
+      "pushed_at": "2026-12-20T20:43:24Z"
+    },
+    {
       "id": 1422474621,
       "name": "SavageWindRecomp",
       "full_name": "Revivedx/SavageWindRecomp",
@@ -3349,6 +3400,35 @@
       "pushed_at": "2026-12-01T06:14:43Z"
     },
     {
+      "id": 1498726184,
+      "name": "BoltTorrent",
+      "full_name": "Piwqust/BoltTorrent",
+      "description": "A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only through your VPN, with a kill switch.",
+      "html_url": "https://github.com/Piwqust/BoltTorrent",
+      "homepage": null,
+      "stars": 460,
+      "forks": 25,
+      "language": "Rust",
+      "topics": [
+        "bittorrent",
+        "bittorrent-v2",
+        "desktop-app",
+        "gpui",
+        "i2p",
+        "kill-switch",
+        "qbittorrent",
+        "rust",
+        "seeding",
+        "torrent",
+        "torrent-client",
+        "vpn",
+        "windows"
+      ],
+      "created_at": "2026-12-16T04:40:11Z",
+      "updated_at": "2026-12-22T13:38:34Z",
+      "pushed_at": "2026-12-22T12:52:48Z"
+    },
+    {
       "id": 1420454266,
       "name": "dev-null.sh",
       "full_name": "dev-null-sh/dev-null.sh",
@@ -3411,31 +3491,6 @@
       "created_at": "2026-10-28T04:29:29Z",
       "updated_at": "2026-10-28T22:16:48Z",
       "pushed_at": "2026-10-28T11:35:35Z"
-    },
-    {
-      "id": 1501384245,
-      "name": "artex-arsenal-kit",
-      "full_name": "JoasASantos/artex-arsenal-kit",
-      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-      "html_url": "https://github.com/JoasASantos/artex-arsenal-kit",
-      "homepage": null,
-      "stars": 456,
-      "forks": 179,
-      "language": "Python",
-      "topics": [
-        "ai-redteam",
-        "artex",
-        "bugbounty",
-        "mcp",
-        "offensive-security",
-        "pentest",
-        "red-team",
-        "reverse-engineering",
-        "security-tools"
-      ],
-      "created_at": "2026-12-18T00:46:49Z",
-      "updated_at": "2026-12-22T05:59:20Z",
-      "pushed_at": "2026-12-21T12:32:58Z"
     },
     {
       "id": 1482823965,
@@ -3686,35 +3741,6 @@
       "pushed_at": "2026-11-19T14:33:07Z"
     },
     {
-      "id": 1498726184,
-      "name": "BoltTorrent",
-      "full_name": "Piwqust/BoltTorrent",
-      "description": "A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only through your VPN, with a kill switch.",
-      "html_url": "https://github.com/Piwqust/BoltTorrent",
-      "homepage": null,
-      "stars": 431,
-      "forks": 24,
-      "language": "Rust",
-      "topics": [
-        "bittorrent",
-        "bittorrent-v2",
-        "desktop-app",
-        "gpui",
-        "i2p",
-        "kill-switch",
-        "qbittorrent",
-        "rust",
-        "seeding",
-        "torrent",
-        "torrent-client",
-        "vpn",
-        "windows"
-      ],
-      "created_at": "2026-12-16T04:40:11Z",
-      "updated_at": "2026-12-22T05:51:03Z",
-      "pushed_at": "2026-12-22T05:26:55Z"
-    },
-    {
       "id": 1416828644,
       "name": "AI-Cross-Border-Ecommerce-Agent-Toolkit",
       "full_name": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
@@ -3774,32 +3800,6 @@
       "created_at": "2026-12-15T16:19:47Z",
       "updated_at": "2026-12-18T19:47:29Z",
       "pushed_at": "2026-12-15T16:28:45Z"
-    },
-    {
-      "id": 1504807038,
-      "name": "NemesIIS-Mitigation",
-      "full_name": "cicinauramaya/NemesIIS-Mitigation",
-      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
-      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-      "homepage": null,
-      "stars": 429,
-      "forks": 0,
-      "language": null,
-      "topics": [
-        "aspnet",
-        "cve-2026-105519",
-        "cve-2026-142748",
-        "iis",
-        "mitigation",
-        "nemesiis",
-        "powershell",
-        "security-hardening",
-        "vulnerability-remediation",
-        "windows-server"
-      ],
-      "created_at": "2026-12-20T20:36:23Z",
-      "updated_at": "2026-12-22T05:52:42Z",
-      "pushed_at": "2026-12-20T20:43:24Z"
     },
     {
       "id": 1425938162,
@@ -3887,6 +3887,29 @@
       "created_at": "2026-12-14T07:54:36Z",
       "updated_at": "2026-12-17T18:20:47Z",
       "pushed_at": "2026-12-14T07:54:39Z"
+    },
+    {
+      "id": 1501245021,
+      "name": "ai-motion-studio",
+      "full_name": "gmidave/ai-motion-studio",
+      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "html_url": "https://github.com/gmidave/ai-motion-studio",
+      "homepage": "https://x.com/GMIDave",
+      "stars": 425,
+      "forks": 56,
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "coding-agents",
+        "manim",
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video-editing"
+      ],
+      "created_at": "2026-12-17T21:32:42Z",
+      "updated_at": "2026-12-22T13:30:58Z",
+      "pushed_at": "2026-12-17T21:52:35Z"
     },
     {
       "id": 1442373084,
@@ -4584,29 +4607,6 @@
       "created_at": "2026-12-06T10:15:39Z",
       "updated_at": "2026-12-12T08:56:57Z",
       "pushed_at": "2026-12-12T04:32:09Z"
-    },
-    {
-      "id": 1501245021,
-      "name": "ai-motion-studio",
-      "full_name": "gmidave/ai-motion-studio",
-      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-      "html_url": "https://github.com/gmidave/ai-motion-studio",
-      "homepage": "https://x.com/GMIDave",
-      "stars": 407,
-      "forks": 54,
-      "language": "Shell",
-      "topics": [
-        "ai",
-        "coding-agents",
-        "manim",
-        "motion-graphics",
-        "remotion",
-        "threejs",
-        "video-editing"
-      ],
-      "created_at": "2026-12-17T21:32:42Z",
-      "updated_at": "2026-12-22T05:58:28Z",
-      "pushed_at": "2026-12-17T21:52:35Z"
     },
     {
       "id": 1466558363,
@@ -7691,6 +7691,30 @@
       "pushed_at": "2026-12-17T16:50:28Z"
     },
     {
+      "id": 1502507609,
+      "name": "artex",
+      "full_name": "vunokfertoas/artex",
+      "description": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
+      "html_url": "https://github.com/vunokfertoas/artex",
+      "homepage": "https://vunokfertoas.github.io/artex/",
+      "stars": 393,
+      "forks": 10,
+      "language": "Python",
+      "topics": [
+        "ai-pentest",
+        "artex",
+        "autonomous-agents",
+        "docker",
+        "golang",
+        "mcp",
+        "penetration-testing",
+        "self-hosted"
+      ],
+      "created_at": "2026-12-18T20:08:34Z",
+      "updated_at": "2026-12-22T06:30:42Z",
+      "pushed_at": "2026-12-22T05:21:02Z"
+    },
+    {
       "id": 1405558786,
       "name": "Discord-Nitro-Generator",
       "full_name": "CyclopsRogueSucceed/Discord-Nitro-Generator",
@@ -8016,30 +8040,6 @@
       "created_at": "2026-12-15T22:50:03Z",
       "updated_at": "2026-12-20T00:47:19Z",
       "pushed_at": "2026-12-17T16:45:47Z"
-    },
-    {
-      "id": 1502507609,
-      "name": "artex",
-      "full_name": "vunokfertoas/artex",
-      "description": "artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.",
-      "html_url": "https://github.com/vunokfertoas/artex",
-      "homepage": "https://vunokfertoas.github.io/artex/",
-      "stars": 392,
-      "forks": 10,
-      "language": "Python",
-      "topics": [
-        "ai-pentest",
-        "artex",
-        "autonomous-agents",
-        "docker",
-        "golang",
-        "mcp",
-        "penetration-testing",
-        "self-hosted"
-      ],
-      "created_at": "2026-12-18T20:08:34Z",
-      "updated_at": "2026-12-22T05:21:01Z",
-      "pushed_at": "2026-12-22T05:21:02Z"
     },
     {
       "id": 1498423963,
@@ -9345,6 +9345,21 @@
       "pushed_at": "2026-10-18T18:57:02Z"
     },
     {
+      "id": 1498783808,
+      "name": "REA-Web",
+      "full_name": "Atharvsinh-codez/REA-Web",
+      "description": "reverse engineer any website",
+      "html_url": "https://github.com/Atharvsinh-codez/REA-Web",
+      "homepage": null,
+      "stars": 371,
+      "forks": 48,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-16T05:48:06Z",
+      "updated_at": "2026-12-22T13:13:58Z",
+      "pushed_at": "2026-12-19T07:46:39Z"
+    },
+    {
       "id": 1503145882,
       "name": "ai-video-training",
       "full_name": "andrianapoplavskaya923-arch/ai-video-training",
@@ -9708,21 +9723,6 @@
       "created_at": "2026-11-21T21:27:07Z",
       "updated_at": "2026-11-22T01:58:02Z",
       "pushed_at": "2026-11-21T21:27:31Z"
-    },
-    {
-      "id": 1498783808,
-      "name": "REA-Web",
-      "full_name": "Atharvsinh-codez/REA-Web",
-      "description": "reverse engineer any website",
-      "html_url": "https://github.com/Atharvsinh-codez/REA-Web",
-      "homepage": null,
-      "stars": 365,
-      "forks": 46,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-16T05:48:06Z",
-      "updated_at": "2026-12-22T04:03:30Z",
-      "pushed_at": "2026-12-19T07:46:39Z"
     },
     {
       "id": 1375530874,
@@ -10377,12 +10377,12 @@
       "description": "Unofficial Windows helper utility and PowerShell scripts to automate VMware vCenter Converter Standalone P2V/V2V migrations, pre-conversion checks, and agent cleanup.",
       "html_url": "https://github.com/nyomisellers/VMware-vCenter-Converter",
       "homepage": null,
-      "stars": 348,
+      "stars": 347,
       "forks": 0,
       "language": null,
       "topics": [],
       "created_at": "2026-12-18T11:31:44Z",
-      "updated_at": "2026-12-21T18:52:34Z",
+      "updated_at": "2026-12-22T11:24:21Z",
       "pushed_at": "2026-12-18T11:37:13Z"
     },
     {
@@ -14355,6 +14355,21 @@
       "pushed_at": "2026-10-12T14:34:22Z"
     },
     {
+      "id": 1505624592,
+      "name": "UiUi",
+      "full_name": "ktiays/UiUi",
+      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "html_url": "https://github.com/ktiays/UiUi",
+      "homepage": "https://uikit.even.how",
+      "stars": 310,
+      "forks": 14,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-21T12:38:31Z",
+      "updated_at": "2026-12-22T13:33:05Z",
+      "pushed_at": "2026-12-22T10:26:30Z"
+    },
+    {
       "id": 1485598667,
       "name": "ai-vision-lab",
       "full_name": "borealisalastor-byte/ai-vision-lab",
@@ -14457,6 +14472,42 @@
       "created_at": "2026-11-02T17:03:14Z",
       "updated_at": "2026-11-08T23:11:13Z",
       "pushed_at": "2026-11-04T16:59:50Z"
+    },
+    {
+      "id": 1505568610,
+      "name": "Madify",
+      "full_name": "madriztra/Madify",
+      "description": "Lightweight web browser for Windows 10 and 11, written in Rust. Under 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
+      "html_url": "https://github.com/madriztra/Madify",
+      "homepage": "https://getmadify.github.io",
+      "stars": 307,
+      "forks": 11,
+      "language": null,
+      "topics": [
+        "adblock",
+        "browser",
+        "browser-app",
+        "chromium",
+        "desktop-app",
+        "dns-over-https",
+        "lightweight",
+        "privacy",
+        "private-browser",
+        "rust",
+        "rust-lang",
+        "themes",
+        "web-browser",
+        "webview2",
+        "win32",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app",
+        "windows-desktop"
+      ],
+      "created_at": "2026-12-21T11:48:14Z",
+      "updated_at": "2026-12-22T13:39:02Z",
+      "pushed_at": "2026-12-22T09:30:31Z"
     },
     {
       "id": 1457250612,
@@ -14612,6 +14663,30 @@
       "created_at": "2026-12-21T11:23:46Z",
       "updated_at": "2026-12-21T14:37:22Z",
       "pushed_at": "2026-12-21T13:01:33Z"
+    },
+    {
+      "id": 1499106445,
+      "name": "broken-sky",
+      "full_name": "witnesstodark/broken-sky",
+      "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
+      "html_url": "https://github.com/witnesstodark/broken-sky",
+      "homepage": "https://witnesstodark.itch.io/the-broken-sky",
+      "stars": 305,
+      "forks": 121,
+      "language": "C++",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "game-development",
+        "mmorpg",
+        "multiplayer",
+        "open-source-game",
+        "unreal-engine",
+        "unreal-engine-5"
+      ],
+      "created_at": "2026-12-16T10:57:10Z",
+      "updated_at": "2026-12-22T13:12:47Z",
+      "pushed_at": "2026-12-16T15:38:12Z"
     },
     {
       "id": 1457165749,
@@ -15002,6 +15077,25 @@
       "created_at": "2026-11-10T16:08:52Z",
       "updated_at": "2026-11-10T21:27:56Z",
       "pushed_at": "2026-11-10T16:09:00Z"
+    },
+    {
+      "id": 1504983209,
+      "name": "webxtract",
+      "full_name": "taehnkim/webxtract",
+      "description": "",
+      "html_url": "https://github.com/taehnkim/webxtract",
+      "homepage": "https://webxtract.taekim.dev",
+      "stars": 302,
+      "forks": 17,
+      "language": "JavaScript",
+      "topics": [
+        "html",
+        "ml",
+        "parser"
+      ],
+      "created_at": "2026-12-21T00:55:36Z",
+      "updated_at": "2026-12-22T13:45:07Z",
+      "pushed_at": "2026-12-22T13:47:20Z"
     },
     {
       "id": 1417562342,
@@ -16525,30 +16619,6 @@
       "pushed_at": "2026-12-17T16:45:20Z"
     },
     {
-      "id": 1499106445,
-      "name": "broken-sky",
-      "full_name": "witnesstodark/broken-sky",
-      "description": "World of Oldcraft: The Broken Sky. An online MMO in Unreal Engine 5.9, built with AI agents. Play it, take it apart, build on it.",
-      "html_url": "https://github.com/witnesstodark/broken-sky",
-      "homepage": "https://witnesstodark.itch.io/the-broken-sky",
-      "stars": 293,
-      "forks": 115,
-      "language": "C++",
-      "topics": [
-        "ai-agents",
-        "claude",
-        "game-development",
-        "mmorpg",
-        "multiplayer",
-        "open-source-game",
-        "unreal-engine",
-        "unreal-engine-5"
-      ],
-      "created_at": "2026-12-16T10:57:10Z",
-      "updated_at": "2026-12-22T05:54:09Z",
-      "pushed_at": "2026-12-16T15:38:12Z"
-    },
-    {
       "id": 1470114387,
       "name": "befunky",
       "full_name": "gsemenov61/befunky",
@@ -17635,6 +17705,21 @@
       "pushed_at": "2026-11-13T14:20:57Z"
     },
     {
+      "id": 1499579053,
+      "name": "jarvis-arc",
+      "full_name": "TKasperczyk/jarvis-arc",
+      "description": "ESP32-S3 voice & USB Windows overtake firmware + OpenAI Skydive protocol research and WebRTC tooling",
+      "html_url": "https://github.com/TKasperczyk/jarvis-arc",
+      "homepage": null,
+      "stars": 285,
+      "forks": 57,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-12-16T17:27:52Z",
+      "updated_at": "2026-12-22T13:04:53Z",
+      "pushed_at": "2026-12-16T18:47:21Z"
+    },
+    {
       "id": 1470086788,
       "name": "tiller-money",
       "full_name": "borisnguyen58/tiller-money",
@@ -17785,21 +17870,6 @@
       "pushed_at": "2026-11-25T11:44:32Z"
     },
     {
-      "id": 1499579053,
-      "name": "jarvis-arc",
-      "full_name": "TKasperczyk/jarvis-arc",
-      "description": "ESP32-S3 voice & USB Windows overtake firmware + OpenAI Skydive protocol research and WebRTC tooling",
-      "html_url": "https://github.com/TKasperczyk/jarvis-arc",
-      "homepage": null,
-      "stars": 280,
-      "forks": 55,
-      "language": "C",
-      "topics": [],
-      "created_at": "2026-12-16T17:27:52Z",
-      "updated_at": "2026-12-22T04:44:13Z",
-      "pushed_at": "2026-12-16T18:47:21Z"
-    },
-    {
       "id": 1375594818,
       "name": "desktop-habitats",
       "full_name": "chaseleantj/desktop-habitats",
@@ -17874,6 +17944,21 @@
       "created_at": "2026-11-24T11:57:20Z",
       "updated_at": "2026-11-27T03:48:41Z",
       "pushed_at": "2026-11-25T11:57:27Z"
+    },
+    {
+      "id": 1504013475,
+      "name": "ThreadFit",
+      "full_name": "ycwdjb599-hub/ThreadFit",
+      "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
+      "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
+      "homepage": "https://threadfit-emi.pages.dev/",
+      "stars": 278,
+      "forks": 32,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-20T05:30:44Z",
+      "updated_at": "2026-12-22T13:45:17Z",
+      "pushed_at": "2026-12-22T06:29:51Z"
     },
     {
       "id": 1450621141,
@@ -18137,6 +18222,21 @@
       "created_at": "2026-11-24T10:55:24Z",
       "updated_at": "2026-11-27T03:58:56Z",
       "pushed_at": "2026-11-25T11:51:29Z"
+    },
+    {
+      "id": 1502932759,
+      "name": "html-canvas",
+      "full_name": "tt-a1i/html-canvas",
+      "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
+      "html_url": "https://github.com/tt-a1i/html-canvas",
+      "homepage": null,
+      "stars": 272,
+      "forks": 20,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-19T06:29:35Z",
+      "updated_at": "2026-12-22T13:13:07Z",
+      "pushed_at": "2026-12-19T10:41:20Z"
     },
     {
       "id": 1489286088,
@@ -18831,21 +18931,6 @@
       "pushed_at": "2026-11-30T03:43:59Z"
     },
     {
-      "id": 1502932759,
-      "name": "html-canvas",
-      "full_name": "tt-a1i/html-canvas",
-      "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
-      "html_url": "https://github.com/tt-a1i/html-canvas",
-      "homepage": null,
-      "stars": 252,
-      "forks": 18,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-19T06:29:35Z",
-      "updated_at": "2026-12-22T05:54:04Z",
-      "pushed_at": "2026-12-19T10:41:20Z"
-    },
-    {
       "id": 1423661159,
       "name": "SlideShow-Video-Maker",
       "full_name": "Postardetach/SlideShow-Video-Maker",
@@ -19227,6 +19312,37 @@
       "pushed_at": "2026-11-30T00:21:13Z"
     },
     {
+      "id": 1502646870,
+      "name": "iris",
+      "full_name": "JLSteenwyk/iris",
+      "description": "Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility.",
+      "html_url": "https://github.com/JLSteenwyk/iris",
+      "homepage": "https://jlsteenwyk.com/iris/",
+      "stars": 246,
+      "forks": 6,
+      "language": "Python",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "colorblind-friendly",
+        "data-visualization",
+        "ggplot2",
+        "graphical-abstract",
+        "infographics",
+        "matplotlib",
+        "opencode",
+        "scientific-figures",
+        "scientific-illustration",
+        "scientific-plotting",
+        "scientific-visualization"
+      ],
+      "created_at": "2026-12-18T23:02:15Z",
+      "updated_at": "2026-12-22T13:08:34Z",
+      "pushed_at": "2026-12-22T04:08:29Z"
+    },
+    {
       "id": 1467045710,
       "name": "hyperliquid-perp-market-maker-bot-2026",
       "full_name": "marksantoshq2002g9/hyperliquid-perp-market-maker-bot-2026",
@@ -19467,37 +19583,6 @@
       "pushed_at": "2026-12-15T16:02:20Z"
     },
     {
-      "id": 1502646870,
-      "name": "iris",
-      "full_name": "JLSteenwyk/iris",
-      "description": "Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility.",
-      "html_url": "https://github.com/JLSteenwyk/iris",
-      "homepage": "https://jlsteenwyk.com/iris/",
-      "stars": 242,
-      "forks": 6,
-      "language": "Python",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "colorblind-friendly",
-        "data-visualization",
-        "ggplot2",
-        "graphical-abstract",
-        "infographics",
-        "matplotlib",
-        "opencode",
-        "scientific-figures",
-        "scientific-illustration",
-        "scientific-plotting",
-        "scientific-visualization"
-      ],
-      "created_at": "2026-12-18T23:02:15Z",
-      "updated_at": "2026-12-22T03:56:09Z",
-      "pushed_at": "2026-12-22T04:08:29Z"
-    },
-    {
       "id": 1446390889,
       "name": "best-agent-memory-mcp",
       "full_name": "Glen-Web-App/best-agent-memory-mcp",
@@ -19586,21 +19671,6 @@
       "created_at": "2026-11-29T20:59:43Z",
       "updated_at": "2026-11-30T02:49:08Z",
       "pushed_at": "2026-11-29T23:48:57Z"
-    },
-    {
-      "id": 1504013475,
-      "name": "ThreadFit",
-      "full_name": "ycwdjb599-hub/ThreadFit",
-      "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
-      "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
-      "homepage": "https://threadfit-emi.pages.dev/",
-      "stars": 238,
-      "forks": 28,
-      "language": "HTML",
-      "topics": [],
-      "created_at": "2026-12-20T05:30:44Z",
-      "updated_at": "2026-12-22T05:28:09Z",
-      "pushed_at": "2026-12-20T06:38:42Z"
     },
     {
       "id": 1452464401,
@@ -22111,21 +22181,6 @@
       "pushed_at": "2026-11-21T23:48:42Z"
     },
     {
-      "id": 1505624592,
-      "name": "UiUi",
-      "full_name": "ktiays/UiUi",
-      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
-      "html_url": "https://github.com/ktiays/UiUi",
-      "homepage": "https://uikit.even.how",
-      "stars": 217,
-      "forks": 12,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-21T12:38:31Z",
-      "updated_at": "2026-12-22T05:46:04Z",
-      "pushed_at": "2026-12-22T05:56:24Z"
-    },
-    {
       "id": 1477252984,
       "name": "deepseek-v3-webui-x64",
       "full_name": "Vojtechs199/deepseek-v3-webui-x64",
@@ -23856,6 +23911,33 @@
       "pushed_at": "2026-10-20T21:09:32Z"
     },
     {
+      "id": 1500957644,
+      "name": "pixel-barista",
+      "full_name": "cayden970207/pixel-barista",
+      "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
+      "html_url": "https://github.com/cayden970207/pixel-barista",
+      "homepage": null,
+      "stars": 209,
+      "forks": 16,
+      "language": null,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "awesome-list",
+        "claude-code-plugin",
+        "curated-list",
+        "game-dev",
+        "godot4",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "spritesheet"
+      ],
+      "created_at": "2026-12-17T16:52:02Z",
+      "updated_at": "2026-12-22T10:56:43Z",
+      "pushed_at": "2026-12-17T16:58:13Z"
+    },
+    {
       "id": 1481344454,
       "name": "Stirling-PDF",
       "full_name": "ObsidianPacker/Stirling-PDF",
@@ -24222,33 +24304,6 @@
       "created_at": "2026-11-28T00:56:40Z",
       "updated_at": "2026-11-28T06:47:26Z",
       "pushed_at": "2026-11-28T04:54:03Z"
-    },
-    {
-      "id": 1500957644,
-      "name": "pixel-barista",
-      "full_name": "cayden970207/pixel-barista",
-      "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
-      "html_url": "https://github.com/cayden970207/pixel-barista",
-      "homepage": null,
-      "stars": 205,
-      "forks": 15,
-      "language": null,
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "awesome-list",
-        "claude-code-plugin",
-        "curated-list",
-        "game-dev",
-        "godot4",
-        "isometric",
-        "nano-banana-3",
-        "pixel-art",
-        "spritesheet"
-      ],
-      "created_at": "2026-12-17T16:52:02Z",
-      "updated_at": "2026-12-22T05:09:08Z",
-      "pushed_at": "2026-12-17T16:58:13Z"
     },
     {
       "id": 1414287839,
@@ -26185,6 +26240,21 @@
       "pushed_at": "2026-12-17T16:47:11Z"
     },
     {
+      "id": 1498939529,
+      "name": "Berkeley-Agentic-Robotics-Toolkit",
+      "full_name": "BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+      "description": "",
+      "html_url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+      "homepage": null,
+      "stars": 198,
+      "forks": 14,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-16T08:27:24Z",
+      "updated_at": "2026-12-22T13:23:47Z",
+      "pushed_at": "2026-12-18T19:25:26Z"
+    },
+    {
       "id": 1474737713,
       "name": "oil-slide",
       "full_name": "oil-oil/oil-slide",
@@ -26802,42 +26872,6 @@
       "created_at": "2026-12-13T12:53:04Z",
       "updated_at": "2026-12-17T13:13:00Z",
       "pushed_at": "2026-12-17T17:01:26Z"
-    },
-    {
-      "id": 1505568610,
-      "name": "Madify",
-      "full_name": "madriztra/Madify",
-      "description": "Lightweight web browser for Windows 10 and 11, written in Rust. Under 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
-      "html_url": "https://github.com/madriztra/Madify",
-      "homepage": "https://getmadify.github.io",
-      "stars": 193,
-      "forks": 7,
-      "language": null,
-      "topics": [
-        "adblock",
-        "browser",
-        "browser-app",
-        "chromium",
-        "desktop-app",
-        "dns-over-https",
-        "lightweight",
-        "privacy",
-        "private-browser",
-        "rust",
-        "rust-lang",
-        "themes",
-        "web-browser",
-        "webview2",
-        "win32",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-app",
-        "windows-desktop"
-      ],
-      "created_at": "2026-12-21T11:48:14Z",
-      "updated_at": "2026-12-22T05:58:06Z",
-      "pushed_at": "2026-12-21T12:39:40Z"
     },
     {
       "id": 1466576038,
@@ -29076,21 +29110,6 @@
       "pushed_at": "2026-11-29T21:21:31Z"
     },
     {
-      "id": 1498939529,
-      "name": "Berkeley-Agentic-Robotics-Toolkit",
-      "full_name": "BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
-      "description": "",
-      "html_url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
-      "homepage": null,
-      "stars": 186,
-      "forks": 13,
-      "language": null,
-      "topics": [],
-      "created_at": "2026-12-16T08:27:24Z",
-      "updated_at": "2026-12-22T05:14:21Z",
-      "pushed_at": "2026-12-18T19:25:26Z"
-    },
-    {
       "id": 1477174760,
       "name": "catalog-avatar-creator-autofarm-script",
       "full_name": "dyercherrypick/catalog-avatar-creator-autofarm-script",
@@ -30687,8 +30706,8 @@
         "rob-run-undetected"
       ],
       "created_at": "2026-12-16T22:59:24Z",
-      "updated_at": "2026-12-22T04:43:43Z",
-      "pushed_at": "2026-12-22T04:43:43Z"
+      "updated_at": "2026-12-22T13:48:29Z",
+      "pushed_at": "2026-12-22T13:48:30Z"
     },
     {
       "id": 1464824836,
@@ -30818,23 +30837,29 @@
       "pushed_at": "2026-12-14T00:36:11Z"
     },
     {
-      "id": 1504983209,
-      "name": "webxtract",
-      "full_name": "taehnkim/webxtract",
-      "description": "",
-      "html_url": "https://github.com/taehnkim/webxtract",
-      "homepage": "https://webxtract.taekim.dev",
+      "id": 1501148489,
+      "name": "mazat",
+      "full_name": "maravillalabs/mazat",
+      "description": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
+      "html_url": "https://github.com/maravillalabs/mazat",
+      "homepage": "https://mazat.maravilla.fun/",
       "stars": 169,
-      "forks": 9,
+      "forks": 40,
       "language": "JavaScript",
       "topics": [
-        "html",
-        "ml",
-        "parser"
+        "anime",
+        "avatar",
+        "character-editor",
+        "game-development",
+        "mcp",
+        "mtoon",
+        "threejs",
+        "vrm",
+        "webgl"
       ],
-      "created_at": "2026-12-21T00:55:36Z",
-      "updated_at": "2026-12-22T05:55:47Z",
-      "pushed_at": "2026-12-22T05:43:12Z"
+      "created_at": "2026-12-17T19:47:13Z",
+      "updated_at": "2026-12-22T10:29:28Z",
+      "pushed_at": "2026-12-21T00:34:35Z"
     },
     {
       "id": 1412301770,
@@ -31093,31 +31118,6 @@
       "created_at": "2026-12-13T18:46:24Z",
       "updated_at": "2026-12-17T03:30:37Z",
       "pushed_at": "2026-12-13T18:57:11Z"
-    },
-    {
-      "id": 1501148489,
-      "name": "mazat",
-      "full_name": "maravillalabs/mazat",
-      "description": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
-      "html_url": "https://github.com/maravillalabs/mazat",
-      "homepage": "https://mazat.maravilla.fun/",
-      "stars": 167,
-      "forks": 40,
-      "language": "JavaScript",
-      "topics": [
-        "anime",
-        "avatar",
-        "character-editor",
-        "game-development",
-        "mcp",
-        "mtoon",
-        "threejs",
-        "vrm",
-        "webgl"
-      ],
-      "created_at": "2026-12-17T19:47:13Z",
-      "updated_at": "2026-12-22T02:59:45Z",
-      "pushed_at": "2026-12-21T00:34:35Z"
     },
     {
       "id": 1440797906,
@@ -36286,6 +36286,42 @@
       "pushed_at": "2026-11-07T14:29:19Z"
     },
     {
+      "id": 1504160695,
+      "name": "Vidu-S3",
+      "full_name": "zhu-j-faceonlive/Vidu-S3",
+      "description": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
+      "html_url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
+      "homepage": "https://huggingface.co/spaces/Zhu-FaceOnLive/Vidu-S3-Avatar",
+      "stars": 140,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "ai-avatar",
+        "ai-video-generator",
+        "audio-driven",
+        "diffusion-models",
+        "digital-human",
+        "generative-ai",
+        "gradio",
+        "huggingface",
+        "image-to-video",
+        "javascript",
+        "lip-sync",
+        "mcp",
+        "portrait-animation",
+        "python",
+        "real-time",
+        "talking-avatar",
+        "talking-head",
+        "video-editing",
+        "video-generation",
+        "vidu-s3"
+      ],
+      "created_at": "2026-12-20T08:55:16Z",
+      "updated_at": "2026-12-22T13:48:20Z",
+      "pushed_at": "2026-12-20T09:02:44Z"
+    },
+    {
       "id": 1378060456,
       "name": "webctl",
       "full_name": "dorkitude/webctl",
@@ -36731,7 +36767,7 @@
       ],
       "created_at": "2026-12-18T18:47:07Z",
       "updated_at": "2026-12-22T03:20:59Z",
-      "pushed_at": "2026-12-22T01:07:56Z"
+      "pushed_at": "2026-12-22T08:15:53Z"
     },
     {
       "id": 1457677646,
@@ -36813,7 +36849,7 @@
       ],
       "created_at": "2026-12-18T18:48:37Z",
       "updated_at": "2026-12-21T11:30:42Z",
-      "pushed_at": "2026-12-22T05:32:52Z"
+      "pushed_at": "2026-12-22T13:28:56Z"
     },
     {
       "id": 1502546903,
@@ -36942,7 +36978,7 @@
       ],
       "created_at": "2026-12-18T21:38:03Z",
       "updated_at": "2026-12-18T23:25:58Z",
-      "pushed_at": "2026-12-22T00:12:17Z"
+      "pushed_at": "2026-12-22T07:23:28Z"
     },
     {
       "id": 1502401206,
@@ -36959,7 +36995,7 @@
       ],
       "created_at": "2026-12-18T18:15:53Z",
       "updated_at": "2026-12-18T23:26:52Z",
-      "pushed_at": "2026-12-22T05:40:57Z"
+      "pushed_at": "2026-12-22T13:32:49Z"
     },
     {
       "id": 1502398729,
@@ -36979,7 +37015,7 @@
       ],
       "created_at": "2026-12-18T18:13:28Z",
       "updated_at": "2026-12-18T23:25:04Z",
-      "pushed_at": "2026-12-22T04:59:28Z"
+      "pushed_at": "2026-12-22T12:29:02Z"
     },
     {
       "id": 1502392488,
@@ -36996,7 +37032,7 @@
       ],
       "created_at": "2026-12-18T18:07:47Z",
       "updated_at": "2026-12-18T23:25:06Z",
-      "pushed_at": "2026-12-22T00:14:06Z"
+      "pushed_at": "2026-12-22T07:25:10Z"
     },
     {
       "id": 1502588386,
@@ -37030,7 +37066,7 @@
       ],
       "created_at": "2026-12-18T21:45:15Z",
       "updated_at": "2026-12-18T23:25:09Z",
-      "pushed_at": "2026-12-22T05:52:34Z"
+      "pushed_at": "2026-12-22T13:39:21Z"
     },
     {
       "id": 1502423563,
@@ -37056,7 +37092,7 @@
       ],
       "created_at": "2026-12-18T18:38:10Z",
       "updated_at": "2026-12-18T23:24:27Z",
-      "pushed_at": "2026-12-22T01:16:48Z"
+      "pushed_at": "2026-12-22T08:42:26Z"
     },
     {
       "id": 1502583895,
@@ -37078,7 +37114,7 @@
       ],
       "created_at": "2026-12-18T21:39:57Z",
       "updated_at": "2026-12-18T23:25:10Z",
-      "pushed_at": "2026-12-22T05:33:06Z"
+      "pushed_at": "2026-12-22T13:29:21Z"
     },
     {
       "id": 1502455281,
@@ -37104,7 +37140,7 @@
       ],
       "created_at": "2026-12-18T19:11:05Z",
       "updated_at": "2026-12-18T23:25:21Z",
-      "pushed_at": "2026-12-22T03:00:37Z"
+      "pushed_at": "2026-12-22T10:00:45Z"
     },
     {
       "id": 1502438186,
@@ -37126,7 +37162,7 @@
       ],
       "created_at": "2026-12-18T18:53:18Z",
       "updated_at": "2026-12-18T23:26:24Z",
-      "pushed_at": "2026-12-22T05:09:08Z"
+      "pushed_at": "2026-12-22T13:20:19Z"
     },
     {
       "id": 1502588977,
@@ -37156,7 +37192,7 @@
       ],
       "created_at": "2026-12-18T21:46:02Z",
       "updated_at": "2026-12-18T23:23:44Z",
-      "pushed_at": "2026-12-22T01:10:28Z"
+      "pushed_at": "2026-12-22T08:21:57Z"
     },
     {
       "id": 1386719155,
@@ -38364,42 +38400,6 @@
       "created_at": "2026-11-30T19:09:28Z",
       "updated_at": "2026-12-05T00:21:13Z",
       "pushed_at": "2026-12-06T12:59:42Z"
-    },
-    {
-      "id": 1504160695,
-      "name": "Vidu-S3",
-      "full_name": "zhu-j-faceonlive/Vidu-S3",
-      "description": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
-      "html_url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
-      "homepage": "https://huggingface.co/spaces/Zhu-FaceOnLive/Vidu-S3-Avatar",
-      "stars": 121,
-      "forks": 0,
-      "language": "Python",
-      "topics": [
-        "ai-avatar",
-        "ai-video-generator",
-        "audio-driven",
-        "diffusion-models",
-        "digital-human",
-        "generative-ai",
-        "gradio",
-        "huggingface",
-        "image-to-video",
-        "javascript",
-        "lip-sync",
-        "mcp",
-        "portrait-animation",
-        "python",
-        "real-time",
-        "talking-avatar",
-        "talking-head",
-        "video-editing",
-        "video-generation",
-        "vidu-s3"
-      ],
-      "created_at": "2026-12-20T08:55:16Z",
-      "updated_at": "2026-12-22T05:47:44Z",
-      "pushed_at": "2026-12-20T09:02:44Z"
     },
     {
       "id": 1417978332,
@@ -42062,7 +42062,7 @@
       "topics": [],
       "created_at": "2026-12-16T18:56:44Z",
       "updated_at": "2026-12-21T23:51:44Z",
-      "pushed_at": "2026-12-22T00:49:49Z"
+      "pushed_at": "2026-12-22T12:50:09Z"
     },
     {
       "id": 1387850278,
@@ -45139,6 +45139,30 @@
       "pushed_at": "2026-12-04T18:42:10Z"
     },
     {
+      "id": 1498532024,
+      "name": "gvrm",
+      "full_name": "naruya/gvrm",
+      "description": "An open format for Gaussian Avatars",
+      "html_url": "https://github.com/naruya/gvrm",
+      "homepage": "https://gvrm.dev/pocora",
+      "stars": 99,
+      "forks": 6,
+      "language": "TypeScript",
+      "topics": [
+        "avatar",
+        "babylonjs",
+        "blender",
+        "gaussian-splatting",
+        "playcanvas",
+        "threejs",
+        "unity",
+        "unreal-engine"
+      ],
+      "created_at": "2026-12-16T00:36:44Z",
+      "updated_at": "2026-12-22T09:54:06Z",
+      "pushed_at": "2026-12-16T01:40:40Z"
+    },
+    {
       "id": 1411921952,
       "name": "CorelDraw",
       "full_name": "GrosbeakPulse/CorelDraw",
@@ -45447,30 +45471,6 @@
       "pushed_at": "2026-12-05T15:24:03Z"
     },
     {
-      "id": 1498532024,
-      "name": "gvrm",
-      "full_name": "naruya/gvrm",
-      "description": "An open format for Gaussian Avatars",
-      "html_url": "https://github.com/naruya/gvrm",
-      "homepage": "https://gvrm.dev/pocora",
-      "stars": 97,
-      "forks": 6,
-      "language": "TypeScript",
-      "topics": [
-        "avatar",
-        "babylonjs",
-        "blender",
-        "gaussian-splatting",
-        "playcanvas",
-        "threejs",
-        "unity",
-        "unreal-engine"
-      ],
-      "created_at": "2026-12-16T00:36:44Z",
-      "updated_at": "2026-12-22T03:56:02Z",
-      "pushed_at": "2026-12-16T01:40:40Z"
-    },
-    {
       "id": 1501247569,
       "name": "swiper-js-carousel-builder",
       "full_name": "Brookurtouch/swiper-js-carousel-builder",
@@ -45491,7 +45491,7 @@
       ],
       "created_at": "2026-12-17T21:35:46Z",
       "updated_at": "2026-12-20T14:56:34Z",
-      "pushed_at": "2026-12-22T04:45:47Z"
+      "pushed_at": "2026-12-22T12:48:55Z"
     },
     {
       "id": 1386267511,
@@ -46924,7 +46924,7 @@
       ],
       "created_at": "2026-12-16T20:28:23Z",
       "updated_at": "2026-12-21T16:37:15Z",
-      "pushed_at": "2026-12-22T04:43:49Z"
+      "pushed_at": "2026-12-22T12:46:05Z"
     },
     {
       "id": 1494682431,
@@ -47277,6 +47277,26 @@
       "pushed_at": "2026-12-13T13:25:48Z"
     },
     {
+      "id": 1500154342,
+      "name": "open_grand",
+      "full_name": "o-zhu/open_grand",
+      "description": "An 88-key concert grand you can play and explore in your browser, online or offline.",
+      "html_url": "https://github.com/o-zhu/open_grand",
+      "homepage": "https://open-grand.zhuou557737.chatgpt.site/",
+      "stars": 86,
+      "forks": 15,
+      "language": "JavaScript",
+      "topics": [
+        "midi",
+        "physical-modeling",
+        "piano",
+        "web-audio"
+      ],
+      "created_at": "2026-12-17T04:32:29Z",
+      "updated_at": "2026-12-22T12:27:02Z",
+      "pushed_at": "2026-12-21T20:11:30Z"
+    },
+    {
       "id": 1434014666,
       "name": "BDO_Enhancement_rpocket_Tool",
       "full_name": "LoyaltyInTitan/BDO_Enhancement_rpocket_Tool",
@@ -47507,6 +47527,37 @@
       "created_at": "2026-12-05T11:20:23Z",
       "updated_at": "2026-12-11T12:30:55Z",
       "pushed_at": "2026-12-11T08:40:47Z"
+    },
+    {
+      "id": 1503588403,
+      "name": "printer",
+      "full_name": "Naton1/printer",
+      "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.",
+      "html_url": "https://github.com/Naton1/printer",
+      "homepage": null,
+      "stars": 85,
+      "forks": 18,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "algorithmic-trading",
+        "alpaca",
+        "autonomous-agents",
+        "claude",
+        "kalshi",
+        "llm",
+        "llm-agents",
+        "mcp",
+        "openai",
+        "paper-trading",
+        "prediction-markets",
+        "python",
+        "self-hosted",
+        "trading-bot"
+      ],
+      "created_at": "2026-12-19T18:49:12Z",
+      "updated_at": "2026-12-22T06:48:49Z",
+      "pushed_at": "2026-12-21T02:41:33Z"
     },
     {
       "id": 1460722164,
@@ -47827,37 +47878,6 @@
       "created_at": "2026-12-04T06:28:40Z",
       "updated_at": "2026-12-04T15:31:50Z",
       "pushed_at": "2026-12-04T06:32:00Z"
-    },
-    {
-      "id": 1503588403,
-      "name": "printer",
-      "full_name": "Naton1/printer",
-      "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.",
-      "html_url": "https://github.com/Naton1/printer",
-      "homepage": null,
-      "stars": 84,
-      "forks": 17,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "algorithmic-trading",
-        "alpaca",
-        "autonomous-agents",
-        "claude",
-        "kalshi",
-        "llm",
-        "llm-agents",
-        "mcp",
-        "openai",
-        "paper-trading",
-        "prediction-markets",
-        "python",
-        "self-hosted",
-        "trading-bot"
-      ],
-      "created_at": "2026-12-19T18:49:12Z",
-      "updated_at": "2026-12-22T05:28:02Z",
-      "pushed_at": "2026-12-21T02:41:33Z"
     },
     {
       "id": 1434014736,
@@ -48233,6 +48253,31 @@
       "created_at": "2026-11-23T08:16:46Z",
       "updated_at": "2026-11-28T10:28:02Z",
       "pushed_at": "2026-11-23T08:17:44Z"
+    },
+    {
+      "id": 1504825777,
+      "name": "PS5-Kraken-Jailbreak",
+      "full_name": "MotoSquid/PS5-Kraken-Jailbreak",
+      "description": "Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN",
+      "html_url": "https://github.com/MotoSquid/PS5-Kraken-Jailbreak",
+      "homepage": "https://github.com/MotoSquid/PS5-14.00-Debug-Menu",
+      "stars": 83,
+      "forks": 10,
+      "language": "JavaScript",
+      "topics": [
+        "aniketoshen",
+        "homebrew",
+        "inkjet",
+        "jailbreak",
+        "kraken",
+        "ps5",
+        "ps5-1400",
+        "ps5-1410",
+        "ps5-jailbreak"
+      ],
+      "created_at": "2026-12-20T21:00:44Z",
+      "updated_at": "2026-12-22T13:47:41Z",
+      "pushed_at": "2026-12-22T13:31:15Z"
     },
     {
       "id": 1438683779,
@@ -48674,26 +48719,6 @@
       "created_at": "2026-11-27T08:09:40Z",
       "updated_at": "2026-12-03T11:01:35Z",
       "pushed_at": "2026-11-27T08:11:10Z"
-    },
-    {
-      "id": 1500154342,
-      "name": "open_grand",
-      "full_name": "o-zhu/open_grand",
-      "description": "An 88-key concert grand you can play and explore in your browser, online or offline.",
-      "html_url": "https://github.com/o-zhu/open_grand",
-      "homepage": "https://open-grand.zhuou557737.chatgpt.site/",
-      "stars": 81,
-      "forks": 15,
-      "language": "JavaScript",
-      "topics": [
-        "midi",
-        "physical-modeling",
-        "piano",
-        "web-audio"
-      ],
-      "created_at": "2026-12-17T04:32:29Z",
-      "updated_at": "2026-12-22T05:14:00Z",
-      "pushed_at": "2026-12-21T20:11:30Z"
     },
     {
       "id": 1467050013,
@@ -49502,6 +49527,42 @@
       "pushed_at": "2026-10-29T04:31:09Z"
     },
     {
+      "id": 1498919074,
+      "name": "awesome-free-ai",
+      "full_name": "yanstd888/awesome-free-ai",
+      "description": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+      "html_url": "https://github.com/yanstd888/awesome-free-ai",
+      "homepage": "https://awesome-free-ai.yanstd.dev/",
+      "stars": 72,
+      "forks": 12,
+      "language": "JavaScript",
+      "topics": [
+        "ai-coding",
+        "ai-tools",
+        "awesome",
+        "awesome-list",
+        "chatgpt-alternative",
+        "deepseek",
+        "free-ai",
+        "free-ai-tools",
+        "free-api",
+        "free-gpu",
+        "free-llm",
+        "free-llm-api",
+        "gemini",
+        "generative-ai",
+        "image-generation",
+        "llm",
+        "llm-api",
+        "openai-compatible",
+        "text-to-speech",
+        "video-generation"
+      ],
+      "created_at": "2026-12-16T08:07:48Z",
+      "updated_at": "2026-12-22T13:34:00Z",
+      "pushed_at": "2026-12-22T12:58:37Z"
+    },
+    {
       "id": 1375750028,
       "name": "jgrep",
       "full_name": "keltokhy/jgrep",
@@ -49722,42 +49783,6 @@
       "created_at": "2026-12-07T10:45:30Z",
       "updated_at": "2026-12-12T10:34:41Z",
       "pushed_at": "2026-12-07T10:46:05Z"
-    },
-    {
-      "id": 1498919074,
-      "name": "awesome-free-ai",
-      "full_name": "yanstd888/awesome-free-ai",
-      "description": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
-      "html_url": "https://github.com/yanstd888/awesome-free-ai",
-      "homepage": "https://awesome-free-ai.yanstd.dev/",
-      "stars": 71,
-      "forks": 10,
-      "language": "JavaScript",
-      "topics": [
-        "ai-coding",
-        "ai-tools",
-        "awesome",
-        "awesome-list",
-        "chatgpt-alternative",
-        "deepseek",
-        "free-ai",
-        "free-ai-tools",
-        "free-api",
-        "free-gpu",
-        "free-llm",
-        "free-llm-api",
-        "gemini",
-        "generative-ai",
-        "image-generation",
-        "llm",
-        "llm-api",
-        "openai-compatible",
-        "text-to-speech",
-        "video-generation"
-      ],
-      "created_at": "2026-12-16T08:07:48Z",
-      "updated_at": "2026-12-21T21:49:45Z",
-      "pushed_at": "2026-12-21T19:01:18Z"
     },
     {
       "id": 1392901645,
@@ -50588,7 +50613,7 @@
       "html_url": "https://github.com/4Lexsss/mrz-parser-js",
       "homepage": null,
       "stars": 68,
-      "forks": 68,
+      "forks": 67,
       "language": "JavaScript",
       "topics": [
         "biometrics",
@@ -54006,7 +54031,7 @@
       ],
       "created_at": "2026-12-21T12:43:36Z",
       "updated_at": "2026-12-22T05:32:31Z",
-      "pushed_at": "2026-12-22T04:40:33Z"
+      "pushed_at": "2026-12-22T12:39:16Z"
     },
     {
       "id": 1412855958,
@@ -54813,6 +54838,27 @@
       "created_at": "2026-12-02T19:46:34Z",
       "updated_at": "2026-12-02T22:07:04Z",
       "pushed_at": "2026-12-02T19:46:44Z"
+    },
+    {
+      "id": 1498998164,
+      "name": "coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era",
+      "full_name": "sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era",
+      "description": "New to virtual cards and tired of seeing card declined on global AI and shopping sites? Here is the ultimate plain-English beginner's cheat sheet covering how CoreGold works, every scenario you can use it for, and how to set up your first card in 3 minutes.",
+      "html_url": "https://github.com/sahinmola5-rgb/coregold-usdt-vcc-complete-beginners-cheat-sheet-virtual-cards-ai-era",
+      "homepage": "https://app.coregold.io/signup?invite_code=ADvlj9b",
+      "stars": 43,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "ai",
+        "app",
+        "cards",
+        "coregold",
+        "vcc"
+      ],
+      "created_at": "2026-12-16T09:20:33Z",
+      "updated_at": "2026-12-22T10:25:22Z",
+      "pushed_at": "2026-12-16T09:21:35Z"
     },
     {
       "id": 1382441164,
