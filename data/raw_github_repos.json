@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/24 01:06:07",
-  "total_repos": 2304,
+  "fetched_at": "2026/12/24 06:42:17",
+  "total_repos": 2308,
   "repos": [
     {
       "id": 1476474556,
@@ -1420,6 +1420,32 @@
       "pushed_at": "2026-12-15T03:49:27Z"
     },
     {
+      "id": 1504807038,
+      "name": "NemesIIS-Mitigation",
+      "full_name": "cicinauramaya/NemesIIS-Mitigation",
+      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "homepage": null,
+      "stars": 544,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis",
+        "mitigation",
+        "nemesiis",
+        "powershell",
+        "security-hardening",
+        "vulnerability-remediation",
+        "windows-server"
+      ],
+      "created_at": "2026-12-20T20:36:23Z",
+      "updated_at": "2026-12-23T18:53:00Z",
+      "pushed_at": "2026-12-23T05:45:07Z"
+    },
+    {
       "id": 1455815512,
       "name": "FFmpeg-GUI-Editor-Windows",
       "full_name": "DevedevT/FFmpeg-GUI-Editor-Windows",
@@ -1454,32 +1480,6 @@
       "created_at": "2026-11-12T20:49:07Z",
       "updated_at": "2026-11-13T19:52:21Z",
       "pushed_at": "2026-11-13T09:24:36Z"
-    },
-    {
-      "id": 1504807038,
-      "name": "NemesIIS-Mitigation",
-      "full_name": "cicinauramaya/NemesIIS-Mitigation",
-      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
-      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-      "homepage": null,
-      "stars": 537,
-      "forks": 0,
-      "language": null,
-      "topics": [
-        "aspnet",
-        "cve-2026-105519",
-        "cve-2026-142748",
-        "iis",
-        "mitigation",
-        "nemesiis",
-        "powershell",
-        "security-hardening",
-        "vulnerability-remediation",
-        "windows-server"
-      ],
-      "created_at": "2026-12-20T20:36:23Z",
-      "updated_at": "2026-12-23T16:55:15Z",
-      "pushed_at": "2026-12-23T05:45:07Z"
     },
     {
       "id": 1377938409,
@@ -1902,6 +1902,42 @@
       "pushed_at": "2026-10-21T14:49:16Z"
     },
     {
+      "id": 1505568610,
+      "name": "Madify",
+      "full_name": "madriztra/Madify",
+      "description": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
+      "html_url": "https://github.com/madriztra/Madify",
+      "homepage": "https://getmadify.github.io",
+      "stars": 506,
+      "forks": 28,
+      "language": null,
+      "topics": [
+        "adblock",
+        "browser",
+        "browser-app",
+        "chromium",
+        "desktop-app",
+        "dns-over-https",
+        "lightweight",
+        "privacy",
+        "private-browser",
+        "rust",
+        "rust-lang",
+        "themes",
+        "web-browser",
+        "webview2",
+        "win32",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app",
+        "windows-desktop"
+      ],
+      "created_at": "2026-12-21T11:48:14Z",
+      "updated_at": "2026-12-23T21:29:29Z",
+      "pushed_at": "2026-12-23T14:26:24Z"
+    },
+    {
       "id": 1425063138,
       "name": "opentrap",
       "full_name": "opentrap/opentrap",
@@ -2175,6 +2211,25 @@
       "pushed_at": "2026-10-31T01:34:42Z"
     },
     {
+      "id": 1504983209,
+      "name": "webxtract",
+      "full_name": "taehnkim/webxtract",
+      "description": "",
+      "html_url": "https://github.com/taehnkim/webxtract",
+      "homepage": "https://webxtract.taekim.dev",
+      "stars": 494,
+      "forks": 30,
+      "language": "JavaScript",
+      "topics": [
+        "html",
+        "ml",
+        "parser"
+      ],
+      "created_at": "2026-12-21T00:55:36Z",
+      "updated_at": "2026-12-23T22:24:20Z",
+      "pushed_at": "2026-12-23T22:25:40Z"
+    },
+    {
       "id": 1492299338,
       "name": "awesome-muse-prompts",
       "full_name": "museaigen/awesome-muse-prompts",
@@ -2196,42 +2251,6 @@
       "created_at": "2026-12-11T06:47:32Z",
       "updated_at": "2026-12-17T22:48:14Z",
       "pushed_at": "2026-12-17T06:10:22Z"
-    },
-    {
-      "id": 1505568610,
-      "name": "Madify",
-      "full_name": "madriztra/Madify",
-      "description": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
-      "html_url": "https://github.com/madriztra/Madify",
-      "homepage": "https://getmadify.github.io",
-      "stars": 493,
-      "forks": 29,
-      "language": null,
-      "topics": [
-        "adblock",
-        "browser",
-        "browser-app",
-        "chromium",
-        "desktop-app",
-        "dns-over-https",
-        "lightweight",
-        "privacy",
-        "private-browser",
-        "rust",
-        "rust-lang",
-        "themes",
-        "web-browser",
-        "webview2",
-        "win32",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-app",
-        "windows-desktop"
-      ],
-      "created_at": "2026-12-21T11:48:14Z",
-      "updated_at": "2026-12-23T16:58:35Z",
-      "pushed_at": "2026-12-23T14:26:24Z"
     },
     {
       "id": 1455747754,
@@ -2268,6 +2287,29 @@
       "created_at": "2026-11-12T19:36:26Z",
       "updated_at": "2026-11-16T18:16:50Z",
       "pushed_at": "2026-11-15T13:29:56Z"
+    },
+    {
+      "id": 1501245021,
+      "name": "ai-motion-studio",
+      "full_name": "gmidave/ai-motion-studio",
+      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "html_url": "https://github.com/gmidave/ai-motion-studio",
+      "homepage": "https://x.com/GMIDave",
+      "stars": 492,
+      "forks": 65,
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "coding-agents",
+        "manim",
+        "motion-graphics",
+        "remotion",
+        "threejs",
+        "video-editing"
+      ],
+      "created_at": "2026-12-17T21:32:42Z",
+      "updated_at": "2026-12-23T21:56:53Z",
+      "pushed_at": "2026-12-17T21:52:35Z"
     },
     {
       "id": 1477145361,
@@ -2409,25 +2451,6 @@
       "created_at": "2026-12-16T04:40:11Z",
       "updated_at": "2026-12-22T20:16:35Z",
       "pushed_at": "2026-12-22T15:07:08Z"
-    },
-    {
-      "id": 1504983209,
-      "name": "webxtract",
-      "full_name": "taehnkim/webxtract",
-      "description": "",
-      "html_url": "https://github.com/taehnkim/webxtract",
-      "homepage": "https://webxtract.taekim.dev",
-      "stars": 485,
-      "forks": 29,
-      "language": "JavaScript",
-      "topics": [
-        "html",
-        "ml",
-        "parser"
-      ],
-      "created_at": "2026-12-21T00:55:36Z",
-      "updated_at": "2026-12-23T16:58:27Z",
-      "pushed_at": "2026-12-23T16:48:44Z"
     },
     {
       "id": 1462968997,
@@ -2587,29 +2610,6 @@
       "created_at": "2026-11-06T20:48:07Z",
       "updated_at": "2026-11-10T09:21:24Z",
       "pushed_at": "2026-11-10T09:21:19Z"
-    },
-    {
-      "id": 1501245021,
-      "name": "ai-motion-studio",
-      "full_name": "gmidave/ai-motion-studio",
-      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-      "html_url": "https://github.com/gmidave/ai-motion-studio",
-      "homepage": "https://x.com/GMIDave",
-      "stars": 481,
-      "forks": 65,
-      "language": "Shell",
-      "topics": [
-        "ai",
-        "coding-agents",
-        "manim",
-        "motion-graphics",
-        "remotion",
-        "threejs",
-        "video-editing"
-      ],
-      "created_at": "2026-12-17T21:32:42Z",
-      "updated_at": "2026-12-23T17:01:45Z",
-      "pushed_at": "2026-12-17T21:52:35Z"
     },
     {
       "id": 1448743796,
@@ -3929,6 +3929,21 @@
       "pushed_at": "2026-12-15T16:28:45Z"
     },
     {
+      "id": 1505624592,
+      "name": "UiUi",
+      "full_name": "ktiays/UiUi",
+      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "html_url": "https://github.com/ktiays/UiUi",
+      "homepage": "https://uikit.even.how",
+      "stars": 428,
+      "forks": 21,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-21T12:38:31Z",
+      "updated_at": "2026-12-23T22:26:18Z",
+      "pushed_at": "2026-12-23T13:00:34Z"
+    },
+    {
       "id": 1425938162,
       "name": "ai-jailbreaks",
       "full_name": "AndreSzymanski15/ai-jailbreaks",
@@ -4040,21 +4055,6 @@
       "created_at": "2026-11-02T01:09:22Z",
       "updated_at": "2026-11-08T22:19:55Z",
       "pushed_at": "2026-11-08T05:23:03Z"
-    },
-    {
-      "id": 1505624592,
-      "name": "UiUi",
-      "full_name": "ktiays/UiUi",
-      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
-      "html_url": "https://github.com/ktiays/UiUi",
-      "homepage": "https://uikit.even.how",
-      "stars": 423,
-      "forks": 21,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-21T12:38:31Z",
-      "updated_at": "2026-12-23T17:05:18Z",
-      "pushed_at": "2026-12-23T13:00:34Z"
     },
     {
       "id": 1466728118,
@@ -8565,7 +8565,7 @@
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-22T22:20:41Z",
-      "updated_at": "2026-12-23T15:54:20Z",
+      "updated_at": "2026-12-23T19:16:23Z",
       "pushed_at": "2026-12-23T16:09:06Z"
     },
     {
@@ -10284,6 +10284,21 @@
       "pushed_at": "2026-12-15T16:06:41Z"
     },
     {
+      "id": 1503809989,
+      "name": "K2XPC",
+      "full_name": "dodoflump/K2XPC",
+      "description": "Killzone 2 running natively on Windows, built on your PC from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+      "html_url": "https://github.com/dodoflump/K2XPC",
+      "homepage": null,
+      "stars": 350,
+      "forks": 11,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-19T23:55:47Z",
+      "updated_at": "2026-12-23T21:54:47Z",
+      "pushed_at": "2026-12-23T07:52:45Z"
+    },
+    {
       "id": 1470133548,
       "name": "f-secure-total",
       "full_name": "jawozniak/f-secure-total",
@@ -11061,21 +11076,6 @@
       "pushed_at": "2026-11-25T11:43:13Z"
     },
     {
-      "id": 1503809989,
-      "name": "K2XPC",
-      "full_name": "dodoflump/K2XPC",
-      "description": "Killzone 2 running natively on Windows, built on your PC from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
-      "html_url": "https://github.com/dodoflump/K2XPC",
-      "homepage": null,
-      "stars": 344,
-      "forks": 8,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-19T23:55:47Z",
-      "updated_at": "2026-12-23T16:54:04Z",
-      "pushed_at": "2026-12-23T07:52:45Z"
-    },
-    {
       "id": 1469969416,
       "name": "nimbus-note",
       "full_name": "merge-wood-patch/nimbus-note",
@@ -11435,6 +11435,21 @@
       "created_at": "2026-11-21T17:10:50Z",
       "updated_at": "2026-11-26T22:57:08Z",
       "pushed_at": "2026-11-27T22:28:12Z"
+    },
+    {
+      "id": 1504013475,
+      "name": "ThreadFit",
+      "full_name": "ycwdjb599-hub/ThreadFit",
+      "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
+      "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
+      "homepage": "https://threadfit-emi.pages.dev/",
+      "stars": 337,
+      "forks": 40,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-20T05:30:44Z",
+      "updated_at": "2026-12-23T19:05:08Z",
+      "pushed_at": "2026-12-22T06:29:51Z"
     },
     {
       "id": 1466561389,
@@ -12680,21 +12695,6 @@
       "created_at": "2026-12-15T22:30:05Z",
       "updated_at": "2026-12-19T11:17:47Z",
       "pushed_at": "2026-12-17T16:50:01Z"
-    },
-    {
-      "id": 1504013475,
-      "name": "ThreadFit",
-      "full_name": "ycwdjb599-hub/ThreadFit",
-      "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
-      "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
-      "homepage": "https://threadfit-emi.pages.dev/",
-      "stars": 333,
-      "forks": 40,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-20T05:30:44Z",
-      "updated_at": "2026-12-23T17:02:03Z",
-      "pushed_at": "2026-12-22T06:29:51Z"
     },
     {
       "id": 1466776168,
@@ -17066,6 +17066,21 @@
       "pushed_at": "2026-11-30T03:48:54Z"
     },
     {
+      "id": 1502932759,
+      "name": "html-canvas",
+      "full_name": "tt-a1i/html-canvas",
+      "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
+      "html_url": "https://github.com/tt-a1i/html-canvas",
+      "homepage": null,
+      "stars": 291,
+      "forks": 20,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-19T06:29:35Z",
+      "updated_at": "2026-12-23T22:10:03Z",
+      "pushed_at": "2026-12-19T10:41:20Z"
+    },
+    {
       "id": 1470151464,
       "name": "peerblock",
       "full_name": "BuildQuietClient/peerblock",
@@ -17298,21 +17313,6 @@
       "created_at": "2026-11-28T16:51:46Z",
       "updated_at": "2026-12-02T10:22:35Z",
       "pushed_at": "2026-11-28T17:17:16Z"
-    },
-    {
-      "id": 1502932759,
-      "name": "html-canvas",
-      "full_name": "tt-a1i/html-canvas",
-      "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
-      "html_url": "https://github.com/tt-a1i/html-canvas",
-      "homepage": null,
-      "stars": 290,
-      "forks": 20,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-19T06:29:35Z",
-      "updated_at": "2026-12-23T16:29:46Z",
-      "pushed_at": "2026-12-19T10:41:20Z"
     },
     {
       "id": 1470079771,
@@ -20709,6 +20709,33 @@
       "pushed_at": "2026-12-15T20:38:49Z"
     },
     {
+      "id": 1500957644,
+      "name": "pixel-barista",
+      "full_name": "cayden970207/pixel-barista",
+      "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
+      "html_url": "https://github.com/cayden970207/pixel-barista",
+      "homepage": null,
+      "stars": 224,
+      "forks": 20,
+      "language": null,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "awesome-list",
+        "claude-code-plugin",
+        "curated-list",
+        "game-dev",
+        "godot4",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "spritesheet"
+      ],
+      "created_at": "2026-12-17T16:52:02Z",
+      "updated_at": "2026-12-23T18:24:58Z",
+      "pushed_at": "2026-12-17T16:58:13Z"
+    },
+    {
       "id": 1439548693,
       "name": "fy-code-animation",
       "full_name": "Akillll-DuoHe/fy-code-animation",
@@ -21215,33 +21242,6 @@
       "created_at": "2026-12-11T09:26:10Z",
       "updated_at": "2026-12-15T13:51:32Z",
       "pushed_at": "2026-12-15T20:38:45Z"
-    },
-    {
-      "id": 1500957644,
-      "name": "pixel-barista",
-      "full_name": "cayden970207/pixel-barista",
-      "description": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
-      "html_url": "https://github.com/cayden970207/pixel-barista",
-      "homepage": null,
-      "stars": 223,
-      "forks": 20,
-      "language": null,
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "awesome-list",
-        "claude-code-plugin",
-        "curated-list",
-        "game-dev",
-        "godot4",
-        "isometric",
-        "nano-banana-3",
-        "pixel-art",
-        "spritesheet"
-      ],
-      "created_at": "2026-12-17T16:52:02Z",
-      "updated_at": "2026-12-23T13:28:03Z",
-      "pushed_at": "2026-12-17T16:58:13Z"
     },
     {
       "id": 1432256203,
@@ -24669,6 +24669,30 @@
       "created_at": "2026-11-25T19:40:48Z",
       "updated_at": "2026-12-01T10:26:33Z",
       "pushed_at": "2026-11-28T18:29:23Z"
+    },
+    {
+      "id": 1508375396,
+      "name": "awesome-geo-benchmarks",
+      "full_name": "Albert-Weasker/awesome-geo-benchmarks",
+      "description": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
+      "html_url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
+      "homepage": "https://niubigeo.ai/research",
+      "stars": 202,
+      "forks": 47,
+      "language": null,
+      "topics": [
+        "ai-search",
+        "ai-visibility",
+        "benchmarks",
+        "dataset",
+        "generative-engine-optimization",
+        "geo",
+        "llm-evaluation",
+        "seo"
+      ],
+      "created_at": "2026-12-23T08:49:07Z",
+      "updated_at": "2026-12-23T22:11:22Z",
+      "pushed_at": "2026-12-23T09:43:31Z"
     },
     {
       "id": 1482827598,
@@ -29296,8 +29320,8 @@
         "webrtc"
       ],
       "created_at": "2026-12-18T20:43:01Z",
-      "updated_at": "2026-12-23T15:57:56Z",
-      "pushed_at": "2026-12-23T14:40:30Z"
+      "updated_at": "2026-12-23T20:20:53Z",
+      "pushed_at": "2026-12-23T22:07:31Z"
     },
     {
       "id": 1419705266,
@@ -29328,6 +29352,31 @@
       "created_at": "2026-11-26T10:34:21Z",
       "updated_at": "2026-12-01T13:36:43Z",
       "pushed_at": "2026-11-27T00:48:56Z"
+    },
+    {
+      "id": 1501148489,
+      "name": "mazat",
+      "full_name": "maravillalabs/mazat",
+      "description": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
+      "html_url": "https://github.com/maravillalabs/mazat",
+      "homepage": "https://mazat.maravilla.fun/",
+      "stars": 184,
+      "forks": 44,
+      "language": "JavaScript",
+      "topics": [
+        "anime",
+        "avatar",
+        "character-editor",
+        "game-development",
+        "mcp",
+        "mtoon",
+        "threejs",
+        "vrm",
+        "webgl"
+      ],
+      "created_at": "2026-12-17T19:47:13Z",
+      "updated_at": "2026-12-23T21:42:48Z",
+      "pushed_at": "2026-12-21T00:34:35Z"
     },
     {
       "id": 1387387974,
@@ -29584,31 +29633,6 @@
       "created_at": "2026-12-14T00:32:41Z",
       "updated_at": "2026-12-17T04:37:47Z",
       "pushed_at": "2026-12-14T00:33:32Z"
-    },
-    {
-      "id": 1501148489,
-      "name": "mazat",
-      "full_name": "maravillalabs/mazat",
-      "description": "Anime-style 3D character editor for games. Edit VRM 1.0 avatars in a browser, on desktop, or with an AI agent.",
-      "html_url": "https://github.com/maravillalabs/mazat",
-      "homepage": "https://mazat.maravilla.fun/",
-      "stars": 180,
-      "forks": 45,
-      "language": "JavaScript",
-      "topics": [
-        "anime",
-        "avatar",
-        "character-editor",
-        "game-development",
-        "mcp",
-        "mtoon",
-        "threejs",
-        "vrm",
-        "webgl"
-      ],
-      "created_at": "2026-12-17T19:47:13Z",
-      "updated_at": "2026-12-23T15:21:43Z",
-      "pushed_at": "2026-12-21T00:34:35Z"
     },
     {
       "id": 1431599449,
@@ -30603,30 +30627,6 @@
       "pushed_at": "2026-12-13T02:09:55Z"
     },
     {
-      "id": 1508375396,
-      "name": "awesome-geo-benchmarks",
-      "full_name": "Albert-Weasker/awesome-geo-benchmarks",
-      "description": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
-      "html_url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
-      "homepage": "https://niubigeo.ai/research",
-      "stars": 174,
-      "forks": 47,
-      "language": null,
-      "topics": [
-        "ai-search",
-        "ai-visibility",
-        "benchmarks",
-        "dataset",
-        "generative-engine-optimization",
-        "geo",
-        "llm-evaluation",
-        "seo"
-      ],
-      "created_at": "2026-12-23T08:49:07Z",
-      "updated_at": "2026-12-23T16:59:50Z",
-      "pushed_at": "2026-12-23T09:43:31Z"
-    },
-    {
       "id": 1473607997,
       "name": "ai-nsfw-art-generator",
       "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
@@ -30894,6 +30894,32 @@
       "created_at": "2026-11-24T12:35:16Z",
       "updated_at": "2026-11-25T23:46:00Z",
       "pushed_at": "2026-11-25T11:55:51Z"
+    },
+    {
+      "id": 1506789433,
+      "name": "PawMuse",
+      "full_name": "ConnorAILaurent/PawMuse",
+      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "html_url": "https://github.com/ConnorAILaurent/PawMuse",
+      "homepage": "https://pawmuse.feixucoffee.xyz",
+      "stars": 170,
+      "forks": 16,
+      "language": null,
+      "topics": [
+        "3d-pet",
+        "ai-agent",
+        "ai-desktop-pet",
+        "desktop-companion",
+        "indie-app",
+        "macos",
+        "productivity",
+        "tauri",
+        "threejs",
+        "windows"
+      ],
+      "created_at": "2026-12-22T08:07:57Z",
+      "updated_at": "2026-12-23T22:40:42Z",
+      "pushed_at": "2026-12-23T20:58:13Z"
     },
     {
       "id": 1499901270,
@@ -33179,7 +33205,7 @@
       "html_url": "https://github.com/TKY-27/gemini-web-bridge",
       "homepage": null,
       "stars": 157,
-      "forks": 9,
+      "forks": 10,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -34664,6 +34690,21 @@
       "created_at": "2026-11-06T14:25:34Z",
       "updated_at": "2026-11-12T11:00:25Z",
       "pushed_at": "2026-11-12T20:03:18Z"
+    },
+    {
+      "id": 1508604490,
+      "name": "talktofit-3d-exercises",
+      "full_name": "cihataykas/talktofit-3d-exercises",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "homepage": "https://cihataykas.github.io/talktofit-3d-exercises/",
+      "stars": 150,
+      "forks": 18,
+      "language": "Kotlin",
+      "topics": [],
+      "created_at": "2026-12-23T12:08:43Z",
+      "updated_at": "2026-12-23T22:39:26Z",
+      "pushed_at": "2026-12-23T17:45:29Z"
     },
     {
       "id": 1418592001,
@@ -36862,7 +36903,7 @@
       ],
       "created_at": "2026-12-18T18:47:07Z",
       "updated_at": "2026-12-22T23:50:53Z",
-      "pushed_at": "2026-12-23T16:09:55Z"
+      "pushed_at": "2026-12-23T21:44:45Z"
     },
     {
       "id": 1427871238,
@@ -36952,7 +36993,7 @@
       ],
       "created_at": "2026-12-18T18:48:37Z",
       "updated_at": "2026-12-22T23:51:25Z",
-      "pushed_at": "2026-12-23T16:17:25Z"
+      "pushed_at": "2026-12-23T21:49:02Z"
     },
     {
       "id": 1504294197,
@@ -36962,12 +37003,12 @@
       "html_url": "https://github.com/DenisSergeevitch/whales2human",
       "homepage": null,
       "stars": 136,
-      "forks": 169,
+      "forks": 178,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-20T11:37:39Z",
       "updated_at": "2026-12-23T16:59:38Z",
-      "pushed_at": "2026-12-23T07:31:17Z"
+      "pushed_at": "2026-12-23T22:40:30Z"
     },
     {
       "id": 1457677646,
@@ -37124,7 +37165,7 @@
       ],
       "created_at": "2026-12-18T21:38:03Z",
       "updated_at": "2026-12-18T23:25:58Z",
-      "pushed_at": "2026-12-23T16:23:37Z"
+      "pushed_at": "2026-12-23T21:51:27Z"
     },
     {
       "id": 1502401206,
@@ -37141,7 +37182,7 @@
       ],
       "created_at": "2026-12-18T18:15:53Z",
       "updated_at": "2026-12-18T23:26:52Z",
-      "pushed_at": "2026-12-23T16:19:52Z"
+      "pushed_at": "2026-12-23T21:50:27Z"
     },
     {
       "id": 1502398729,
@@ -37161,7 +37202,7 @@
       ],
       "created_at": "2026-12-18T18:13:28Z",
       "updated_at": "2026-12-18T23:25:04Z",
-      "pushed_at": "2026-12-23T14:33:56Z"
+      "pushed_at": "2026-12-23T20:22:12Z"
     },
     {
       "id": 1502392488,
@@ -37178,7 +37219,7 @@
       ],
       "created_at": "2026-12-18T18:07:47Z",
       "updated_at": "2026-12-18T23:25:06Z",
-      "pushed_at": "2026-12-23T16:24:54Z"
+      "pushed_at": "2026-12-23T21:52:03Z"
     },
     {
       "id": 1502588386,
@@ -37212,7 +37253,7 @@
       ],
       "created_at": "2026-12-18T21:45:15Z",
       "updated_at": "2026-12-18T23:25:09Z",
-      "pushed_at": "2026-12-23T16:22:36Z"
+      "pushed_at": "2026-12-23T21:51:16Z"
     },
     {
       "id": 1502423563,
@@ -37238,7 +37279,7 @@
       ],
       "created_at": "2026-12-18T18:38:10Z",
       "updated_at": "2026-12-18T23:24:27Z",
-      "pushed_at": "2026-12-23T09:47:38Z"
+      "pushed_at": "2026-12-23T17:09:32Z"
     },
     {
       "id": 1502583895,
@@ -37260,7 +37301,7 @@
       ],
       "created_at": "2026-12-18T21:39:57Z",
       "updated_at": "2026-12-18T23:25:10Z",
-      "pushed_at": "2026-12-23T16:17:57Z"
+      "pushed_at": "2026-12-23T21:49:02Z"
     },
     {
       "id": 1502455281,
@@ -37286,7 +37327,7 @@
       ],
       "created_at": "2026-12-18T19:11:05Z",
       "updated_at": "2026-12-18T23:25:21Z",
-      "pushed_at": "2026-12-23T11:10:53Z"
+      "pushed_at": "2026-12-23T18:40:32Z"
     },
     {
       "id": 1502438186,
@@ -37308,7 +37349,7 @@
       ],
       "created_at": "2026-12-18T18:53:18Z",
       "updated_at": "2026-12-18T23:26:24Z",
-      "pushed_at": "2026-12-23T14:35:38Z"
+      "pushed_at": "2026-12-23T20:23:34Z"
     },
     {
       "id": 1502588977,
@@ -37338,7 +37379,7 @@
       ],
       "created_at": "2026-12-18T21:46:02Z",
       "updated_at": "2026-12-18T23:23:44Z",
-      "pushed_at": "2026-12-23T16:13:58Z"
+      "pushed_at": "2026-12-23T21:47:17Z"
     },
     {
       "id": 1502599352,
@@ -37358,7 +37399,7 @@
       ],
       "created_at": "2026-12-18T21:59:08Z",
       "updated_at": "2026-12-18T23:25:45Z",
-      "pushed_at": "2026-12-23T15:36:42Z"
+      "pushed_at": "2026-12-23T20:58:24Z"
     },
     {
       "id": 1502416092,
@@ -37383,7 +37424,7 @@
       ],
       "created_at": "2026-12-18T18:30:29Z",
       "updated_at": "2026-12-18T23:26:00Z",
-      "pushed_at": "2026-12-23T09:47:29Z"
+      "pushed_at": "2026-12-23T17:09:42Z"
     },
     {
       "id": 1386719155,
@@ -40169,6 +40210,29 @@
       "pushed_at": "2026-12-09T05:06:14Z"
     },
     {
+      "id": 1500997839,
+      "name": "raysynapse",
+      "full_name": "georgevibing/raysynapse",
+      "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
+      "html_url": "https://github.com/georgevibing/raysynapse",
+      "homepage": "https://raysynapse.com",
+      "stars": 116,
+      "forks": 18,
+      "language": "C++",
+      "topics": [
+        "cpp23",
+        "direct3d12",
+        "gltf",
+        "renderer",
+        "slang",
+        "wasm",
+        "webgpu"
+      ],
+      "created_at": "2026-12-17T17:26:32Z",
+      "updated_at": "2026-12-23T22:04:13Z",
+      "pushed_at": "2026-12-23T22:38:19Z"
+    },
+    {
       "id": 1404682975,
       "name": "VB6",
       "full_name": "wieslawsoltes/VB6",
@@ -41243,27 +41307,28 @@
       "pushed_at": "2026-12-09T22:05:07Z"
     },
     {
-      "id": 1500997839,
-      "name": "raysynapse",
-      "full_name": "georgevibing/raysynapse",
-      "description": "A modular C++23 renderer for Direct3D 12 and WebGPU with a standalone model viewer and shared Slang shaders.",
-      "html_url": "https://github.com/georgevibing/raysynapse",
-      "homepage": "https://raysynapse.com",
+      "id": 1508447971,
+      "name": "grove",
+      "full_name": "charles-grove/grove",
+      "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
+      "html_url": "https://github.com/charles-grove/grove",
+      "homepage": "https://grovely.xyz",
       "stars": 111,
-      "forks": 17,
-      "language": "C++",
+      "forks": 0,
+      "language": "TypeScript",
       "topics": [
-        "cpp23",
-        "direct3d12",
-        "gltf",
-        "renderer",
-        "slang",
-        "wasm",
-        "webgpu"
+        "ai",
+        "ai-agents",
+        "ai-assistant",
+        "mcp",
+        "nextjs",
+        "robinhood-chain",
+        "rust",
+        "typescript"
       ],
-      "created_at": "2026-12-17T17:26:32Z",
-      "updated_at": "2026-12-23T16:59:45Z",
-      "pushed_at": "2026-12-23T16:54:42Z"
+      "created_at": "2026-12-23T09:50:32Z",
+      "updated_at": "2026-12-23T22:35:30Z",
+      "pushed_at": "2026-12-23T11:40:58Z"
     },
     {
       "id": 1507112964,
@@ -41605,30 +41670,6 @@
       "created_at": "2026-12-16T08:17:18Z",
       "updated_at": "2026-12-22T17:42:03Z",
       "pushed_at": "2026-12-20T09:03:52Z"
-    },
-    {
-      "id": 1508447971,
-      "name": "grove",
-      "full_name": "charles-grove/grove",
-      "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
-      "html_url": "https://github.com/charles-grove/grove",
-      "homepage": "https://grovely.xyz",
-      "stars": 110,
-      "forks": 0,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-assistant",
-        "mcp",
-        "nextjs",
-        "robinhood-chain",
-        "rust",
-        "typescript"
-      ],
-      "created_at": "2026-12-23T09:50:32Z",
-      "updated_at": "2026-12-23T16:58:17Z",
-      "pushed_at": "2026-12-23T11:40:58Z"
     },
     {
       "id": 1387885716,
@@ -43348,32 +43389,6 @@
       "pushed_at": "2026-12-12T06:25:43Z"
     },
     {
-      "id": 1506789433,
-      "name": "PawMuse",
-      "full_name": "ConnorAILaurent/PawMuse",
-      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
-      "html_url": "https://github.com/ConnorAILaurent/PawMuse",
-      "homepage": "https://pawmuse.feixucoffee.xyz",
-      "stars": 103,
-      "forks": 11,
-      "language": null,
-      "topics": [
-        "3d-pet",
-        "ai-agent",
-        "ai-desktop-pet",
-        "desktop-companion",
-        "indie-app",
-        "macos",
-        "productivity",
-        "tauri",
-        "threejs",
-        "windows"
-      ],
-      "created_at": "2026-12-22T08:07:57Z",
-      "updated_at": "2026-12-23T17:05:56Z",
-      "pushed_at": "2026-12-23T16:03:55Z"
-    },
-    {
       "id": 1446135312,
       "name": "ork",
       "full_name": "orkbot-run/ork",
@@ -44674,6 +44689,31 @@
       "pushed_at": "2026-12-22T20:23:15Z"
     },
     {
+      "id": 1504825777,
+      "name": "PS5-Kraken-Jailbreak",
+      "full_name": "MotoSquid/PS5-Kraken-Jailbreak",
+      "description": "Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN",
+      "html_url": "https://github.com/MotoSquid/PS5-Kraken-Jailbreak",
+      "homepage": "https://github.com/MotoSquid/PS5-14.00-Debug-Menu",
+      "stars": 101,
+      "forks": 10,
+      "language": "JavaScript",
+      "topics": [
+        "aniketoshen",
+        "homebrew",
+        "inkjet",
+        "jailbreak",
+        "kraken",
+        "ps5",
+        "ps5-1400",
+        "ps5-1410",
+        "ps5-jailbreak"
+      ],
+      "created_at": "2026-12-20T21:00:44Z",
+      "updated_at": "2026-12-23T17:46:45Z",
+      "pushed_at": "2026-12-23T22:13:37Z"
+    },
+    {
       "id": 1405556648,
       "name": "Cinebench",
       "full_name": "sensationviceroyvolt/Cinebench",
@@ -45355,31 +45395,6 @@
       "created_at": "2026-12-16T00:36:44Z",
       "updated_at": "2026-12-22T18:52:22Z",
       "pushed_at": "2026-12-16T01:40:40Z"
-    },
-    {
-      "id": 1504825777,
-      "name": "PS5-Kraken-Jailbreak",
-      "full_name": "MotoSquid/PS5-Kraken-Jailbreak",
-      "description": "Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN",
-      "html_url": "https://github.com/MotoSquid/PS5-Kraken-Jailbreak",
-      "homepage": "https://github.com/MotoSquid/PS5-14.00-Debug-Menu",
-      "stars": 100,
-      "forks": 10,
-      "language": "JavaScript",
-      "topics": [
-        "aniketoshen",
-        "homebrew",
-        "inkjet",
-        "jailbreak",
-        "kraken",
-        "ps5",
-        "ps5-1400",
-        "ps5-1410",
-        "ps5-jailbreak"
-      ],
-      "created_at": "2026-12-20T21:00:44Z",
-      "updated_at": "2026-12-23T16:29:28Z",
-      "pushed_at": "2026-12-23T07:48:29Z"
     },
     {
       "id": 1438082267,
@@ -46422,6 +46437,21 @@
       "pushed_at": "2026-12-10T22:27:04Z"
     },
     {
+      "id": 1503781860,
+      "name": "Mortal-Kombat-Platinum",
+      "full_name": "VistaLargaGames/Mortal-Kombat-Platinum",
+      "description": "An unofficial Mortal Kombat fan project with HD fighters, rebuilt arenas, and local and online matches for Windows, macOS, iOS, and Android.",
+      "html_url": "https://github.com/VistaLargaGames/Mortal-Kombat-Platinum",
+      "homepage": null,
+      "stars": 94,
+      "forks": 1,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-19T23:11:03Z",
+      "updated_at": "2026-12-23T20:12:43Z",
+      "pushed_at": "2026-12-23T15:28:51Z"
+    },
+    {
       "id": 1436043653,
       "name": "Cisco-Webex-Download",
       "full_name": "wbx-tools/Cisco-Webex-Download",
@@ -46817,6 +46847,37 @@
       "pushed_at": "2026-12-04T14:47:17Z"
     },
     {
+      "id": 1503588403,
+      "name": "printer",
+      "full_name": "Naton1/printer",
+      "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.",
+      "html_url": "https://github.com/Naton1/printer",
+      "homepage": null,
+      "stars": 92,
+      "forks": 19,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "algorithmic-trading",
+        "alpaca",
+        "autonomous-agents",
+        "claude",
+        "kalshi",
+        "llm",
+        "llm-agents",
+        "mcp",
+        "openai",
+        "paper-trading",
+        "prediction-markets",
+        "python",
+        "self-hosted",
+        "trading-bot"
+      ],
+      "created_at": "2026-12-19T18:49:12Z",
+      "updated_at": "2026-12-23T20:33:13Z",
+      "pushed_at": "2026-12-23T01:10:20Z"
+    },
+    {
       "id": 1459154087,
       "name": "obs-streamer-stack",
       "full_name": "OceanGlimpse/obs-streamer-stack",
@@ -46860,7 +46921,7 @@
       "html_url": "https://github.com/o-zhu/open_grand",
       "homepage": "https://open-grand.zhuou557737.chatgpt.site/",
       "stars": 91,
-      "forks": 18,
+      "forks": 19,
       "language": "JavaScript",
       "topics": [
         "midi",
@@ -46964,37 +47025,6 @@
       "created_at": "2026-12-04T06:40:40Z",
       "updated_at": "2026-12-06T19:23:32Z",
       "pushed_at": "2026-12-04T06:43:44Z"
-    },
-    {
-      "id": 1503588403,
-      "name": "printer",
-      "full_name": "Naton1/printer",
-      "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.",
-      "html_url": "https://github.com/Naton1/printer",
-      "homepage": null,
-      "stars": 90,
-      "forks": 19,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "algorithmic-trading",
-        "alpaca",
-        "autonomous-agents",
-        "claude",
-        "kalshi",
-        "llm",
-        "llm-agents",
-        "mcp",
-        "openai",
-        "paper-trading",
-        "prediction-markets",
-        "python",
-        "self-hosted",
-        "trading-bot"
-      ],
-      "created_at": "2026-12-19T18:49:12Z",
-      "updated_at": "2026-12-22T21:26:13Z",
-      "pushed_at": "2026-12-23T01:10:20Z"
     },
     {
       "id": 1399029726,
@@ -47768,21 +47798,6 @@
       "created_at": "2026-12-08T18:20:40Z",
       "updated_at": "2026-12-12T13:08:25Z",
       "pushed_at": "2026-12-13T13:25:48Z"
-    },
-    {
-      "id": 1503781860,
-      "name": "Mortal-Kombat-Platinum",
-      "full_name": "VistaLargaGames/Mortal-Kombat-Platinum",
-      "description": "An unofficial Mortal Kombat fan project with HD fighters, rebuilt arenas, and local and online matches for Windows, macOS, iOS, and Android.",
-      "html_url": "https://github.com/VistaLargaGames/Mortal-Kombat-Platinum",
-      "homepage": null,
-      "stars": 86,
-      "forks": 1,
-      "language": null,
-      "topics": [],
-      "created_at": "2026-12-19T23:11:03Z",
-      "updated_at": "2026-12-22T23:03:03Z",
-      "pushed_at": "2026-12-21T23:08:57Z"
     },
     {
       "id": 1434014666,
@@ -51077,7 +51092,7 @@
       "html_url": "https://github.com/4Lexsss/mrz-parser-js",
       "homepage": null,
       "stars": 67,
-      "forks": 65,
+      "forks": 64,
       "language": "JavaScript",
       "topics": [
         "biometrics",
@@ -51186,7 +51201,7 @@
       "html_url": "https://github.com/8wmakosKmx2/mrz-test-data-generator",
       "homepage": null,
       "stars": 66,
-      "forks": 66,
+      "forks": 65,
       "language": "Python",
       "topics": [
         "biometrics",
@@ -51426,6 +51441,42 @@
       "pushed_at": "2026-12-22T03:43:49Z"
     },
     {
+      "id": 1507835289,
+      "name": "bolt-diy",
+      "full_name": "jerryansari1992/bolt-diy",
+      "description": "For makers building custom hardware, Bolt Diy is the Windows app that turns assembly steps into guided interactive build instructions.",
+      "html_url": "https://github.com/jerryansari1992/bolt-diy",
+      "homepage": "https://jerryansari1992.github.io/bolt-diy/",
+      "stars": 66,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "bolt",
+        "bolt-diy",
+        "bolt-diy-advanced-tutorial",
+        "bolt-diy-basics",
+        "bolt-diy-for-beginners",
+        "bolt-diy-new-version",
+        "bolt-diy-review",
+        "bolt-diy-setup-guide",
+        "bolt-diy-tutorial",
+        "bolt-diy-workflow-tips",
+        "chatbot",
+        "cms",
+        "developer-tools",
+        "drug-discovery",
+        "neo4j",
+        "remix",
+        "slack",
+        "symfony",
+        "twig",
+        "websocket"
+      ],
+      "created_at": "2026-12-22T22:50:13Z",
+      "updated_at": "2026-12-23T22:41:18Z",
+      "pushed_at": "2026-12-23T00:07:05Z"
+    },
+    {
       "id": 1502301352,
       "name": "passport-mrz-test-generator-js",
       "full_name": "4Lexsss/passport-mrz-test-generator-js",
@@ -51433,7 +51484,7 @@
       "html_url": "https://github.com/4Lexsss/passport-mrz-test-generator-js",
       "homepage": null,
       "stars": 65,
-      "forks": 67,
+      "forks": 66,
       "language": "JavaScript",
       "topics": [
         "biometrics",
@@ -52942,6 +52993,42 @@
       "pushed_at": "2026-12-01T20:56:21Z"
     },
     {
+      "id": 1507837220,
+      "name": "codestory-aide",
+      "full_name": "JIA-ISABELLA/codestory-aide",
+      "description": "Codestory Aide is a code documentation generator for Windows projects. Supports source analysis, inline comment drafting and Markdown output, with repository indexing included.",
+      "html_url": "https://github.com/JIA-ISABELLA/codestory-aide",
+      "homepage": "https://jia-isabella.github.io/codestory-aide/",
+      "stars": 58,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "alternative-to-codestory-aide",
+        "beginner-codestory-aide",
+        "chingu-voyage",
+        "codestory",
+        "codestory-aide",
+        "codestory-aide-advanced-tutorial",
+        "codestory-aide-basics",
+        "codestory-aide-review",
+        "codestory-aide-system-requirements",
+        "codestory-aide-tutorial",
+        "codestory-aide-workflow-tips",
+        "developer-tools",
+        "express",
+        "git",
+        "knowledge-graph",
+        "semantic-search",
+        "static-analysis",
+        "tree-sitter",
+        "vscode-extension",
+        "vuejs2"
+      ],
+      "created_at": "2026-12-22T22:52:19Z",
+      "updated_at": "2026-12-23T22:42:04Z",
+      "pushed_at": "2026-12-23T00:07:15Z"
+    },
+    {
       "id": 1446940366,
       "name": "JennyModMinecraft-rpocket-team",
       "full_name": "FaelVenomvale/JennyModMinecraft-rpocket-team",
@@ -53519,6 +53606,42 @@
       "created_at": "2026-10-05T07:45:07Z",
       "updated_at": "2026-10-11T08:55:36Z",
       "pushed_at": "2026-10-09T05:18:56Z"
+    },
+    {
+      "id": 1507867863,
+      "name": "qodo-cover",
+      "full_name": "reyes973/qodo-cover",
+      "description": "Qodo Cover is a tool that generates unit tests for your code and verifies that they increase coverage.",
+      "html_url": "https://github.com/reyes973/qodo-cover",
+      "homepage": "https://reyes973.github.io/qodo-cover/",
+      "stars": 54,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "beginner-qodo-cover",
+        "code-review",
+        "coding-assistant",
+        "copilot",
+        "cursor",
+        "devtools",
+        "ollama",
+        "pull-request",
+        "qodo",
+        "qodo-cover",
+        "qodo-cover-advanced-tutorial",
+        "qodo-cover-basics",
+        "qodo-cover-desktop",
+        "qodo-cover-installation-guide",
+        "qodo-cover-review",
+        "qodo-cover-tutorial",
+        "qodo-cover-workflow-tips",
+        "testing",
+        "v0",
+        "windsurf"
+      ],
+      "created_at": "2026-12-22T23:29:50Z",
+      "updated_at": "2026-12-23T22:35:05Z",
+      "pushed_at": "2026-12-23T00:08:25Z"
     },
     {
       "id": 1388409097,
@@ -54337,7 +54460,7 @@
       ],
       "created_at": "2026-12-23T01:21:05Z",
       "updated_at": "2026-12-23T03:13:45Z",
-      "pushed_at": "2026-12-23T16:24:34Z"
+      "pushed_at": "2026-12-23T21:52:28Z"
     },
     {
       "id": 1507937891,
@@ -54361,7 +54484,7 @@
       ],
       "created_at": "2026-12-23T01:01:23Z",
       "updated_at": "2026-12-23T03:21:18Z",
-      "pushed_at": "2026-12-23T15:34:02Z"
+      "pushed_at": "2026-12-23T20:58:21Z"
     },
     {
       "id": 1507976490,
