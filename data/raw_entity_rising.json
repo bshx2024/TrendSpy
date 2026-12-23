@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-23T08:41:52.196Z",
+  "fetchedAt": "2026-12-23T17:06:39.574Z",
   "totalEntitiesScanned": 36,
-  "totalRisingQueries": 11669,
+  "totalRisingQueries": 11680,
   "items": [
     {
       "query": "qwen 2.1",
@@ -26,6 +26,17 @@
       "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
+      "query": "openai skydive",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 899300,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "skydive",
       "entity": "openai",
       "entityDisplayName": "OpenAI / ChatGPT",
@@ -35,17 +46,6 @@
       "isBreakout": true,
       "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
       "fetchedAt": "2026-12-23T02:00:35.636Z"
-    },
-    {
-      "query": "openai skydive",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 848800,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "qwen image 2.1",
@@ -202,6 +202,17 @@
       "fetchedAt": "2026-12-17T18:53:21.811Z"
     },
     {
+      "query": "kling ai 4.5",
+      "entity": "kling ai",
+      "entityDisplayName": "快手可灵 (Kling AI)",
+      "category": "AI视频与生图",
+      "value": 440250,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "可灵 Prompts 逆向生成器与创意模板库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "kling 4.5",
       "entity": "kling ai",
       "entityDisplayName": "快手可灵 (Kling AI)",
@@ -244,17 +255,6 @@
       "isBreakout": true,
       "suggestedActionType": "豆包 API 中转接入与衍生应用导航",
       "fetchedAt": "2026-11-03T19:17:29.503Z"
-    },
-    {
-      "query": "kling ai 4.5",
-      "entity": "kling ai",
-      "entityDisplayName": "快手可灵 (Kling AI)",
-      "category": "AI视频与生图",
-      "value": 418150,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "可灵 Prompts 逆向生成器与创意模板库",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "openai dots",
@@ -730,18 +730,18 @@
       "fetchedAt": "2026-10-29T05:01:19.074Z"
     },
     {
-      "query": "anime pixel legends roblox codes",
+      "query": "anime pixel legends codes",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
       "category": "小游戏与泛娱乐",
-      "value": 299050,
+      "value": 300300,
       "formattedGrowth": "Breakout",
       "isBreakout": true,
       "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-20T07:46:23.771Z"
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
-      "query": "anime pixel legends codes",
+      "query": "anime pixel legends roblox codes",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
       "category": "小游戏与泛娱乐",
@@ -1643,6 +1643,17 @@
       "fetchedAt": "2026-10-27T17:45:29.384Z"
     },
     {
+      "query": "deepseek flash 1214",
+      "entity": "deepseek",
+      "entityDisplayName": "DeepSeek",
+      "category": "大语言模型与代码助手",
+      "value": 224850,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "hailuo ai",
       "entity": "runway gen-3",
       "entityDisplayName": "Runway Gen-3",
@@ -1685,17 +1696,6 @@
       "isBreakout": true,
       "suggestedActionType": "豆包 API 中转接入与衍生应用导航",
       "fetchedAt": "2026-10-23T16:45:44.998Z"
-    },
-    {
-      "query": "deepseek flash 1214",
-      "entity": "deepseek",
-      "entityDisplayName": "DeepSeek",
-      "category": "大语言模型与代码助手",
-      "value": 223200,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "qianwen",
@@ -1841,6 +1841,17 @@
       "fetchedAt": "2026-11-11T13:50:45.068Z"
     },
     {
+      "query": "mistral 5 nano",
+      "entity": "mistral ai",
+      "entityDisplayName": "Mistral AI",
+      "category": "大语言模型与代码助手",
+      "value": 210900,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Mistral 本地部署脚本与在线体验壳",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "mistral ai wiki",
       "entity": "mistral ai",
       "entityDisplayName": "Mistral AI",
@@ -1850,17 +1861,6 @@
       "isBreakout": true,
       "suggestedActionType": "Mistral 本地部署脚本与在线体验壳",
       "fetchedAt": "2026-10-18T00:30:13.094Z"
-    },
-    {
-      "query": "mistral 5 nano",
-      "entity": "mistral ai",
-      "entityDisplayName": "Mistral AI",
-      "category": "大语言模型与代码助手",
-      "value": 210450,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Mistral 本地部署脚本与在线体验壳",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "recieptify",
@@ -3253,11 +3253,11 @@
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
       "category": "出海B2C与社媒神器",
-      "value": 143900,
+      "value": 144200,
       "formattedGrowth": "Breakout",
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "medvi health",
@@ -4349,6 +4349,17 @@
       "fetchedAt": "2026-12-06T03:05:04.653Z"
     },
     {
+      "query": "snipe for animals codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 116800,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "bing image creator",
       "entity": "runway gen-3",
       "entityDisplayName": "Runway Gen-3",
@@ -4380,17 +4391,6 @@
       "isBreakout": true,
       "suggestedActionType": ".cursorrules 一键生成器 / BYOK 配置与 API 代理导航",
       "fetchedAt": "2026-11-21T15:59:23.111Z"
-    },
-    {
-      "query": "snipe for animals codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 116150,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "betmgm promo code",
@@ -4855,6 +4855,17 @@
       "fetchedAt": "2026-10-19T12:38:14.342Z"
     },
     {
+      "query": "happywan",
+      "entity": "seedance",
+      "entityDisplayName": "即梦 (Seedance / Dreamina)",
+      "category": "AI视频与生图",
+      "value": 102000,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "即梦/Seedance 工作流与爆款运镜提示词库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "dessa ai",
       "entity": "ai voice",
       "entityDisplayName": "AI 声音与配音克隆",
@@ -4985,17 +4996,6 @@
       "isBreakout": true,
       "suggestedActionType": "Mistral 本地部署脚本与在线体验壳",
       "fetchedAt": "2026-10-26T12:33:04.057Z"
-    },
-    {
-      "query": "happywan",
-      "entity": "seedance",
-      "entityDisplayName": "即梦 (Seedance / Dreamina)",
-      "category": "AI视频与生图",
-      "value": 98850,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "即梦/Seedance 工作流与爆款运镜提示词库",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "replicate",
@@ -5185,6 +5185,17 @@
       "fetchedAt": "2026-10-10T03:21:51.752Z"
     },
     {
+      "query": "anthropic internal ai agents gridlock",
+      "entity": "anthropic",
+      "entityDisplayName": "Anthropic / Claude",
+      "category": "大语言模型与代码助手",
+      "value": 91200,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "super agent",
       "entity": "deepseek",
       "entityDisplayName": "DeepSeek",
@@ -5271,17 +5282,6 @@
       "isBreakout": true,
       "suggestedActionType": "小票皮肤 / 多平台歌单小票打印机",
       "fetchedAt": "2026-11-21T06:20:18.429Z"
-    },
-    {
-      "query": "anthropic internal ai agents gridlock",
-      "entity": "anthropic",
-      "entityDisplayName": "Anthropic / Claude",
-      "category": "大语言模型与代码助手",
-      "value": 88850,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
-      "fetchedAt": "2026-12-22T13:52:22.090Z"
     },
     {
       "query": "ant price",
@@ -5944,6 +5944,17 @@
       "fetchedAt": "2026-10-07T03:20:00.688Z"
     },
     {
+      "query": "higgsfield kling 4.5",
+      "entity": "higgsfield",
+      "entityDisplayName": "Higgsfield AI",
+      "category": "AI视频与生图",
+      "value": 74050,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "爆款镜头风格提示词库 / 免登录极速交付运镜单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "mercor",
       "entity": "cursor ai",
       "entityDisplayName": "Cursor AI",
@@ -6021,6 +6032,28 @@
       "fetchedAt": "2026-11-14T22:09:11.922Z"
     },
     {
+      "query": "anthropic rattle",
+      "entity": "anthropic",
+      "entityDisplayName": "Anthropic / Claude",
+      "category": "大语言模型与代码助手",
+      "value": 72700,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "magi 2",
+      "entity": "seedance",
+      "entityDisplayName": "即梦 (Seedance / Dreamina)",
+      "category": "AI视频与生图",
+      "value": 72600,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "即梦/Seedance 工作流与爆款运镜提示词库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "is kimi antonelli world champion",
       "entity": "kimi",
       "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
@@ -6032,17 +6065,6 @@
       "fetchedAt": "2026-11-22T09:40:18.568Z"
     },
     {
-      "query": "higgsfield kling 4.5",
-      "entity": "higgsfield",
-      "entityDisplayName": "Higgsfield AI",
-      "category": "AI视频与生图",
-      "value": 72350,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "爆款镜头风格提示词库 / 免登录极速交付运镜单页",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
-    },
-    {
       "query": "luma dream machine",
       "entity": "flux ai",
       "entityDisplayName": "Flux.1",
@@ -6052,17 +6074,6 @@
       "isBreakout": true,
       "suggestedActionType": "Flux 在线生图 / LoRA 预设与微调参数字典",
       "fetchedAt": "2026-11-02T20:06:59.214Z"
-    },
-    {
-      "query": "magi 2",
-      "entity": "seedance",
-      "entityDisplayName": "即梦 (Seedance / Dreamina)",
-      "category": "AI视频与生图",
-      "value": 72200,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "即梦/Seedance 工作流与爆款运镜提示词库",
-      "fetchedAt": "2026-12-22T06:00:55.481Z"
     },
     {
       "query": "civit ai",
@@ -6285,6 +6296,17 @@
       "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
+      "query": "roblox build an ai codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 67250,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "ragdoll mma codes roblox",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -6439,17 +6461,6 @@
       "fetchedAt": "2026-12-20T00:36:31.289Z"
     },
     {
-      "query": "anthropic rattle",
-      "entity": "anthropic",
-      "entityDisplayName": "Anthropic / Claude",
-      "category": "大语言模型与代码助手",
-      "value": 65350,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
-      "fetchedAt": "2026-12-22T06:00:55.481Z"
-    },
-    {
       "query": "pet store tycoon roblox codes",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -6538,6 +6549,17 @@
       "fetchedAt": "2026-10-21T23:06:39.372Z"
     },
     {
+      "query": "openai wedding daughter",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 64000,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "build an ai codes roblox",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -6558,17 +6580,6 @@
       "isBreakout": true,
       "suggestedActionType": "小票皮肤 / 多平台歌单小票打印机",
       "fetchedAt": "2026-11-15T05:38:51.725Z"
-    },
-    {
-      "query": "roblox build an ai codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 63550,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-22T06:00:55.481Z"
     },
     {
       "query": "muse wonder",
@@ -6615,6 +6626,17 @@
       "fetchedAt": "2026-12-12T09:17:02.579Z"
     },
     {
+      "query": "roblox build a bank codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 63250,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "minimax h3",
       "entity": "flux ai",
       "entityDisplayName": "Flux.1",
@@ -6626,15 +6648,15 @@
       "fetchedAt": "2026-11-03T01:57:34.540Z"
     },
     {
-      "query": "roblox build a bank codes",
+      "query": "shinobi origins codes",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
       "category": "小游戏与泛娱乐",
-      "value": 62700,
+      "value": 62650,
       "formattedGrowth": "Breakout",
       "isBreakout": true,
       "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-22T20:17:13.960Z"
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "civitai red",
@@ -6780,6 +6802,17 @@
       "fetchedAt": "2026-11-10T09:29:08.614Z"
     },
     {
+      "query": "openai poetry wedding",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 61050,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "posthog careers",
       "entity": "cursor ai",
       "entityDisplayName": "Cursor AI",
@@ -6855,17 +6888,6 @@
       "isBreakout": true,
       "suggestedActionType": "卡牌价格走势追踪与开包模拟器",
       "fetchedAt": "2026-12-04T08:54:47.979Z"
-    },
-    {
-      "query": "openai poetry wedding",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 59400,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
       "query": "meta muse charm",
@@ -7660,6 +7682,17 @@
       "fetchedAt": "2026-11-30T20:58:55.063Z"
     },
     {
+      "query": "what is openai skydive",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 49100,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "roblox loot to forge codes",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -7968,17 +8001,6 @@
       "fetchedAt": "2026-11-08T23:30:54.091Z"
     },
     {
-      "query": "openai wedding daughter",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 47550,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
-    },
-    {
       "query": "taaft ai",
       "entity": "vidu",
       "entityDisplayName": "生数科技 Vidu AI",
@@ -8142,17 +8164,6 @@
       "isBreakout": true,
       "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
       "fetchedAt": "2026-10-29T12:35:26.617Z"
-    },
-    {
-      "query": "what is openai skydive",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 46400,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-22T06:00:55.481Z"
     },
     {
       "query": "shigaku roblox codes",
@@ -8716,6 +8727,17 @@
       "fetchedAt": "2026-11-17T00:05:01.225Z"
     },
     {
+      "query": "kalye roblox codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 42700,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "ragdoll playground roblox codes",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -8736,17 +8758,6 @@
       "isBreakout": true,
       "suggestedActionType": "Qwen 开源模型 WebUI 部署助手与 Prompts 库",
       "fetchedAt": "2026-11-27T13:44:37.712Z"
-    },
-    {
-      "query": "kalye roblox codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 42500,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-20T00:36:31.289Z"
     },
     {
       "query": "undio",
@@ -9222,6 +9233,28 @@
       "fetchedAt": "2026-10-19T12:38:14.342Z"
     },
     {
+      "query": "higgsfield ai isekai",
+      "entity": "higgsfield",
+      "entityDisplayName": "Higgsfield AI",
+      "category": "AI视频与生图",
+      "value": 39750,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "爆款镜头风格提示词库 / 免登录极速交付运镜单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "bundle 6 boosters pokemon 30 ans",
+      "entity": "pokemon bundle",
+      "entityDisplayName": "宝可梦周边与集换卡 (Pokemon TCG)",
+      "category": "小游戏与泛娱乐",
+      "value": 39550,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "卡牌价格走势追踪与开包模拟器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "army commander tycoon codes",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -9541,17 +9574,6 @@
       "fetchedAt": "2026-11-17T20:39:55.748Z"
     },
     {
-      "query": "bundle 6 boosters pokemon 30 ans",
-      "entity": "pokemon bundle",
-      "entityDisplayName": "宝可梦周边与集换卡 (Pokemon TCG)",
-      "category": "小游戏与泛娱乐",
-      "value": 37800,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "卡牌价格走势追踪与开包模拟器",
-      "fetchedAt": "2026-12-20T07:46:23.771Z"
-    },
-    {
       "query": "killing ai",
       "entity": "luma ai",
       "entityDisplayName": "Luma Dream Machine",
@@ -9684,17 +9706,6 @@
       "fetchedAt": "2026-11-01T00:49:48.072Z"
     },
     {
-      "query": "shinobi origins codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 36800,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-21T04:46:37.486Z"
-    },
-    {
       "query": "character ai",
       "entity": "mistral ai",
       "entityDisplayName": "Mistral AI",
@@ -9770,17 +9781,6 @@
       "isBreakout": true,
       "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
       "fetchedAt": "2026-11-10T09:29:08.614Z"
-    },
-    {
-      "query": "higgsfield ai isekai",
-      "entity": "higgsfield",
-      "entityDisplayName": "Higgsfield AI",
-      "category": "AI视频与生图",
-      "value": 36400,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "爆款镜头风格提示词库 / 免登录极速交付运镜单页",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
       "query": "fluxai",
@@ -10267,6 +10267,17 @@
       "fetchedAt": "2026-12-12T09:17:02.579Z"
     },
     {
+      "query": "openai voyager",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 34250,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "first person boxing codes roblox",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -10298,6 +10309,17 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-10-08T03:34:59.161Z"
+    },
+    {
+      "query": "kimi k3.2 flash",
+      "entity": "kimi",
+      "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
+      "category": "大语言模型与代码助手",
+      "value": 34050,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "first person boxing roblox codes",
@@ -10474,17 +10496,6 @@
       "isBreakout": true,
       "suggestedActionType": "Flux 在线生图 / LoRA 预设与微调参数字典",
       "fetchedAt": "2026-11-27T13:44:37.712Z"
-    },
-    {
-      "query": "openai voyager",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 33250,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "spotify login",
@@ -11222,17 +11233,6 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-12-19T11:42:15.570Z"
-    },
-    {
-      "query": "kimi k3.2 flash",
-      "entity": "kimi",
-      "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
-      "category": "大语言模型与代码助手",
-      "value": 30000,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "what is muse from meta",
@@ -12148,6 +12148,17 @@
       "fetchedAt": "2026-12-12T09:17:02.579Z"
     },
     {
+      "query": "ascendia online codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 27100,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "exponential time hypothesis openai",
       "entity": "openai",
       "entityDisplayName": "OpenAI / ChatGPT",
@@ -12291,17 +12302,6 @@
       "fetchedAt": "2026-11-29T16:49:54.901Z"
     },
     {
-      "query": "ascendia online codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 26750,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
-    },
-    {
       "query": "how to get receiptify on spotify",
       "entity": "receiptify",
       "entityDisplayName": "Receiptify",
@@ -12322,6 +12322,28 @@
       "isBreakout": true,
       "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
       "fetchedAt": "2026-11-07T14:31:53.658Z"
+    },
+    {
+      "query": "minimax mflashkv",
+      "entity": "minimax",
+      "entityDisplayName": "MiniMax (海螺AI)",
+      "category": "AI视频与生图",
+      "value": 26500,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "kimi to hanabi to yakusoku to",
+      "entity": "kimi",
+      "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
+      "category": "大语言模型与代码助手",
+      "value": 26450,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "qwen 4 35b a3b abliterated",
@@ -12357,17 +12379,6 @@
       "fetchedAt": "2026-12-21T14:39:07.818Z"
     },
     {
-      "query": "kimi to hanabi to yakusoku to",
-      "entity": "kimi",
-      "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
-      "category": "大语言模型与代码助手",
-      "value": 26400,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
-    },
-    {
       "query": "flux context dev",
       "entity": "flux ai",
       "entityDisplayName": "Flux.1",
@@ -12377,17 +12388,6 @@
       "isBreakout": true,
       "suggestedActionType": "Flux 在线生图 / LoRA 预设与微调参数字典",
       "fetchedAt": "2026-10-29T05:01:19.074Z"
-    },
-    {
-      "query": "minimax mflashkv",
-      "entity": "minimax",
-      "entityDisplayName": "MiniMax (海螺AI)",
-      "category": "AI视频与生图",
-      "value": 26350,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
       "query": "wan ai",
@@ -12599,6 +12599,17 @@
       "fetchedAt": "2026-11-06T01:49:58.235Z"
     },
     {
+      "query": "skydrive",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 25850,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "hotel lobby ai filter",
       "entity": "ai filter",
       "entityDisplayName": "AI 滤镜与特效",
@@ -12674,6 +12685,17 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-12-22T20:17:13.960Z"
+    },
+    {
+      "query": "grimwilds roblox codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 25650,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "inkling 2 small",
@@ -12885,6 +12907,17 @@
       "fetchedAt": "2026-11-20T16:50:35.448Z"
     },
     {
+      "query": "deepseek v4 1 flash 1214",
+      "entity": "deepseek",
+      "entityDisplayName": "DeepSeek",
+      "category": "大语言模型与代码助手",
+      "value": 25000,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "email marketing for restaurants",
       "entity": "ai filter",
       "entityDisplayName": "AI 滤镜与特效",
@@ -13050,6 +13083,17 @@
       "fetchedAt": "2026-10-18T03:47:55.215Z"
     },
     {
+      "query": "touched by the bbc song",
+      "entity": "ai song",
+      "entityDisplayName": "AI 音乐与歌曲生成",
+      "category": "AI音频与音乐",
+      "value": 24500,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "爆款 AI 歌曲在线试听 / 歌词与提示词工具",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "codes for build a pyramid roblox",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -13182,6 +13226,17 @@
       "fetchedAt": "2026-11-28T07:00:44.155Z"
     },
     {
+      "query": "minimax m4",
+      "entity": "deepseek",
+      "entityDisplayName": "DeepSeek",
+      "category": "大语言模型与代码助手",
+      "value": 24250,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "lidl near me",
       "entity": "mistral ai",
       "entityDisplayName": "Mistral AI",
@@ -13248,17 +13303,6 @@
       "fetchedAt": "2026-12-22T06:00:55.481Z"
     },
     {
-      "query": "deepseek v4 1 flash 1214",
-      "entity": "deepseek",
-      "entityDisplayName": "DeepSeek",
-      "category": "大语言模型与代码助手",
-      "value": 24050,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
-    },
-    {
       "query": "kicked out and became a desert island tycoon",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -13268,17 +13312,6 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-12-08T04:52:58.205Z"
-    },
-    {
-      "query": "skydrive",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 24000,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "boat capsized",
@@ -13457,28 +13490,6 @@
       "fetchedAt": "2026-11-24T17:15:24.862Z"
     },
     {
-      "query": "grimwilds roblox codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 23450,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
-    },
-    {
-      "query": "touched by the bbc song",
-      "entity": "ai song",
-      "entityDisplayName": "AI 音乐与歌曲生成",
-      "category": "AI音频与音乐",
-      "value": 23450,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "爆款 AI 歌曲在线试听 / 歌词与提示词工具",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
-    },
-    {
       "query": "kling ai video generator",
       "entity": "runway gen-3",
       "entityDisplayName": "Runway Gen-3",
@@ -13611,6 +13622,17 @@
       "fetchedAt": "2026-12-20T19:52:20.819Z"
     },
     {
+      "query": "eldforge codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 23150,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "recep",
       "entity": "receiptify",
       "entityDisplayName": "Receiptify",
@@ -13642,6 +13664,17 @@
       "isBreakout": true,
       "suggestedActionType": "小票皮肤 / 多平台歌单小票打印机",
       "fetchedAt": "2026-11-05T14:27:22.642Z"
+    },
+    {
+      "query": "best coffee maker",
+      "entity": "ai filter",
+      "entityDisplayName": "AI 滤镜与特效",
+      "category": "AI视频与生图",
+      "value": 23000,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "网红同款 AI 滤镜单页 / 提示词逆向库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "snipe an animal roblox codes",
@@ -13763,6 +13796,17 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-12-06T03:05:04.653Z"
+    },
+    {
+      "query": "tela minimax h3",
+      "entity": "minimax",
+      "entityDisplayName": "MiniMax (海螺AI)",
+      "category": "AI视频与生图",
+      "value": 22700,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "what is openai dots",
@@ -13941,17 +13985,6 @@
       "fetchedAt": "2026-10-30T12:26:43.348Z"
     },
     {
-      "query": "tela minimax h3",
-      "entity": "minimax",
-      "entityDisplayName": "MiniMax (海螺AI)",
-      "category": "AI视频与生图",
-      "value": 22300,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
-    },
-    {
       "query": "qwencode",
       "entity": "qwen",
       "entityDisplayName": "阿里通义千问 (Qwen)",
@@ -13983,17 +14016,6 @@
       "isBreakout": true,
       "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
       "fetchedAt": "2026-11-18T12:48:43.140Z"
-    },
-    {
-      "query": "eldforge codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 22150,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-19T04:31:24.424Z"
     },
     {
       "query": "apollo.io",
@@ -14170,6 +14192,17 @@
       "isBreakout": true,
       "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
       "fetchedAt": "2026-11-20T16:50:35.448Z"
+    },
+    {
+      "query": "best budget phone",
+      "entity": "ai filter",
+      "entityDisplayName": "AI 滤镜与特效",
+      "category": "AI视频与生图",
+      "value": 21700,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "网红同款 AI 滤镜单页 / 提示词逆向库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "austin gp",
@@ -14579,17 +14612,6 @@
       "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
-      "query": "best budget phone",
-      "entity": "ai dance",
-      "entityDisplayName": "AI 舞蹈与动作驱动",
-      "category": "AI视频与生图",
-      "value": 20600,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "动作模板生成器 / 绿幕跳舞素材导出",
-      "fetchedAt": "2026-12-18T12:16:39.652Z"
-    },
-    {
       "query": "eve tycoon",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -14898,6 +14920,17 @@
       "fetchedAt": "2026-12-16T15:12:18.185Z"
     },
     {
+      "query": "magi 2 vs seedance 2.5",
+      "entity": "seedance",
+      "entityDisplayName": "即梦 (Seedance / Dreamina)",
+      "category": "AI视频与生图",
+      "value": 19900,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "即梦/Seedance 工作流与爆款运镜提示词库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "ai generated content filter for steam",
       "entity": "ai filter",
       "entityDisplayName": "AI 滤镜与特效",
@@ -14951,17 +14984,6 @@
       "isBreakout": true,
       "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
       "fetchedAt": "2026-12-18T23:27:26.099Z"
-    },
-    {
-      "query": "magi 2 vs seedance 2.5",
-      "entity": "seedance",
-      "entityDisplayName": "即梦 (Seedance / Dreamina)",
-      "category": "AI视频与生图",
-      "value": 19750,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "即梦/Seedance 工作流与爆款运镜提示词库",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "riftbound league of legends gift of the rift bundle",
@@ -15272,6 +15294,17 @@
       "fetchedAt": "2026-12-09T03:29:38.986Z"
     },
     {
+      "query": "anthropic conjectures",
+      "entity": "anthropic",
+      "entityDisplayName": "Anthropic / Claude",
+      "category": "大语言模型与代码助手",
+      "value": 19100,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "survive the swarm roblox codes",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -15292,17 +15325,6 @@
       "isBreakout": true,
       "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
       "fetchedAt": "2026-12-21T22:53:43.818Z"
-    },
-    {
-      "query": "anthropic conjectures",
-      "entity": "anthropic",
-      "entityDisplayName": "Anthropic / Claude",
-      "category": "大语言模型与代码助手",
-      "value": 19000,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "fable 5.5",
@@ -15789,6 +15811,17 @@
       "fetchedAt": "2026-12-15T04:43:44.058Z"
     },
     {
+      "query": "openart",
+      "entity": "vidu",
+      "entityDisplayName": "生数科技 Vidu AI",
+      "category": "AI视频与生图",
+      "value": 18000,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "角色一致性视频生成提示词工具 / 模版演示单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "jacob coxon linkedin",
       "entity": "anthropic",
       "entityDisplayName": "Anthropic / Claude",
@@ -15985,17 +16018,6 @@
       "isBreakout": true,
       "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
       "fetchedAt": "2026-12-16T15:12:18.185Z"
-    },
-    {
-      "query": "minimax m4",
-      "entity": "deepseek",
-      "entityDisplayName": "DeepSeek",
-      "category": "大语言模型与代码助手",
-      "value": 17400,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
-      "fetchedAt": "2026-12-20T14:11:20.449Z"
     },
     {
       "query": "white chicks dance battle scene",
@@ -94967,6 +94989,61 @@
       "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
+      "query": "palworld skin update",
+      "entity": "palworld",
+      "entityDisplayName": "Palworld (幻兽帕鲁)",
+      "category": "出海B2C与社媒神器",
+      "value": 16000,
+      "formattedGrowth": "新热搜索",
+      "isBreakout": true,
+      "suggestedActionType": "Leaflet 交互地图与配种计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "pagalworld online release",
+      "entity": "palworld",
+      "entityDisplayName": "Palworld (幻兽帕鲁)",
+      "category": "出海B2C与社媒神器",
+      "value": 16000,
+      "formattedGrowth": "新热搜索",
+      "isBreakout": true,
+      "suggestedActionType": "Leaflet 交互地图与配种计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "qwen jailbreak system prompt",
+      "entity": "qwen",
+      "entityDisplayName": "阿里通义千问 (Qwen)",
+      "category": "大语言模型与代码助手",
+      "value": 16000,
+      "formattedGrowth": "新热搜索",
+      "isBreakout": true,
+      "suggestedActionType": "Qwen 开源模型 WebUI 部署助手与 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "huggingface qwen jailbroken",
+      "entity": "qwen",
+      "entityDisplayName": "阿里通义千问 (Qwen)",
+      "category": "大语言模型与代码助手",
+      "value": 16000,
+      "formattedGrowth": "新热搜索",
+      "isBreakout": true,
+      "suggestedActionType": "Qwen 开源模型 WebUI 部署助手与 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "kimi alternatives",
+      "entity": "kimi",
+      "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
+      "category": "大语言模型与代码助手",
+      "value": 16000,
+      "formattedGrowth": "新热搜索",
+      "isBreakout": true,
+      "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "codes for pet store tycoon roblox",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -96507,6 +96584,17 @@
       "fetchedAt": "2026-12-04T08:54:47.979Z"
     },
     {
+      "query": "golf for animals roblox codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 15000,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "blueberries and older adult mood",
       "entity": "meta ai",
       "entityDisplayName": "Meta AI 生态",
@@ -96604,17 +96692,6 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-11-08T05:17:01.086Z"
-    },
-    {
-      "query": "golf for animals roblox codes",
-      "entity": "roblox codes",
-      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
-      "category": "小游戏与泛娱乐",
-      "value": 14850,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "notability",
@@ -96804,6 +96881,17 @@
       "fetchedAt": "2026-11-26T10:38:04.737Z"
     },
     {
+      "query": "anthropic ai workers ratio",
+      "entity": "anthropic",
+      "entityDisplayName": "Anthropic / Claude",
+      "category": "大语言模型与代码助手",
+      "value": 14650,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "spotify wrapped release date",
       "entity": "receiptify",
       "entityDisplayName": "Receiptify",
@@ -96936,6 +97024,17 @@
       "fetchedAt": "2026-12-21T14:39:07.818Z"
     },
     {
+      "query": "opus 5.6",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 14300,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "my anime mine roblox codes",
       "entity": "roblox codes",
       "entityDisplayName": "Roblox 兑换码生态 (Codes)",
@@ -97024,17 +97123,6 @@
       "fetchedAt": "2026-12-18T04:40:16.268Z"
     },
     {
-      "query": "anthropic ai workers ratio",
-      "entity": "anthropic",
-      "entityDisplayName": "Anthropic / Claude",
-      "category": "大语言模型与代码助手",
-      "value": 14200,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
-      "fetchedAt": "2026-12-22T06:00:55.481Z"
-    },
-    {
       "query": "tinywow",
       "entity": "qwen",
       "entityDisplayName": "阿里通义千问 (Qwen)",
@@ -97055,6 +97143,17 @@
       "isBreakout": true,
       "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
       "fetchedAt": "2026-11-18T12:48:43.140Z"
+    },
+    {
+      "query": "supernations roblox codes",
+      "entity": "roblox codes",
+      "entityDisplayName": "Roblox 兑换码生态 (Codes)",
+      "category": "小游戏与泛娱乐",
+      "value": 14150,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Roblox 实时兑换码聚合页 / 游戏维基导航",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "sambanova",
@@ -97264,6 +97363,28 @@
       "isBreakout": true,
       "suggestedActionType": "网红同款 AI 滤镜单页 / 提示词逆向库",
       "fetchedAt": "2026-12-19T16:45:39.909Z"
+    },
+    {
+      "query": "minimax-m4",
+      "entity": "minimax",
+      "entityDisplayName": "MiniMax (海螺AI)",
+      "category": "AI视频与生图",
+      "value": 13750,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "cybersecurity tips",
+      "entity": "ai filter",
+      "entityDisplayName": "AI 滤镜与特效",
+      "category": "AI视频与生图",
+      "value": 13750,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "网红同款 AI 滤镜单页 / 提示词逆向库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "openai navier stokes math proof",
@@ -97530,6 +97651,17 @@
       "fetchedAt": "2026-12-17T23:27:25.655Z"
     },
     {
+      "query": "openai skydive demo",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 13400,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "alibaba qwen glasses n1 specs",
       "entity": "qwen",
       "entityDisplayName": "阿里通义千问 (Qwen)",
@@ -97594,17 +97726,6 @@
       "isBreakout": true,
       "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
       "fetchedAt": "2026-12-09T03:29:38.986Z"
-    },
-    {
-      "query": "minimax-m4",
-      "entity": "minimax",
-      "entityDisplayName": "MiniMax (海螺AI)",
-      "category": "AI视频与生图",
-      "value": 13300,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
-      "fetchedAt": "2026-12-22T06:00:55.481Z"
     },
     {
       "query": "deepseek v4.1 flash size",
@@ -97682,17 +97803,6 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-12-19T11:42:15.570Z"
-    },
-    {
-      "query": "openai skydive demo",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 13250,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
       "query": "microcenter",
@@ -97891,6 +98001,17 @@
       "isBreakout": true,
       "suggestedActionType": "Luma 相机控制指令生成器 / 爆款作品合集",
       "fetchedAt": "2026-12-14T06:12:46.097Z"
+    },
+    {
+      "query": "muse glimmer 1.5 vs qwen 4 35b",
+      "entity": "qwen",
+      "entityDisplayName": "阿里通义千问 (Qwen)",
+      "category": "大语言模型与代码助手",
+      "value": 12900,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Qwen 开源模型 WebUI 部署助手与 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "metaai",
@@ -98100,17 +98221,6 @@
       "isBreakout": true,
       "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
       "fetchedAt": "2026-12-15T04:43:44.058Z"
-    },
-    {
-      "query": "cybersecurity tips",
-      "entity": "ai filter",
-      "entityDisplayName": "AI 滤镜与特效",
-      "category": "AI视频与生图",
-      "value": 12450,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "网红同款 AI 滤镜单页 / 提示词逆向库",
-      "fetchedAt": "2026-12-17T18:53:21.811Z"
     },
     {
       "query": "goog stock",
@@ -98619,6 +98729,17 @@
       "fetchedAt": "2026-12-17T05:12:39.813Z"
     },
     {
+      "query": "meta ai droit d opposition",
+      "entity": "meta ai",
+      "entityDisplayName": "Meta AI 生态",
+      "category": "大语言模型与代码助手",
+      "value": 11650,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "when can i buy anthropic stock",
       "entity": "anthropic",
       "entityDisplayName": "Anthropic / Claude",
@@ -98639,6 +98760,28 @@
       "isBreakout": true,
       "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
       "fetchedAt": "2026-12-20T07:46:23.771Z"
+    },
+    {
+      "query": "muse ai agent meta glasses",
+      "entity": "meta ai",
+      "entityDisplayName": "Meta AI 生态",
+      "category": "大语言模型与代码助手",
+      "value": 11600,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "how to get leather in palworld",
+      "entity": "palworld",
+      "entityDisplayName": "Palworld (幻兽帕鲁)",
+      "category": "出海B2C与社媒神器",
+      "value": 11600,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Leaflet 交互地图与配种计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "senkaku islands",
@@ -98993,17 +99136,6 @@
       "fetchedAt": "2026-11-06T01:49:58.235Z"
     },
     {
-      "query": "best coffee maker",
-      "entity": "ai dance",
-      "entityDisplayName": "AI 舞蹈与动作驱动",
-      "category": "AI视频与生图",
-      "value": 11150,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "动作模板生成器 / 绿幕跳舞素材导出",
-      "fetchedAt": "2026-12-04T08:54:47.979Z"
-    },
-    {
       "query": "the unworthy wife of the cold tycoon",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -99101,17 +99233,6 @@
       "isBreakout": true,
       "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
       "fetchedAt": "2026-12-08T17:55:21.537Z"
-    },
-    {
-      "query": "muse ai agent meta glasses",
-      "entity": "meta ai",
-      "entityDisplayName": "Meta AI 生态",
-      "category": "大语言模型与代码助手",
-      "value": 11000,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
       "query": "youtube recap",
@@ -99554,6 +99675,17 @@
       "fetchedAt": "2026-12-20T19:52:20.819Z"
     },
     {
+      "query": "deepseek-v4.1-flash-1214",
+      "entity": "deepseek",
+      "entityDisplayName": "DeepSeek",
+      "category": "大语言模型与代码助手",
+      "value": 10450,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "gpt 6.1 sol",
       "entity": "openai",
       "entityDisplayName": "OpenAI / ChatGPT",
@@ -99706,17 +99838,6 @@
       "isBreakout": true,
       "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
       "fetchedAt": "2026-11-19T22:01:31.063Z"
-    },
-    {
-      "query": "deepseek-v4.1-flash-1214",
-      "entity": "deepseek",
-      "entityDisplayName": "DeepSeek",
-      "category": "大语言模型与代码助手",
-      "value": 10200,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
-      "fetchedAt": "2026-12-22T06:00:55.481Z"
     },
     {
       "query": "hotel tycoon 2 codes",
@@ -99928,6 +100049,17 @@
       "fetchedAt": "2026-10-13T18:40:34.303Z"
     },
     {
+      "query": "pocketpair future beyond palworld",
+      "entity": "palworld",
+      "entityDisplayName": "Palworld (幻兽帕鲁)",
+      "category": "出海B2C与社媒神器",
+      "value": 9900,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "Leaflet 交互地图与配种计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "anthropic ceo ai existential risk",
       "entity": "anthropic",
       "entityDisplayName": "Anthropic / Claude",
@@ -100135,17 +100267,6 @@
       "isBreakout": true,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-11-05T14:27:22.642Z"
-    },
-    {
-      "query": "meta ai droit d opposition",
-      "entity": "meta ai",
-      "entityDisplayName": "Meta AI 生态",
-      "category": "大语言模型与代码助手",
-      "value": 9500,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
-      "fetchedAt": "2026-12-20T00:36:31.289Z"
     },
     {
       "query": "noteboo",
@@ -101314,6 +101435,17 @@
       "fetchedAt": "2026-12-20T00:36:31.289Z"
     },
     {
+      "query": "reborn from fake heir to billionaire tycoon season 2",
+      "entity": "tycoon",
+      "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
+      "category": "出海B2C与社媒神器",
+      "value": 8200,
+      "formattedGrowth": "Breakout",
+      "isBreakout": true,
+      "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "china side tycoon codes",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -101741,17 +101873,6 @@
       "isBreakout": true,
       "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
       "fetchedAt": "2026-12-22T06:00:55.481Z"
-    },
-    {
-      "query": "reborn from fake heir to billionaire tycoon season 2",
-      "entity": "tycoon",
-      "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
-      "category": "出海B2C与社媒神器",
-      "value": 7700,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "war tycoon wiki",
@@ -102192,17 +102313,6 @@
       "isBreakout": true,
       "suggestedActionType": "Udio 音乐扩展与分轨处理工具单页",
       "fetchedAt": "2026-12-17T18:53:21.811Z"
-    },
-    {
-      "query": "muse glimmer 1.5 vs qwen 4 35b",
-      "entity": "qwen",
-      "entityDisplayName": "阿里通义千问 (Qwen)",
-      "category": "大语言模型与代码助手",
-      "value": 7250,
-      "formattedGrowth": "Breakout",
-      "isBreakout": true,
-      "suggestedActionType": "Qwen 开源模型 WebUI 部署助手与 Prompts 库",
-      "fetchedAt": "2026-12-21T04:46:37.486Z"
     },
     {
       "query": "miageru to kimi wa",
@@ -103899,17 +104009,6 @@
       "fetchedAt": "2026-11-26T00:04:35.278Z"
     },
     {
-      "query": "opus 5.6",
-      "entity": "deepseek",
-      "entityDisplayName": "DeepSeek",
-      "category": "大语言模型与代码助手",
-      "value": 4550,
-      "formattedGrowth": "+4,550%",
-      "isBreakout": false,
-      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
-    },
-    {
       "query": "yang mills",
       "entity": "openai",
       "entityDisplayName": "OpenAI / ChatGPT",
@@ -104359,6 +104458,17 @@
       "isBreakout": false,
       "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
       "fetchedAt": "2026-12-21T14:39:07.818Z"
+    },
+    {
+      "query": "my father the guard was once a tycoon",
+      "entity": "tycoon",
+      "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
+      "category": "出海B2C与社媒神器",
+      "value": 3900,
+      "formattedGrowth": "+3,900%",
+      "isBreakout": false,
+      "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "openai mathematical and scientific breakthroughs",
@@ -105043,6 +105153,17 @@
       "fetchedAt": "2026-12-10T07:27:37.587Z"
     },
     {
+      "query": "claude 3d builds",
+      "entity": "claude",
+      "entityDisplayName": "Claude",
+      "category": "大语言模型与代码助手",
+      "value": 3200,
+      "formattedGrowth": "+3,200%",
+      "isBreakout": false,
+      "suggestedActionType": "Claude 效率插件与格式转换工具",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "military army tycoon codes",
       "entity": "tycoon",
       "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
@@ -105175,6 +105296,17 @@
       "fetchedAt": "2026-11-30T20:58:55.063Z"
     },
     {
+      "query": "fabien claude",
+      "entity": "claude",
+      "entityDisplayName": "Claude",
+      "category": "大语言模型与代码助手",
+      "value": 3000,
+      "formattedGrowth": "+3,000%",
+      "isBreakout": false,
+      "suggestedActionType": "Claude 效率插件与格式转换工具",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "chicago fire",
       "entity": "meta ai",
       "entityDisplayName": "Meta AI 生态",
@@ -105228,17 +105360,6 @@
       "isBreakout": false,
       "suggestedActionType": "爆款 AI 歌曲在线试听 / 歌词与提示词工具",
       "fetchedAt": "2026-12-19T16:45:39.909Z"
-    },
-    {
-      "query": "fabien claude",
-      "entity": "claude",
-      "entityDisplayName": "Claude",
-      "category": "大语言模型与代码助手",
-      "value": 2950,
-      "formattedGrowth": "+2,950%",
-      "isBreakout": false,
-      "suggestedActionType": "Claude 效率插件与格式转换工具",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
       "query": "mexicali rose song",
@@ -105373,6 +105494,17 @@
       "fetchedAt": "2026-11-08T12:59:44.925Z"
     },
     {
+      "query": "anthropic trump accounts",
+      "entity": "anthropic",
+      "entityDisplayName": "Anthropic / Claude",
+      "category": "大语言模型与代码助手",
+      "value": 2850,
+      "formattedGrowth": "+2,850%",
+      "isBreakout": false,
+      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "deepseek status page",
       "entity": "deepseek",
       "entityDisplayName": "DeepSeek",
@@ -105459,17 +105591,6 @@
       "isBreakout": false,
       "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
       "fetchedAt": "2026-12-19T11:42:15.570Z"
-    },
-    {
-      "query": "anthropic trump accounts",
-      "entity": "anthropic",
-      "entityDisplayName": "Anthropic / Claude",
-      "category": "大语言模型与代码助手",
-      "value": 2800,
-      "formattedGrowth": "+2,800%",
-      "isBreakout": false,
-      "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "stand out codes roblox",
@@ -106330,6 +106451,17 @@
       "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
+      "query": "gpt ada openai",
+      "entity": "openai",
+      "entityDisplayName": "OpenAI / ChatGPT",
+      "category": "大语言模型与代码助手",
+      "value": 1900,
+      "formattedGrowth": "+1,900%",
+      "isBreakout": false,
+      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "diogo almeida openai",
       "entity": "openai",
       "entityDisplayName": "OpenAI / ChatGPT",
@@ -106471,6 +106603,28 @@
       "isBreakout": false,
       "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
       "fetchedAt": "2026-12-20T23:12:46.053Z"
+    },
+    {
+      "query": "claude opus 5.6",
+      "entity": "claude",
+      "entityDisplayName": "Claude",
+      "category": "大语言模型与代码助手",
+      "value": 1800,
+      "formattedGrowth": "+1,800%",
+      "isBreakout": false,
+      "suggestedActionType": "Claude 效率插件与格式转换工具",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "nofilter ai",
+      "entity": "ai filter",
+      "entityDisplayName": "AI 滤镜与特效",
+      "category": "AI视频与生图",
+      "value": 1800,
+      "formattedGrowth": "+1,800%",
+      "isBreakout": false,
+      "suggestedActionType": "网红同款 AI 滤镜单页 / 提示词逆向库",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "openai gpt astra",
@@ -106746,28 +106900,6 @@
       "isBreakout": false,
       "suggestedActionType": "Claude 效率插件与格式转换工具",
       "fetchedAt": "2026-12-22T06:00:55.481Z"
-    },
-    {
-      "query": "claude opus 5.6",
-      "entity": "claude",
-      "entityDisplayName": "Claude",
-      "category": "大语言模型与代码助手",
-      "value": 1650,
-      "formattedGrowth": "+1,650%",
-      "isBreakout": false,
-      "suggestedActionType": "Claude 效率插件与格式转换工具",
-      "fetchedAt": "2026-12-23T02:00:35.636Z"
-    },
-    {
-      "query": "gpt ada openai",
-      "entity": "openai",
-      "entityDisplayName": "OpenAI / ChatGPT",
-      "category": "大语言模型与代码助手",
-      "value": 1650,
-      "formattedGrowth": "+1,650%",
-      "isBreakout": false,
-      "suggestedActionType": "GPTs 发现导航 / 免登录逆向助手",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "command an army codes roblox",
@@ -107252,17 +107384,6 @@
       "isBreakout": false,
       "suggestedActionType": "Claude Artifacts 预览工具 / 系统 Prompts 库",
       "fetchedAt": "2026-12-08T17:55:21.537Z"
-    },
-    {
-      "query": "nofilter ai",
-      "entity": "ai filter",
-      "entityDisplayName": "AI 滤镜与特效",
-      "category": "AI视频与生图",
-      "value": 1350,
-      "formattedGrowth": "+1,350%",
-      "isBreakout": false,
-      "suggestedActionType": "网红同款 AI 滤镜单页 / 提示词逆向库",
-      "fetchedAt": "2026-12-22T13:52:22.090Z"
     },
     {
       "query": "émilien claude",
@@ -115823,6 +115944,17 @@
       "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
+      "query": "suno downloader mp3 free",
+      "entity": "suno",
+      "entityDisplayName": "Suno AI",
+      "category": "AI音频与音乐",
+      "value": 200,
+      "formattedGrowth": "+200%",
+      "isBreakout": false,
+      "suggestedActionType": "Suno 风格提示词/歌词排版生成器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "formula 1",
       "entity": "kimi",
       "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
@@ -116635,17 +116767,6 @@
       "isBreakout": false,
       "suggestedActionType": "即梦/Seedance 工作流与爆款运镜提示词库",
       "fetchedAt": "2026-12-23T02:00:35.636Z"
-    },
-    {
-      "query": "suno downloader mp3 free",
-      "entity": "suno",
-      "entityDisplayName": "Suno AI",
-      "category": "AI音频与音乐",
-      "value": 180,
-      "formattedGrowth": "+180%",
-      "isBreakout": false,
-      "suggestedActionType": "Suno 风格提示词/歌词排版生成器",
-      "fetchedAt": "2026-12-23T08:41:52.196Z"
     },
     {
       "query": "luke bryan ai song",
@@ -117570,6 +117691,17 @@
       "isBreakout": false,
       "suggestedActionType": "爆款 AI 歌曲在线试听 / 歌词与提示词工具",
       "fetchedAt": "2026-12-23T02:00:35.636Z"
+    },
+    {
+      "query": "meta ai glasses price",
+      "entity": "meta ai",
+      "entityDisplayName": "Meta AI 生态",
+      "category": "大语言模型与代码助手",
+      "value": 160,
+      "formattedGrowth": "+160%",
+      "isBreakout": false,
+      "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "qwen 3.8 flash",
@@ -118529,17 +118661,6 @@
       "fetchedAt": "2026-11-30T20:58:55.063Z"
     },
     {
-      "query": "how to get leather in palworld",
-      "entity": "palworld",
-      "entityDisplayName": "Palworld (幻兽帕鲁)",
-      "category": "出海B2C与社媒神器",
-      "value": 140,
-      "formattedGrowth": "+140%",
-      "isBreakout": false,
-      "suggestedActionType": "Leaflet 交互地图与配种计算器",
-      "fetchedAt": "2026-12-04T08:54:47.979Z"
-    },
-    {
       "query": "mortal kombat ai voice",
       "entity": "ai voice",
       "entityDisplayName": "AI 声音与配音克隆",
@@ -118648,17 +118769,6 @@
       "isBreakout": false,
       "suggestedActionType": "视频生成提示词工具 / 声音克隆展示单页",
       "fetchedAt": "2026-12-16T02:04:18.044Z"
-    },
-    {
-      "query": "meta ai glasses price",
-      "entity": "meta ai",
-      "entityDisplayName": "Meta AI 生态",
-      "category": "大语言模型与代码助手",
-      "value": 140,
-      "formattedGrowth": "+140%",
-      "isBreakout": false,
-      "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
-      "fetchedAt": "2026-12-17T12:40:21.285Z"
     },
     {
       "query": "free ai chat bot no filter",
@@ -120586,17 +120696,6 @@
       "fetchedAt": "2026-11-07T14:31:53.658Z"
     },
     {
-      "query": "openart",
-      "entity": "midjourney",
-      "entityDisplayName": "Midjourney",
-      "category": "AI视频与生图",
-      "value": 110,
-      "formattedGrowth": "+110%",
-      "isBreakout": false,
-      "suggestedActionType": "Midjourney v6.1 风格调色板 / sref 参数生成器",
-      "fetchedAt": "2026-11-07T18:32:47.841Z"
-    },
-    {
       "query": "claude 2.0",
       "entity": "claude",
       "entityDisplayName": "Claude",
@@ -121884,6 +121983,17 @@
       "fetchedAt": "2026-12-23T02:00:35.636Z"
     },
     {
+      "query": "daredemo dakeru kimi ga suki",
+      "entity": "kimi",
+      "entityDisplayName": "月之暗面 (Kimi / Moonshot)",
+      "category": "大语言模型与代码助手",
+      "value": 100,
+      "formattedGrowth": "+100%",
+      "isBreakout": false,
+      "suggestedActionType": "Kimi 提效提示词库 / 长文本助手衍生单页",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
       "query": "mistral ai vs chatgpt",
       "entity": "mistral ai",
       "entityDisplayName": "Mistral AI",
@@ -122641,6 +122751,17 @@
       "isBreakout": false,
       "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
       "fetchedAt": "2026-12-23T08:41:52.196Z"
+    },
+    {
+      "query": "deepseek logo",
+      "entity": "deepseek",
+      "entityDisplayName": "DeepSeek",
+      "category": "大语言模型与代码助手",
+      "value": 90,
+      "formattedGrowth": "+90%",
+      "isBreakout": false,
+      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "سایت higgsfield ai",
@@ -123565,6 +123686,28 @@
       "isBreakout": false,
       "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
       "fetchedAt": "2026-12-23T08:41:52.196Z"
+    },
+    {
+      "query": "palworld final boss",
+      "entity": "palworld",
+      "entityDisplayName": "Palworld (幻兽帕鲁)",
+      "category": "出海B2C与社媒神器",
+      "value": 80,
+      "formattedGrowth": "+80%",
+      "isBreakout": false,
+      "suggestedActionType": "Leaflet 交互地图与配种计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
+    },
+    {
+      "query": "elevenlabs عربي مجاني",
+      "entity": "elevenlabs",
+      "entityDisplayName": "ElevenLabs",
+      "category": "AI音频与音乐",
+      "value": 80,
+      "formattedGrowth": "+80%",
+      "isBreakout": false,
+      "suggestedActionType": "配音文案转语音助手 / Reader 客户端工具",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     },
     {
       "query": "anti ai filter",
@@ -124532,17 +124675,6 @@
       "formattedGrowth": "+70%",
       "isBreakout": false,
       "suggestedActionType": "Meta 智能体应用导航 / Llama 本地微调指南",
-      "fetchedAt": "2026-12-11T17:51:38.224Z"
-    },
-    {
-      "query": "palworld final boss",
-      "entity": "palworld",
-      "entityDisplayName": "Palworld (幻兽帕鲁)",
-      "category": "出海B2C与社媒神器",
-      "value": 70,
-      "formattedGrowth": "+70%",
-      "isBreakout": false,
-      "suggestedActionType": "Leaflet 交互地图与配种计算器",
       "fetchedAt": "2026-12-11T17:51:38.224Z"
     },
     {
@@ -125943,17 +126075,6 @@
       "fetchedAt": "2026-12-21T04:46:37.486Z"
     },
     {
-      "query": "deepseek logo",
-      "entity": "deepseek",
-      "entityDisplayName": "DeepSeek",
-      "category": "大语言模型与代码助手",
-      "value": 60,
-      "formattedGrowth": "+60%",
-      "isBreakout": false,
-      "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
-      "fetchedAt": "2026-12-21T14:39:07.818Z"
-    },
-    {
       "query": "ai benchmark",
       "entity": "mistral ai",
       "entityDisplayName": "Mistral AI",
@@ -126414,17 +126535,6 @@
       "isBreakout": false,
       "suggestedActionType": "DeepSeek API 价格计算器 / 格式转换中间件",
       "fetchedAt": "2026-10-18T03:47:55.215Z"
-    },
-    {
-      "query": "elevenlabs عربي مجاني",
-      "entity": "elevenlabs",
-      "entityDisplayName": "ElevenLabs",
-      "category": "AI音频与音乐",
-      "value": 50,
-      "formattedGrowth": "+50%",
-      "isBreakout": false,
-      "suggestedActionType": "配音文案转语音助手 / Reader 客户端工具",
-      "fetchedAt": "2026-10-19T00:00:54.975Z"
     },
     {
       "query": "rabbi jacob",
@@ -128361,6 +128471,17 @@
       "isBreakout": false,
       "suggestedActionType": "角色一致性视频生成提示词工具 / 模版演示单页",
       "fetchedAt": "2026-12-21T14:39:07.818Z"
+    },
+    {
+      "query": "railroad tycoon",
+      "entity": "tycoon",
+      "entityDisplayName": "Roblox 经营模拟 (Tycoon)",
+      "category": "出海B2C与社媒神器",
+      "value": 40,
+      "formattedGrowth": "+40%",
+      "isBreakout": false,
+      "suggestedActionType": "游戏攻略兑换码、互动点位地图与计算器",
+      "fetchedAt": "2026-12-23T17:06:39.574Z"
     }
   ]
 }
