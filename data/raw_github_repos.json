@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/24 06:42:17",
-  "total_repos": 2308,
+  "fetched_at": "2026/12/24 13:28:50",
+  "total_repos": 2316,
   "repos": [
     {
       "id": 1476474556,
@@ -1162,6 +1162,32 @@
       "pushed_at": "2026-11-07T12:19:22Z"
     },
     {
+      "id": 1504807038,
+      "name": "NemesIIS-Mitigation",
+      "full_name": "cicinauramaya/NemesIIS-Mitigation",
+      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "homepage": null,
+      "stars": 556,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis",
+        "mitigation",
+        "nemesiis",
+        "powershell",
+        "security-hardening",
+        "vulnerability-remediation",
+        "windows-server"
+      ],
+      "created_at": "2026-12-20T20:36:23Z",
+      "updated_at": "2026-12-24T05:12:47Z",
+      "pushed_at": "2026-12-23T05:45:07Z"
+    },
+    {
       "id": 1469335791,
       "name": "ffmpeg-video-audio-converter",
       "full_name": "umbradev315/ffmpeg-video-audio-converter",
@@ -1420,32 +1446,6 @@
       "pushed_at": "2026-12-15T03:49:27Z"
     },
     {
-      "id": 1504807038,
-      "name": "NemesIIS-Mitigation",
-      "full_name": "cicinauramaya/NemesIIS-Mitigation",
-      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
-      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-      "homepage": null,
-      "stars": 544,
-      "forks": 0,
-      "language": null,
-      "topics": [
-        "aspnet",
-        "cve-2026-105519",
-        "cve-2026-142748",
-        "iis",
-        "mitigation",
-        "nemesiis",
-        "powershell",
-        "security-hardening",
-        "vulnerability-remediation",
-        "windows-server"
-      ],
-      "created_at": "2026-12-20T20:36:23Z",
-      "updated_at": "2026-12-23T18:53:00Z",
-      "pushed_at": "2026-12-23T05:45:07Z"
-    },
-    {
       "id": 1455815512,
       "name": "FFmpeg-GUI-Editor-Windows",
       "full_name": "DevedevT/FFmpeg-GUI-Editor-Windows",
@@ -1661,6 +1661,42 @@
       "pushed_at": "2026-11-26T20:59:03Z"
     },
     {
+      "id": 1505568610,
+      "name": "Madify",
+      "full_name": "madriztra/Madify",
+      "description": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
+      "html_url": "https://github.com/madriztra/Madify",
+      "homepage": "https://getmadify.github.io",
+      "stars": 518,
+      "forks": 28,
+      "language": null,
+      "topics": [
+        "adblock",
+        "browser",
+        "browser-app",
+        "chromium",
+        "desktop-app",
+        "dns-over-https",
+        "lightweight",
+        "privacy",
+        "private-browser",
+        "rust",
+        "rust-lang",
+        "themes",
+        "web-browser",
+        "webview2",
+        "win32",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-app",
+        "windows-desktop"
+      ],
+      "created_at": "2026-12-21T11:48:14Z",
+      "updated_at": "2026-12-24T04:51:40Z",
+      "pushed_at": "2026-12-23T14:26:24Z"
+    },
+    {
       "id": 1455742253,
       "name": "blender-ai-copilot-studio",
       "full_name": "credoksopho1984/blender-ai-copilot-studio",
@@ -1779,7 +1815,26 @@
       ],
       "created_at": "2026-12-18T20:08:34Z",
       "updated_at": "2026-12-23T01:08:04Z",
-      "pushed_at": "2026-12-22T05:21:02Z"
+      "pushed_at": "2026-12-23T22:56:44Z"
+    },
+    {
+      "id": 1504983209,
+      "name": "webxtract",
+      "full_name": "taehnkim/webxtract",
+      "description": "",
+      "html_url": "https://github.com/taehnkim/webxtract",
+      "homepage": "https://webxtract.taekim.dev",
+      "stars": 512,
+      "forks": 31,
+      "language": "JavaScript",
+      "topics": [
+        "html",
+        "ml",
+        "parser"
+      ],
+      "created_at": "2026-12-21T00:55:36Z",
+      "updated_at": "2026-12-24T05:06:25Z",
+      "pushed_at": "2026-12-24T03:56:13Z"
     },
     {
       "id": 1455751043,
@@ -1900,42 +1955,6 @@
       "created_at": "2026-10-21T14:44:06Z",
       "updated_at": "2026-10-27T15:15:59Z",
       "pushed_at": "2026-10-21T14:49:16Z"
-    },
-    {
-      "id": 1505568610,
-      "name": "Madify",
-      "full_name": "madriztra/Madify",
-      "description": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
-      "html_url": "https://github.com/madriztra/Madify",
-      "homepage": "https://getmadify.github.io",
-      "stars": 506,
-      "forks": 28,
-      "language": null,
-      "topics": [
-        "adblock",
-        "browser",
-        "browser-app",
-        "chromium",
-        "desktop-app",
-        "dns-over-https",
-        "lightweight",
-        "privacy",
-        "private-browser",
-        "rust",
-        "rust-lang",
-        "themes",
-        "web-browser",
-        "webview2",
-        "win32",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "windows-app",
-        "windows-desktop"
-      ],
-      "created_at": "2026-12-21T11:48:14Z",
-      "updated_at": "2026-12-23T21:29:29Z",
-      "pushed_at": "2026-12-23T14:26:24Z"
     },
     {
       "id": 1425063138,
@@ -2209,25 +2228,6 @@
       "created_at": "2026-10-30T23:54:20Z",
       "updated_at": "2026-11-05T20:28:09Z",
       "pushed_at": "2026-10-31T01:34:42Z"
-    },
-    {
-      "id": 1504983209,
-      "name": "webxtract",
-      "full_name": "taehnkim/webxtract",
-      "description": "",
-      "html_url": "https://github.com/taehnkim/webxtract",
-      "homepage": "https://webxtract.taekim.dev",
-      "stars": 494,
-      "forks": 30,
-      "language": "JavaScript",
-      "topics": [
-        "html",
-        "ml",
-        "parser"
-      ],
-      "created_at": "2026-12-21T00:55:36Z",
-      "updated_at": "2026-12-23T22:24:20Z",
-      "pushed_at": "2026-12-23T22:25:40Z"
     },
     {
       "id": 1492299338,
@@ -3765,6 +3765,21 @@
       "pushed_at": "2026-12-17T18:51:53Z"
     },
     {
+      "id": 1505624592,
+      "name": "UiUi",
+      "full_name": "ktiays/UiUi",
+      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "html_url": "https://github.com/ktiays/UiUi",
+      "homepage": "https://uikit.even.how",
+      "stars": 443,
+      "forks": 24,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-21T12:38:31Z",
+      "updated_at": "2026-12-24T05:24:47Z",
+      "pushed_at": "2026-12-23T13:00:34Z"
+    },
+    {
       "id": 1437812726,
       "name": "shisei",
       "full_name": "wquguru/shisei",
@@ -3927,21 +3942,6 @@
       "created_at": "2026-12-15T16:19:47Z",
       "updated_at": "2026-12-18T19:47:29Z",
       "pushed_at": "2026-12-15T16:28:45Z"
-    },
-    {
-      "id": 1505624592,
-      "name": "UiUi",
-      "full_name": "ktiays/UiUi",
-      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
-      "html_url": "https://github.com/ktiays/UiUi",
-      "homepage": "https://uikit.even.how",
-      "stars": 428,
-      "forks": 21,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-21T12:38:31Z",
-      "updated_at": "2026-12-23T22:26:18Z",
-      "pushed_at": "2026-12-23T13:00:34Z"
     },
     {
       "id": 1425938162,
@@ -8560,12 +8560,12 @@
       "description": "Why shaking never works. A fluid simulation of the last drop, tested on 1,000 virtual men. Includes a patch, a game and regression tests for boxers.",
       "html_url": "https://github.com/1kleos1/Last-Drop",
       "homepage": null,
-      "stars": 384,
+      "stars": 383,
       "forks": 1,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-22T22:20:41Z",
-      "updated_at": "2026-12-23T19:16:23Z",
+      "updated_at": "2026-12-23T23:03:07Z",
       "pushed_at": "2026-12-23T16:09:06Z"
     },
     {
@@ -9955,6 +9955,21 @@
       "pushed_at": "2026-11-27T15:28:38Z"
     },
     {
+      "id": 1503809989,
+      "name": "K2XPC",
+      "full_name": "dodoflump/K2XPC",
+      "description": "Killzone 2 running natively on Windows, built on your PC from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+      "html_url": "https://github.com/dodoflump/K2XPC",
+      "homepage": null,
+      "stars": 359,
+      "forks": 12,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-19T23:55:47Z",
+      "updated_at": "2026-12-24T03:55:05Z",
+      "pushed_at": "2026-12-23T07:52:45Z"
+    },
+    {
       "id": 1500913374,
       "name": "AI-Manga-Girl-Generator",
       "full_name": "anbianpatrick/AI-Manga-Girl-Generator",
@@ -10282,21 +10297,6 @@
       "created_at": "2026-12-15T16:06:16Z",
       "updated_at": "2026-12-18T10:02:29Z",
       "pushed_at": "2026-12-15T16:06:41Z"
-    },
-    {
-      "id": 1503809989,
-      "name": "K2XPC",
-      "full_name": "dodoflump/K2XPC",
-      "description": "Killzone 2 running natively on Windows, built on your PC from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
-      "html_url": "https://github.com/dodoflump/K2XPC",
-      "homepage": null,
-      "stars": 350,
-      "forks": 11,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-19T23:55:47Z",
-      "updated_at": "2026-12-23T21:54:47Z",
-      "pushed_at": "2026-12-23T07:52:45Z"
     },
     {
       "id": 1470133548,
@@ -11144,6 +11144,21 @@
       "pushed_at": "2026-11-25T11:48:13Z"
     },
     {
+      "id": 1504013475,
+      "name": "ThreadFit",
+      "full_name": "ycwdjb599-hub/ThreadFit",
+      "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
+      "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
+      "homepage": "https://threadfit-emi.pages.dev/",
+      "stars": 342,
+      "forks": 41,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-20T05:30:44Z",
+      "updated_at": "2026-12-24T05:24:05Z",
+      "pushed_at": "2026-12-22T06:29:51Z"
+    },
+    {
       "id": 1474601482,
       "name": "windows-clipboard-sync-manager",
       "full_name": "Codelab781/windows-clipboard-sync-manager",
@@ -11435,21 +11450,6 @@
       "created_at": "2026-11-21T17:10:50Z",
       "updated_at": "2026-11-26T22:57:08Z",
       "pushed_at": "2026-11-27T22:28:12Z"
-    },
-    {
-      "id": 1504013475,
-      "name": "ThreadFit",
-      "full_name": "ycwdjb599-hub/ThreadFit",
-      "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
-      "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
-      "homepage": "https://threadfit-emi.pages.dev/",
-      "stars": 337,
-      "forks": 40,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-20T05:30:44Z",
-      "updated_at": "2026-12-23T19:05:08Z",
-      "pushed_at": "2026-12-22T06:29:51Z"
     },
     {
       "id": 1466561389,
@@ -16527,6 +16527,21 @@
       "pushed_at": "2026-11-10T16:08:39Z"
     },
     {
+      "id": 1502932759,
+      "name": "html-canvas",
+      "full_name": "tt-a1i/html-canvas",
+      "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
+      "html_url": "https://github.com/tt-a1i/html-canvas",
+      "homepage": null,
+      "stars": 294,
+      "forks": 20,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-19T06:29:35Z",
+      "updated_at": "2026-12-24T04:03:55Z",
+      "pushed_at": "2026-12-19T10:41:20Z"
+    },
+    {
       "id": 1470148567,
       "name": "playground-ai",
       "full_name": "hannahgoel/playground-ai",
@@ -16809,7 +16824,7 @@
       ],
       "created_at": "2026-12-18T12:24:15Z",
       "updated_at": "2026-12-22T15:49:15Z",
-      "pushed_at": "2026-12-23T14:45:53Z"
+      "pushed_at": "2026-12-23T23:51:26Z"
     },
     {
       "id": 1470097074,
@@ -17064,21 +17079,6 @@
       "created_at": "2026-11-30T03:48:32Z",
       "updated_at": "2026-11-30T05:19:04Z",
       "pushed_at": "2026-11-30T03:48:54Z"
-    },
-    {
-      "id": 1502932759,
-      "name": "html-canvas",
-      "full_name": "tt-a1i/html-canvas",
-      "description": "Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding agent.",
-      "html_url": "https://github.com/tt-a1i/html-canvas",
-      "homepage": null,
-      "stars": 291,
-      "forks": 20,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-19T06:29:35Z",
-      "updated_at": "2026-12-23T22:10:03Z",
-      "pushed_at": "2026-12-19T10:41:20Z"
     },
     {
       "id": 1470151464,
@@ -19166,6 +19166,32 @@
       "pushed_at": "2026-11-23T19:20:47Z"
     },
     {
+      "id": 1506789433,
+      "name": "PawMuse",
+      "full_name": "ConnorAILaurent/PawMuse",
+      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "html_url": "https://github.com/ConnorAILaurent/PawMuse",
+      "homepage": "https://pawmuse.feixucoffee.xyz",
+      "stars": 250,
+      "forks": 20,
+      "language": null,
+      "topics": [
+        "3d-pet",
+        "ai-agent",
+        "ai-desktop-pet",
+        "desktop-companion",
+        "indie-app",
+        "macos",
+        "productivity",
+        "tauri",
+        "threejs",
+        "windows"
+      ],
+      "created_at": "2026-12-22T08:07:57Z",
+      "updated_at": "2026-12-24T05:20:52Z",
+      "pushed_at": "2026-12-23T20:58:13Z"
+    },
+    {
       "id": 1477337745,
       "name": "gpt2-webui",
       "full_name": "Jeffereyn163/gpt2-webui",
@@ -20512,6 +20538,30 @@
       "created_at": "2026-11-30T03:21:11Z",
       "updated_at": "2026-11-30T04:34:04Z",
       "pushed_at": "2026-11-30T03:21:31Z"
+    },
+    {
+      "id": 1508375396,
+      "name": "awesome-geo-benchmarks",
+      "full_name": "Albert-Weasker/awesome-geo-benchmarks",
+      "description": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
+      "html_url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
+      "homepage": "https://niubigeo.ai/research",
+      "stars": 226,
+      "forks": 47,
+      "language": null,
+      "topics": [
+        "ai-search",
+        "ai-visibility",
+        "benchmarks",
+        "dataset",
+        "generative-engine-optimization",
+        "geo",
+        "llm-evaluation",
+        "seo"
+      ],
+      "created_at": "2026-12-23T08:49:07Z",
+      "updated_at": "2026-12-24T05:24:56Z",
+      "pushed_at": "2026-12-24T01:30:39Z"
     },
     {
       "id": 1467888924,
@@ -24671,30 +24721,6 @@
       "pushed_at": "2026-11-28T18:29:23Z"
     },
     {
-      "id": 1508375396,
-      "name": "awesome-geo-benchmarks",
-      "full_name": "Albert-Weasker/awesome-geo-benchmarks",
-      "description": "Open GEO & AI Search Visibility benchmarks (34 SaaS/AI brands, 6,694 cited URLs across ChatGPT & Perplexity) + 10-platform GEO tool comparison matrix.",
-      "html_url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
-      "homepage": "https://niubigeo.ai/research",
-      "stars": 202,
-      "forks": 47,
-      "language": null,
-      "topics": [
-        "ai-search",
-        "ai-visibility",
-        "benchmarks",
-        "dataset",
-        "generative-engine-optimization",
-        "geo",
-        "llm-evaluation",
-        "seo"
-      ],
-      "created_at": "2026-12-23T08:49:07Z",
-      "updated_at": "2026-12-23T22:11:22Z",
-      "pushed_at": "2026-12-23T09:43:31Z"
-    },
-    {
       "id": 1482827598,
       "name": "portwatch-vi-toolkit",
       "full_name": "SailmakerSave/portwatch-vi-toolkit",
@@ -26105,6 +26131,21 @@
       "pushed_at": "2026-12-17T16:49:09Z"
     },
     {
+      "id": 1508604490,
+      "name": "talktofit-3d-exercises",
+      "full_name": "cihataykas/talktofit-3d-exercises",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "homepage": "https://cihataykas.github.io/talktofit-3d-exercises/",
+      "stars": 200,
+      "forks": 24,
+      "language": "Kotlin",
+      "topics": [],
+      "created_at": "2026-12-23T12:08:43Z",
+      "updated_at": "2026-12-24T05:19:04Z",
+      "pushed_at": "2026-12-23T17:45:29Z"
+    },
+    {
       "id": 1437373656,
       "name": "SketchUp-Pro",
       "full_name": "ScalarGrouse/SketchUp-Pro",
@@ -26236,7 +26277,7 @@
       "html_url": "https://github.com/khang99kl/ai-pentest",
       "homepage": "https://khang99kl.github.io/ai-pentest/",
       "stars": 199,
-      "forks": 12,
+      "forks": 13,
       "language": "Python",
       "topics": [
         "ai-pentest",
@@ -28767,6 +28808,29 @@
       "pushed_at": "2026-12-16T15:58:21Z"
     },
     {
+      "id": 1502537186,
+      "name": "mobile-dive",
+      "full_name": "PallavAg/mobile-dive",
+      "description": "Control your iPhone by voice with Skydive. Standalone iOS app with on-device pairing, live screen sharing and touch control.",
+      "html_url": "https://github.com/PallavAg/mobile-dive",
+      "homepage": "https://mobile-dive.web.app/",
+      "stars": 189,
+      "forks": 32,
+      "language": "Swift",
+      "topics": [
+        "ios",
+        "iphone",
+        "rust",
+        "skydive",
+        "swiftui",
+        "voice-control",
+        "webrtc"
+      ],
+      "created_at": "2026-12-18T20:43:01Z",
+      "updated_at": "2026-12-24T05:08:56Z",
+      "pushed_at": "2026-12-23T22:07:31Z"
+    },
+    {
       "id": 1466582289,
       "name": "dlss-5-swapper-compatibility",
       "full_name": "void52897-star/dlss-5-swapper-compatibility",
@@ -29299,29 +29363,6 @@
       "created_at": "2026-11-30T06:12:21Z",
       "updated_at": "2026-12-06T15:53:16Z",
       "pushed_at": "2026-11-30T13:27:21Z"
-    },
-    {
-      "id": 1502537186,
-      "name": "mobile-dive",
-      "full_name": "PallavAg/mobile-dive",
-      "description": "Control your iPhone by voice with Skydive. Standalone iOS app with on-device pairing, live screen sharing and touch control.",
-      "html_url": "https://github.com/PallavAg/mobile-dive",
-      "homepage": "https://mobile-dive.web.app/",
-      "stars": 185,
-      "forks": 28,
-      "language": "Swift",
-      "topics": [
-        "ios",
-        "iphone",
-        "rust",
-        "skydive",
-        "swiftui",
-        "voice-control",
-        "webrtc"
-      ],
-      "created_at": "2026-12-18T20:43:01Z",
-      "updated_at": "2026-12-23T20:20:53Z",
-      "pushed_at": "2026-12-23T22:07:31Z"
     },
     {
       "id": 1419705266,
@@ -30183,6 +30224,31 @@
       "pushed_at": "2026-11-25T00:41:40Z"
     },
     {
+      "id": 1504824878,
+      "name": "ai-character",
+      "full_name": "hawerjamon/ai-character",
+      "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
+      "html_url": "https://github.com/hawerjamon/ai-character",
+      "homepage": "https://hawerjamon.github.io/ai-character/",
+      "stars": 176,
+      "forks": 8,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-tools",
+        "automation",
+        "character",
+        "cli",
+        "developer-tools",
+        "open-source",
+        "python",
+        "tools"
+      ],
+      "created_at": "2026-12-20T20:59:37Z",
+      "updated_at": "2026-12-24T03:58:34Z",
+      "pushed_at": "2026-12-23T22:56:27Z"
+    },
+    {
       "id": 1474634766,
       "name": "hyperliquid-perp-market-maker-bot-jalelin",
       "full_name": "Duowriters/hyperliquid-perp-market-maker-bot-jalelin",
@@ -30383,31 +30449,6 @@
       "created_at": "2026-12-14T00:23:31Z",
       "updated_at": "2026-12-17T04:56:18Z",
       "pushed_at": "2026-12-14T00:24:27Z"
-    },
-    {
-      "id": 1504824878,
-      "name": "ai-character",
-      "full_name": "hawerjamon/ai-character",
-      "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
-      "html_url": "https://github.com/hawerjamon/ai-character",
-      "homepage": "https://hawerjamon.github.io/ai-character/",
-      "stars": 175,
-      "forks": 7,
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-tools",
-        "automation",
-        "character",
-        "cli",
-        "developer-tools",
-        "open-source",
-        "python",
-        "tools"
-      ],
-      "created_at": "2026-12-20T20:59:37Z",
-      "updated_at": "2026-12-23T01:07:58Z",
-      "pushed_at": "2026-12-22T03:43:09Z"
     },
     {
       "id": 1415917854,
@@ -30894,32 +30935,6 @@
       "created_at": "2026-11-24T12:35:16Z",
       "updated_at": "2026-11-25T23:46:00Z",
       "pushed_at": "2026-11-25T11:55:51Z"
-    },
-    {
-      "id": 1506789433,
-      "name": "PawMuse",
-      "full_name": "ConnorAILaurent/PawMuse",
-      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
-      "html_url": "https://github.com/ConnorAILaurent/PawMuse",
-      "homepage": "https://pawmuse.feixucoffee.xyz",
-      "stars": 170,
-      "forks": 16,
-      "language": null,
-      "topics": [
-        "3d-pet",
-        "ai-agent",
-        "ai-desktop-pet",
-        "desktop-companion",
-        "indie-app",
-        "macos",
-        "productivity",
-        "tauri",
-        "threejs",
-        "windows"
-      ],
-      "created_at": "2026-12-22T08:07:57Z",
-      "updated_at": "2026-12-23T22:40:42Z",
-      "pushed_at": "2026-12-23T20:58:13Z"
     },
     {
       "id": 1499901270,
@@ -33099,6 +33114,32 @@
       "pushed_at": "2026-11-28T04:56:26Z"
     },
     {
+      "id": 1505397724,
+      "name": "gemini-web-bridge",
+      "full_name": "TKY-27/gemini-web-bridge",
+      "description": "Use Gemini Web in Codex CLI, OpenCode, Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
+      "html_url": "https://github.com/TKY-27/gemini-web-bridge",
+      "homepage": null,
+      "stars": 158,
+      "forks": 10,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "codex-cli",
+        "deepseek-harness",
+        "gemini",
+        "gemini-web",
+        "hermes-agent",
+        "nodejs",
+        "openai-compatible",
+        "opencode",
+        "pi-coding-agent"
+      ],
+      "created_at": "2026-12-21T09:13:35Z",
+      "updated_at": "2026-12-24T03:25:50Z",
+      "pushed_at": "2026-12-22T19:37:21Z"
+    },
+    {
       "id": 1466970870,
       "name": "solana-memecoin-raydium-v4-meteora-dlmm-portable-x64",
       "full_name": "brown-99r5/solana-memecoin-raydium-v4-meteora-dlmm-portable-x64",
@@ -33196,32 +33237,6 @@
       "created_at": "2026-10-14T18:34:11Z",
       "updated_at": "2026-10-20T21:17:18Z",
       "pushed_at": "2026-10-20T21:15:59Z"
-    },
-    {
-      "id": 1505397724,
-      "name": "gemini-web-bridge",
-      "full_name": "TKY-27/gemini-web-bridge",
-      "description": "Use Gemini Web in Codex CLI, OpenCode, Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
-      "html_url": "https://github.com/TKY-27/gemini-web-bridge",
-      "homepage": null,
-      "stars": 157,
-      "forks": 10,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agents",
-        "codex-cli",
-        "deepseek-harness",
-        "gemini",
-        "gemini-web",
-        "hermes-agent",
-        "nodejs",
-        "openai-compatible",
-        "opencode",
-        "pi-coding-agent"
-      ],
-      "created_at": "2026-12-21T09:13:35Z",
-      "updated_at": "2026-12-23T16:15:36Z",
-      "pushed_at": "2026-12-22T19:37:21Z"
     },
     {
       "id": 1382304020,
@@ -34692,21 +34707,6 @@
       "pushed_at": "2026-11-12T20:03:18Z"
     },
     {
-      "id": 1508604490,
-      "name": "talktofit-3d-exercises",
-      "full_name": "cihataykas/talktofit-3d-exercises",
-      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
-      "homepage": "https://cihataykas.github.io/talktofit-3d-exercises/",
-      "stars": 150,
-      "forks": 18,
-      "language": "Kotlin",
-      "topics": [],
-      "created_at": "2026-12-23T12:08:43Z",
-      "updated_at": "2026-12-23T22:39:26Z",
-      "pushed_at": "2026-12-23T17:45:29Z"
-    },
-    {
       "id": 1418592001,
       "name": "ComfyUI-MangaScreen",
       "full_name": "ashukae/ComfyUI-MangaScreen",
@@ -35033,6 +35033,30 @@
       "created_at": "2026-12-09T12:17:22Z",
       "updated_at": "2026-12-09T17:43:14Z",
       "pushed_at": "2026-12-09T17:13:19Z"
+    },
+    {
+      "id": 1508755802,
+      "name": "cve-2026-114015-capture",
+      "full_name": "taisuii/cve-2026-114015-capture",
+      "description": "GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture — Go, embedded web UI, malformed-leaf proxy, pcap/keylog export, self-test, affected Apple versions",
+      "html_url": "https://github.com/taisuii/cve-2026-114015-capture",
+      "homepage": null,
+      "stars": 147,
+      "forks": 94,
+      "language": "Go",
+      "topics": [
+        "apple",
+        "boringssl",
+        "cve-2026-114015",
+        "golang",
+        "mitm",
+        "packet-capture",
+        "security-tools",
+        "tls"
+      ],
+      "created_at": "2026-12-23T14:12:31Z",
+      "updated_at": "2026-12-24T05:27:15Z",
+      "pushed_at": "2026-12-23T14:12:37Z"
     },
     {
       "id": 1431620755,
@@ -36902,8 +36926,39 @@
         "undres"
       ],
       "created_at": "2026-12-18T18:47:07Z",
-      "updated_at": "2026-12-22T23:50:53Z",
-      "pushed_at": "2026-12-23T21:44:45Z"
+      "updated_at": "2026-12-24T03:14:04Z",
+      "pushed_at": "2026-12-24T02:06:26Z"
+    },
+    {
+      "id": 1502433766,
+      "name": "ai-video-generator",
+      "full_name": "ashu001-001/ai-video-generator",
+      "description": "Ai Video Generator turns prompts and stills into short clips for review.",
+      "html_url": "https://github.com/ashu001-001/ai-video-generator",
+      "homepage": null,
+      "stars": 137,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "adult-api",
+        "ai-chat-review",
+        "ai-futanari-generator",
+        "ai-image-generator-free",
+        "ai-manga-generator",
+        "ai-roleplay",
+        "ai-story-generator",
+        "grok-spicy-prompts",
+        "image-to-video-ai",
+        "nomi-ai",
+        "nudity-detector",
+        "spicy-ai-video-generator",
+        "spicyapi",
+        "uncensored-model",
+        "wan-nsfw"
+      ],
+      "created_at": "2026-12-18T18:48:37Z",
+      "updated_at": "2026-12-24T04:03:42Z",
+      "pushed_at": "2026-12-24T02:15:00Z"
     },
     {
       "id": 1427871238,
@@ -36965,37 +37020,6 @@
       "pushed_at": "2026-11-24T04:29:39Z"
     },
     {
-      "id": 1502433766,
-      "name": "ai-video-generator",
-      "full_name": "ashu001-001/ai-video-generator",
-      "description": "Ai Video Generator turns prompts and stills into short clips for review.",
-      "html_url": "https://github.com/ashu001-001/ai-video-generator",
-      "homepage": null,
-      "stars": 136,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [
-        "adult-api",
-        "ai-chat-review",
-        "ai-futanari-generator",
-        "ai-image-generator-free",
-        "ai-manga-generator",
-        "ai-roleplay",
-        "ai-story-generator",
-        "grok-spicy-prompts",
-        "image-to-video-ai",
-        "nomi-ai",
-        "nudity-detector",
-        "spicy-ai-video-generator",
-        "spicyapi",
-        "uncensored-model",
-        "wan-nsfw"
-      ],
-      "created_at": "2026-12-18T18:48:37Z",
-      "updated_at": "2026-12-22T23:51:25Z",
-      "pushed_at": "2026-12-23T21:49:02Z"
-    },
-    {
       "id": 1504294197,
       "name": "whales2human",
       "full_name": "DenisSergeevitch/whales2human",
@@ -37003,12 +37027,12 @@
       "html_url": "https://github.com/DenisSergeevitch/whales2human",
       "homepage": null,
       "stars": 136,
-      "forks": 178,
+      "forks": 183,
       "language": "Python",
       "topics": [],
       "created_at": "2026-12-20T11:37:39Z",
       "updated_at": "2026-12-23T16:59:38Z",
-      "pushed_at": "2026-12-23T22:40:30Z"
+      "pushed_at": "2026-12-24T05:27:13Z"
     },
     {
       "id": 1457677646,
@@ -37165,7 +37189,7 @@
       ],
       "created_at": "2026-12-18T21:38:03Z",
       "updated_at": "2026-12-18T23:25:58Z",
-      "pushed_at": "2026-12-23T21:51:27Z"
+      "pushed_at": "2026-12-24T02:18:26Z"
     },
     {
       "id": 1502401206,
@@ -37182,7 +37206,7 @@
       ],
       "created_at": "2026-12-18T18:15:53Z",
       "updated_at": "2026-12-18T23:26:52Z",
-      "pushed_at": "2026-12-23T21:50:27Z"
+      "pushed_at": "2026-12-24T02:16:45Z"
     },
     {
       "id": 1502398729,
@@ -37202,7 +37226,7 @@
       ],
       "created_at": "2026-12-18T18:13:28Z",
       "updated_at": "2026-12-18T23:25:04Z",
-      "pushed_at": "2026-12-23T20:22:12Z"
+      "pushed_at": "2026-12-24T01:02:25Z"
     },
     {
       "id": 1502392488,
@@ -37219,7 +37243,7 @@
       ],
       "created_at": "2026-12-18T18:07:47Z",
       "updated_at": "2026-12-18T23:25:06Z",
-      "pushed_at": "2026-12-23T21:52:03Z"
+      "pushed_at": "2026-12-24T02:19:34Z"
     },
     {
       "id": 1502588386,
@@ -37253,7 +37277,7 @@
       ],
       "created_at": "2026-12-18T21:45:15Z",
       "updated_at": "2026-12-18T23:25:09Z",
-      "pushed_at": "2026-12-23T21:51:16Z"
+      "pushed_at": "2026-12-24T02:17:51Z"
     },
     {
       "id": 1502423563,
@@ -37279,7 +37303,7 @@
       ],
       "created_at": "2026-12-18T18:38:10Z",
       "updated_at": "2026-12-18T23:24:27Z",
-      "pushed_at": "2026-12-23T17:09:32Z"
+      "pushed_at": "2026-12-24T03:07:00Z"
     },
     {
       "id": 1502583895,
@@ -37301,7 +37325,7 @@
       ],
       "created_at": "2026-12-18T21:39:57Z",
       "updated_at": "2026-12-18T23:25:10Z",
-      "pushed_at": "2026-12-23T21:49:02Z"
+      "pushed_at": "2026-12-24T02:14:38Z"
     },
     {
       "id": 1502455281,
@@ -37327,7 +37351,7 @@
       ],
       "created_at": "2026-12-18T19:11:05Z",
       "updated_at": "2026-12-18T23:25:21Z",
-      "pushed_at": "2026-12-23T18:40:32Z"
+      "pushed_at": "2026-12-24T04:56:36Z"
     },
     {
       "id": 1502438186,
@@ -37349,7 +37373,7 @@
       ],
       "created_at": "2026-12-18T18:53:18Z",
       "updated_at": "2026-12-18T23:26:24Z",
-      "pushed_at": "2026-12-23T20:23:34Z"
+      "pushed_at": "2026-12-24T01:03:41Z"
     },
     {
       "id": 1502588977,
@@ -37379,7 +37403,7 @@
       ],
       "created_at": "2026-12-18T21:46:02Z",
       "updated_at": "2026-12-18T23:23:44Z",
-      "pushed_at": "2026-12-23T21:47:17Z"
+      "pushed_at": "2026-12-24T02:10:44Z"
     },
     {
       "id": 1502599352,
@@ -37399,7 +37423,7 @@
       ],
       "created_at": "2026-12-18T21:59:08Z",
       "updated_at": "2026-12-18T23:25:45Z",
-      "pushed_at": "2026-12-23T20:58:24Z"
+      "pushed_at": "2026-12-24T01:08:41Z"
     },
     {
       "id": 1502416092,
@@ -37424,7 +37448,7 @@
       ],
       "created_at": "2026-12-18T18:30:29Z",
       "updated_at": "2026-12-18T23:26:00Z",
-      "pushed_at": "2026-12-23T17:09:42Z"
+      "pushed_at": "2026-12-24T03:07:21Z"
     },
     {
       "id": 1386719155,
@@ -42967,6 +42991,42 @@
       "pushed_at": "2026-12-07T03:50:55Z"
     },
     {
+      "id": 1507880788,
+      "name": "u-he-uhbik-a",
+      "full_name": "Hongrastogi39/u-he-uhbik-a",
+      "description": "u-he Uhbik A is a stereo filter and EQ plugin for Windows audio production. Includes lowpass, highpass and bandpass filter modes, resonant cutoff control and flexible modulation options.",
+      "html_url": "https://github.com/Hongrastogi39/u-he-uhbik-a",
+      "homepage": "https://hongrastogi39.github.io/u-he-uhbik-a/",
+      "stars": 106,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "beginner-u-he",
+        "he-config",
+        "he-ehancements",
+        "he-guide",
+        "he-installer",
+        "he-midi-controller",
+        "he-new-version",
+        "he-pro-2026",
+        "he-tips",
+        "he-uhbik",
+        "he-vst3-plugins",
+        "how-to-install-u-he-windows",
+        "u-he",
+        "u-he-advanced-tutorial",
+        "u-he-for-pc",
+        "u-he-home-studio-setup",
+        "u-he-pros-and-cons",
+        "u-he-tips-and-tricks",
+        "u-he-uhbik-a",
+        "u-he-workflow-tips"
+      ],
+      "created_at": "2026-12-22T23:46:36Z",
+      "updated_at": "2026-12-24T05:28:42Z",
+      "pushed_at": "2026-12-23T00:09:34Z"
+    },
+    {
       "id": 1395984333,
       "name": "kantor-ai",
       "full_name": "kangkungmozzarella/kantor-ai",
@@ -43280,6 +43340,54 @@
       "pushed_at": "2026-12-15T03:30:58Z"
     },
     {
+      "id": 1503929857,
+      "name": "box-adb",
+      "full_name": "bizbox-asia/box-adb",
+      "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+      "html_url": "https://github.com/bizbox-asia/box-adb",
+      "homepage": null,
+      "stars": 104,
+      "forks": 34,
+      "language": "Rust",
+      "topics": [
+        "adb",
+        "android",
+        "automation",
+        "bizbox",
+        "devtools",
+        "mcp",
+        "rust"
+      ],
+      "created_at": "2026-12-20T03:15:28Z",
+      "updated_at": "2026-12-24T05:09:33Z",
+      "pushed_at": "2026-12-22T20:23:15Z"
+    },
+    {
+      "id": 1504825777,
+      "name": "PS5-Kraken-Jailbreak",
+      "full_name": "MotoSquid/PS5-Kraken-Jailbreak",
+      "description": "Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN",
+      "html_url": "https://github.com/MotoSquid/PS5-Kraken-Jailbreak",
+      "homepage": "https://github.com/MotoSquid/PS5-14.00-Debug-Menu",
+      "stars": 104,
+      "forks": 10,
+      "language": "JavaScript",
+      "topics": [
+        "aniketoshen",
+        "homebrew",
+        "inkjet",
+        "jailbreak",
+        "kraken",
+        "ps5",
+        "ps5-1400",
+        "ps5-1410",
+        "ps5-jailbreak"
+      ],
+      "created_at": "2026-12-20T21:00:44Z",
+      "updated_at": "2026-12-24T05:01:06Z",
+      "pushed_at": "2026-12-24T01:38:44Z"
+    },
+    {
       "id": 1390845863,
       "name": "Refract",
       "full_name": "MIXIDtheSilly/Refract",
@@ -43387,6 +43495,57 @@
       "created_at": "2026-12-08T05:58:50Z",
       "updated_at": "2026-12-09T09:42:33Z",
       "pushed_at": "2026-12-12T06:25:43Z"
+    },
+    {
+      "id": 1504141716,
+      "name": "clothlab-3d",
+      "full_name": "aronhy/clothlab-3d",
+      "description": "Real-time interactive 3D cloth & fastener-untying physics sandbox (Three.js + XPBD)",
+      "html_url": "https://github.com/aronhy/clothlab-3d",
+      "homepage": null,
+      "stars": 103,
+      "forks": 27,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-20T08:31:10Z",
+      "updated_at": "2026-12-24T04:56:40Z",
+      "pushed_at": "2026-12-21T06:03:48Z"
+    },
+    {
+      "id": 1507843660,
+      "name": "ik-multimedia-arc-system-4",
+      "full_name": "kelechil/ik-multimedia-arc-system-4",
+      "description": "IK Multimedia Arc System 4 is room correction software that measures your studio and applies a calibration filter to your monitor output.",
+      "html_url": "https://github.com/kelechil/ik-multimedia-arc-system-4",
+      "homepage": "https://kelechil.github.io/ik-multimedia-arc-system-4/",
+      "stars": 103,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "alternative-to-multimedia-arc",
+        "arc-4-32-bit",
+        "arc-4-advanced-tutorial",
+        "arc-4-home-studio-setup",
+        "arc-4-new-version",
+        "arc-4-system-requirements",
+        "arc-4-tips-and-tricks",
+        "arc-4-v2026",
+        "beginner-arc-4",
+        "how-to-install-arc-4",
+        "ik-multimedia-arc-system",
+        "ik-multimedia-arc-system-advanced-tutorial",
+        "ik-multimedia-arc-system-basics",
+        "ik-multimedia-arc-system-workflow-tips",
+        "ik-multimedia-tutorial-for-beginners",
+        "ik-multimedia-v2026",
+        "multimedia",
+        "multimedia-arc-installation-guide",
+        "multimedia-arc-release",
+        "multimedia-converters"
+      ],
+      "created_at": "2026-12-22T22:59:44Z",
+      "updated_at": "2026-12-24T05:27:44Z",
+      "pushed_at": "2026-12-23T00:07:44Z"
     },
     {
       "id": 1446135312,
@@ -44504,19 +44663,40 @@
       "pushed_at": "2026-11-24T03:58:32Z"
     },
     {
-      "id": 1504141716,
-      "name": "clothlab-3d",
-      "full_name": "aronhy/clothlab-3d",
-      "description": "Real-time interactive 3D cloth & fastener-untying physics sandbox (Three.js + XPBD)",
-      "html_url": "https://github.com/aronhy/clothlab-3d",
-      "homepage": null,
+      "id": 1507872728,
+      "name": "llamabot",
+      "full_name": "Madisonkoc/llamabot",
+      "description": "Routes chat messages to local language models with tool calling and memory in Llamabot.",
+      "html_url": "https://github.com/Madisonkoc/llamabot",
+      "homepage": "https://madisonkoc.github.io/llamabot/",
       "stars": 102,
-      "forks": 26,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-20T08:31:10Z",
-      "updated_at": "2026-12-23T13:41:28Z",
-      "pushed_at": "2026-12-21T06:03:48Z"
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "bot",
+        "cli",
+        "discordapp",
+        "llamabot",
+        "llamabot-comparison",
+        "llamabot-complete",
+        "llamabot-desktop",
+        "llamabot-features",
+        "llamabot-latest",
+        "llamabot-license",
+        "llamabot-portable",
+        "llamabot-premium",
+        "llamabot-pricing",
+        "llamabot-review",
+        "llamabot-tutorial",
+        "llamabot-ultimate",
+        "llamabot-update",
+        "ollama",
+        "telegram",
+        "telegrambot"
+      ],
+      "created_at": "2026-12-22T23:36:01Z",
+      "updated_at": "2026-12-24T05:18:17Z",
+      "pushed_at": "2026-12-23T00:08:53Z"
     },
     {
       "id": 1502546903,
@@ -44664,54 +44844,6 @@
       "created_at": "2026-11-10T19:49:55Z",
       "updated_at": "2026-11-14T17:53:48Z",
       "pushed_at": "2026-11-16T08:53:25Z"
-    },
-    {
-      "id": 1503929857,
-      "name": "box-adb",
-      "full_name": "bizbox-asia/box-adb",
-      "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
-      "html_url": "https://github.com/bizbox-asia/box-adb",
-      "homepage": null,
-      "stars": 101,
-      "forks": 31,
-      "language": "Rust",
-      "topics": [
-        "adb",
-        "android",
-        "automation",
-        "bizbox",
-        "devtools",
-        "mcp",
-        "rust"
-      ],
-      "created_at": "2026-12-20T03:15:28Z",
-      "updated_at": "2026-12-22T13:51:33Z",
-      "pushed_at": "2026-12-22T20:23:15Z"
-    },
-    {
-      "id": 1504825777,
-      "name": "PS5-Kraken-Jailbreak",
-      "full_name": "MotoSquid/PS5-Kraken-Jailbreak",
-      "description": "Kraken — community-friendly PS5 14.00–14.10 jailbreak with the Inkjet web launcher and AniketosHEN",
-      "html_url": "https://github.com/MotoSquid/PS5-Kraken-Jailbreak",
-      "homepage": "https://github.com/MotoSquid/PS5-14.00-Debug-Menu",
-      "stars": 101,
-      "forks": 10,
-      "language": "JavaScript",
-      "topics": [
-        "aniketoshen",
-        "homebrew",
-        "inkjet",
-        "jailbreak",
-        "kraken",
-        "ps5",
-        "ps5-1400",
-        "ps5-1410",
-        "ps5-jailbreak"
-      ],
-      "created_at": "2026-12-20T21:00:44Z",
-      "updated_at": "2026-12-23T17:46:45Z",
-      "pushed_at": "2026-12-23T22:13:37Z"
     },
     {
       "id": 1405556648,
@@ -45395,6 +45527,114 @@
       "created_at": "2026-12-16T00:36:44Z",
       "updated_at": "2026-12-22T18:52:22Z",
       "pushed_at": "2026-12-16T01:40:40Z"
+    },
+    {
+      "id": 1507835289,
+      "name": "bolt-diy",
+      "full_name": "jerryansari1992/bolt-diy",
+      "description": "For makers building custom hardware, Bolt Diy is the Windows app that turns assembly steps into guided interactive build instructions.",
+      "html_url": "https://github.com/jerryansari1992/bolt-diy",
+      "homepage": "https://jerryansari1992.github.io/bolt-diy/",
+      "stars": 100,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "bolt",
+        "bolt-diy",
+        "bolt-diy-advanced-tutorial",
+        "bolt-diy-basics",
+        "bolt-diy-for-beginners",
+        "bolt-diy-new-version",
+        "bolt-diy-review",
+        "bolt-diy-setup-guide",
+        "bolt-diy-tutorial",
+        "bolt-diy-workflow-tips",
+        "chatbot",
+        "cms",
+        "developer-tools",
+        "drug-discovery",
+        "neo4j",
+        "remix",
+        "slack",
+        "symfony",
+        "twig",
+        "websocket"
+      ],
+      "created_at": "2026-12-22T22:50:13Z",
+      "updated_at": "2026-12-24T05:27:18Z",
+      "pushed_at": "2026-12-23T00:07:05Z"
+    },
+    {
+      "id": 1507837220,
+      "name": "codestory-aide",
+      "full_name": "JIA-ISABELLA/codestory-aide",
+      "description": "Codestory Aide is a code documentation generator for Windows projects. Supports source analysis, inline comment drafting and Markdown output, with repository indexing included.",
+      "html_url": "https://github.com/JIA-ISABELLA/codestory-aide",
+      "homepage": "https://jia-isabella.github.io/codestory-aide/",
+      "stars": 100,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "alternative-to-codestory-aide",
+        "beginner-codestory-aide",
+        "chingu-voyage",
+        "codestory",
+        "codestory-aide",
+        "codestory-aide-advanced-tutorial",
+        "codestory-aide-basics",
+        "codestory-aide-review",
+        "codestory-aide-system-requirements",
+        "codestory-aide-tutorial",
+        "codestory-aide-workflow-tips",
+        "developer-tools",
+        "express",
+        "git",
+        "knowledge-graph",
+        "semantic-search",
+        "static-analysis",
+        "tree-sitter",
+        "vscode-extension",
+        "vuejs2"
+      ],
+      "created_at": "2026-12-22T22:52:19Z",
+      "updated_at": "2026-12-24T05:22:59Z",
+      "pushed_at": "2026-12-23T00:07:15Z"
+    },
+    {
+      "id": 1507867863,
+      "name": "qodo-cover",
+      "full_name": "reyes973/qodo-cover",
+      "description": "Qodo Cover is a tool that generates unit tests for your code and verifies that they increase coverage.",
+      "html_url": "https://github.com/reyes973/qodo-cover",
+      "homepage": "https://reyes973.github.io/qodo-cover/",
+      "stars": 100,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "beginner-qodo-cover",
+        "code-review",
+        "coding-assistant",
+        "copilot",
+        "cursor",
+        "devtools",
+        "ollama",
+        "pull-request",
+        "qodo",
+        "qodo-cover",
+        "qodo-cover-advanced-tutorial",
+        "qodo-cover-basics",
+        "qodo-cover-desktop",
+        "qodo-cover-installation-guide",
+        "qodo-cover-review",
+        "qodo-cover-tutorial",
+        "qodo-cover-workflow-tips",
+        "testing",
+        "v0",
+        "windsurf"
+      ],
+      "created_at": "2026-12-22T23:29:50Z",
+      "updated_at": "2026-12-24T05:24:55Z",
+      "pushed_at": "2026-12-23T00:08:25Z"
     },
     {
       "id": 1438082267,
@@ -51438,43 +51678,7 @@
       ],
       "created_at": "2026-12-20T21:00:09Z",
       "updated_at": "2026-12-22T21:17:19Z",
-      "pushed_at": "2026-12-22T03:43:49Z"
-    },
-    {
-      "id": 1507835289,
-      "name": "bolt-diy",
-      "full_name": "jerryansari1992/bolt-diy",
-      "description": "For makers building custom hardware, Bolt Diy is the Windows app that turns assembly steps into guided interactive build instructions.",
-      "html_url": "https://github.com/jerryansari1992/bolt-diy",
-      "homepage": "https://jerryansari1992.github.io/bolt-diy/",
-      "stars": 66,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "bolt",
-        "bolt-diy",
-        "bolt-diy-advanced-tutorial",
-        "bolt-diy-basics",
-        "bolt-diy-for-beginners",
-        "bolt-diy-new-version",
-        "bolt-diy-review",
-        "bolt-diy-setup-guide",
-        "bolt-diy-tutorial",
-        "bolt-diy-workflow-tips",
-        "chatbot",
-        "cms",
-        "developer-tools",
-        "drug-discovery",
-        "neo4j",
-        "remix",
-        "slack",
-        "symfony",
-        "twig",
-        "websocket"
-      ],
-      "created_at": "2026-12-22T22:50:13Z",
-      "updated_at": "2026-12-23T22:41:18Z",
-      "pushed_at": "2026-12-23T00:07:05Z"
+      "pushed_at": "2026-12-23T22:58:35Z"
     },
     {
       "id": 1502301352,
@@ -52531,7 +52735,7 @@
       ],
       "created_at": "2026-12-20T20:59:16Z",
       "updated_at": "2026-12-22T21:15:07Z",
-      "pushed_at": "2026-12-22T03:43:29Z"
+      "pushed_at": "2026-12-23T22:57:10Z"
     },
     {
       "id": 1446938586,
@@ -52991,42 +53195,6 @@
       "created_at": "2026-12-01T20:56:00Z",
       "updated_at": "2026-12-07T11:50:24Z",
       "pushed_at": "2026-12-01T20:56:21Z"
-    },
-    {
-      "id": 1507837220,
-      "name": "codestory-aide",
-      "full_name": "JIA-ISABELLA/codestory-aide",
-      "description": "Codestory Aide is a code documentation generator for Windows projects. Supports source analysis, inline comment drafting and Markdown output, with repository indexing included.",
-      "html_url": "https://github.com/JIA-ISABELLA/codestory-aide",
-      "homepage": "https://jia-isabella.github.io/codestory-aide/",
-      "stars": 58,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "alternative-to-codestory-aide",
-        "beginner-codestory-aide",
-        "chingu-voyage",
-        "codestory",
-        "codestory-aide",
-        "codestory-aide-advanced-tutorial",
-        "codestory-aide-basics",
-        "codestory-aide-review",
-        "codestory-aide-system-requirements",
-        "codestory-aide-tutorial",
-        "codestory-aide-workflow-tips",
-        "developer-tools",
-        "express",
-        "git",
-        "knowledge-graph",
-        "semantic-search",
-        "static-analysis",
-        "tree-sitter",
-        "vscode-extension",
-        "vuejs2"
-      ],
-      "created_at": "2026-12-22T22:52:19Z",
-      "updated_at": "2026-12-23T22:42:04Z",
-      "pushed_at": "2026-12-23T00:07:15Z"
     },
     {
       "id": 1446940366,
@@ -53606,42 +53774,6 @@
       "created_at": "2026-10-05T07:45:07Z",
       "updated_at": "2026-10-11T08:55:36Z",
       "pushed_at": "2026-10-09T05:18:56Z"
-    },
-    {
-      "id": 1507867863,
-      "name": "qodo-cover",
-      "full_name": "reyes973/qodo-cover",
-      "description": "Qodo Cover is a tool that generates unit tests for your code and verifies that they increase coverage.",
-      "html_url": "https://github.com/reyes973/qodo-cover",
-      "homepage": "https://reyes973.github.io/qodo-cover/",
-      "stars": 54,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "beginner-qodo-cover",
-        "code-review",
-        "coding-assistant",
-        "copilot",
-        "cursor",
-        "devtools",
-        "ollama",
-        "pull-request",
-        "qodo",
-        "qodo-cover",
-        "qodo-cover-advanced-tutorial",
-        "qodo-cover-basics",
-        "qodo-cover-desktop",
-        "qodo-cover-installation-guide",
-        "qodo-cover-review",
-        "qodo-cover-tutorial",
-        "qodo-cover-workflow-tips",
-        "testing",
-        "v0",
-        "windsurf"
-      ],
-      "created_at": "2026-12-22T23:29:50Z",
-      "updated_at": "2026-12-23T22:35:05Z",
-      "pushed_at": "2026-12-23T00:08:25Z"
     },
     {
       "id": 1388409097,
@@ -54460,7 +54592,7 @@
       ],
       "created_at": "2026-12-23T01:21:05Z",
       "updated_at": "2026-12-23T03:13:45Z",
-      "pushed_at": "2026-12-23T21:52:28Z"
+      "pushed_at": "2026-12-24T02:19:23Z"
     },
     {
       "id": 1507937891,
@@ -54484,7 +54616,7 @@
       ],
       "created_at": "2026-12-23T01:01:23Z",
       "updated_at": "2026-12-23T03:21:18Z",
-      "pushed_at": "2026-12-23T20:58:21Z"
+      "pushed_at": "2026-12-24T01:08:21Z"
     },
     {
       "id": 1507976490,
@@ -54510,7 +54642,7 @@
       ],
       "created_at": "2026-12-23T01:48:44Z",
       "updated_at": "2026-12-23T03:20:08Z",
-      "pushed_at": "2026-12-23T15:31:51Z"
+      "pushed_at": "2026-12-24T01:06:56Z"
     },
     {
       "id": 1507951890,
@@ -54542,7 +54674,66 @@
       ],
       "created_at": "2026-12-23T01:19:05Z",
       "updated_at": "2026-12-23T03:14:36Z",
-      "pushed_at": "2026-12-23T16:18:21Z"
+      "pushed_at": "2026-12-24T02:15:23Z"
+    },
+    {
+      "id": 1507970932,
+      "name": "anime-card-clash-roblox-script",
+      "full_name": "fastinfoclass04/anime-card-clash-roblox-script",
+      "description": "Auto-farm towers, raids, and bosses while cards pile up in Anime Card Clash",
+      "html_url": "https://github.com/fastinfoclass04/anime-card-clash-roblox-script",
+      "homepage": null,
+      "stars": 50,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "anime",
+        "anime-card",
+        "anime-card-clash",
+        "anime-card-clash-autofarm",
+        "anime-card-clash-roblox-script",
+        "anime-card-clash-script",
+        "anime-card-clash-script-pastebin",
+        "anime-card-roblox",
+        "anime-card-script",
+        "anime-script"
+      ],
+      "created_at": "2026-12-23T01:42:01Z",
+      "updated_at": "2026-12-23T03:20:09Z",
+      "pushed_at": "2026-12-24T02:17:34Z"
+    },
+    {
+      "id": 1507871797,
+      "name": "dandys-world-script-hub-roblox",
+      "full_name": "ojas2004-24/dandys-world-script-hub-roblox",
+      "description": "Automate generator repairs, machine skill checks, and item collection in Dandys World.",
+      "html_url": "https://github.com/ojas2004-24/dandys-world-script-hub-roblox",
+      "homepage": null,
+      "stars": 50,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "autofarm",
+        "dandy",
+        "dandy-s",
+        "dandy-s-roblox",
+        "dandy-s-script",
+        "dandy-s-world",
+        "dandy-s-world-script-hub",
+        "dandy-script",
+        "dandys",
+        "dandys-world-script-hub-roblox",
+        "hub",
+        "keyless",
+        "luau",
+        "roblox",
+        "script",
+        "script-gui",
+        "world"
+      ],
+      "created_at": "2026-12-22T23:34:48Z",
+      "updated_at": "2026-12-23T03:20:09Z",
+      "pushed_at": "2026-12-24T04:58:55Z"
     },
     {
       "id": 1392926487,
@@ -55608,6 +55799,34 @@
       "pushed_at": "2026-12-16T09:21:35Z"
     },
     {
+      "id": 1508694635,
+      "name": "headhunter-ai-job-search-agent",
+      "full_name": "sommons-1589/headhunter-ai-job-search-agent",
+      "description": "HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job seekers use it to filter relevant roles, streamline applications, and track hiring pipeline updates through an AI-powered assistant.",
+      "html_url": "https://github.com/sommons-1589/headhunter-ai-job-search-agent",
+      "homepage": null,
+      "stars": 43,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "automation",
+        "hh-ru",
+        "hh-ru-scraper",
+        "job-search",
+        "llama3",
+        "ollama",
+        "playwright",
+        "python",
+        "scraping",
+        "scraping-websites",
+        "stealth"
+      ],
+      "created_at": "2026-12-23T13:24:14Z",
+      "updated_at": "2026-12-24T05:18:10Z",
+      "pushed_at": "2026-12-24T00:00:00Z"
+    },
+    {
       "id": 1382441164,
       "name": "talking-head-reel",
       "full_name": "mariagorskikh/talking-head-reel",
@@ -56386,6 +56605,27 @@
       "created_at": "2026-11-14T23:08:41Z",
       "updated_at": "2026-11-19T13:55:22Z",
       "pushed_at": "2026-11-18T20:42:05Z"
+    },
+    {
+      "id": 1501684713,
+      "name": "coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide",
+      "full_name": "bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide",
+      "description": "As Stripe rolls out stricter AI agent payment standards, North American SaaS platforms are tightening card BIN and AVS billing address checks—here is the plain-English beginner guide to fixing card declined errors using CoreGold.",
+      "html_url": "https://github.com/bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide",
+      "homepage": "https://app.coregold.io/signup?invite_code=ADvlj9b",
+      "stars": 37,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "agent",
+        "ai",
+        "beginner",
+        "coregold",
+        "usd"
+      ],
+      "created_at": "2026-12-18T07:15:54Z",
+      "updated_at": "2026-12-23T12:19:44Z",
+      "pushed_at": "2026-12-18T07:18:48Z"
     },
     {
       "id": 1395215215,
