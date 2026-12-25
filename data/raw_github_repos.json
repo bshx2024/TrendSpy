@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026/12/26 03:38:50",
+  "fetched_at": "2026/12/26 07:46:40",
   "total_repos": 2387,
   "repos": [
     {
@@ -84,6 +84,32 @@
       "created_at": "2026-12-16T21:15:39Z",
       "updated_at": "2026-12-19T20:51:06Z",
       "pushed_at": "2026-12-18T19:53:11Z"
+    },
+    {
+      "id": 1504807038,
+      "name": "NemesIIS-Mitigation",
+      "full_name": "cicinauramaya/NemesIIS-Mitigation",
+      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "homepage": null,
+      "stars": 600,
+      "forks": 83,
+      "language": null,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis",
+        "mitigation",
+        "nemesiis",
+        "powershell",
+        "security-hardening",
+        "vulnerability-remediation",
+        "windows-server"
+      ],
+      "created_at": "2026-12-20T20:36:23Z",
+      "updated_at": "2026-12-25T22:54:33Z",
+      "pushed_at": "2026-12-24T19:04:46Z"
     },
     {
       "id": 1466772859,
@@ -379,32 +405,6 @@
       "created_at": "2026-11-29T11:06:58Z",
       "updated_at": "2026-11-30T20:58:20Z",
       "pushed_at": "2026-11-29T11:09:24Z"
-    },
-    {
-      "id": 1504807038,
-      "name": "NemesIIS-Mitigation",
-      "full_name": "cicinauramaya/NemesIIS-Mitigation",
-      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
-      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-      "homepage": null,
-      "stars": 593,
-      "forks": 80,
-      "language": null,
-      "topics": [
-        "aspnet",
-        "cve-2026-105519",
-        "cve-2026-142748",
-        "iis",
-        "mitigation",
-        "nemesiis",
-        "powershell",
-        "security-hardening",
-        "vulnerability-remediation",
-        "windows-server"
-      ],
-      "created_at": "2026-12-20T20:36:23Z",
-      "updated_at": "2026-12-25T15:54:44Z",
-      "pushed_at": "2026-12-24T19:04:46Z"
     },
     {
       "id": 1476528171,
@@ -1949,6 +1949,21 @@
       "pushed_at": "2026-11-03T18:34:28Z"
     },
     {
+      "id": 1505624592,
+      "name": "UiUi",
+      "full_name": "ktiays/UiUi",
+      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "html_url": "https://github.com/ktiays/UiUi",
+      "homepage": "https://uikit.even.how",
+      "stars": 507,
+      "forks": 29,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-21T12:38:31Z",
+      "updated_at": "2026-12-25T20:28:13Z",
+      "pushed_at": "2026-12-23T13:00:34Z"
+    },
+    {
       "id": 1428519987,
       "name": "ai-jailbreaks",
       "full_name": "Alejandros17487/ai-jailbreaks",
@@ -1970,21 +1985,6 @@
       "created_at": "2026-10-21T14:44:06Z",
       "updated_at": "2026-10-27T15:15:59Z",
       "pushed_at": "2026-10-21T14:49:16Z"
-    },
-    {
-      "id": 1505624592,
-      "name": "UiUi",
-      "full_name": "ktiays/UiUi",
-      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
-      "html_url": "https://github.com/ktiays/UiUi",
-      "homepage": "https://uikit.even.how",
-      "stars": 504,
-      "forks": 29,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-21T12:38:31Z",
-      "updated_at": "2026-12-25T16:59:38Z",
-      "pushed_at": "2026-12-23T13:00:34Z"
     },
     {
       "id": 1425063138,
@@ -2056,6 +2056,31 @@
       "created_at": "2026-12-17T18:14:39Z",
       "updated_at": "2026-12-20T09:33:33Z",
       "pushed_at": "2026-12-17T18:15:09Z"
+    },
+    {
+      "id": 1510687439,
+      "name": "magic-scraper",
+      "full_name": "Abomination81/magic-scraper",
+      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "html_url": "https://github.com/Abomination81/magic-scraper",
+      "homepage": "https://abomination81.com/magic-scraper/",
+      "stars": 503,
+      "forks": 63,
+      "language": "Python",
+      "topics": [
+        "cli",
+        "csv",
+        "data-extraction",
+        "json",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "web-scraper",
+        "web-scraping"
+      ],
+      "created_at": "2026-12-24T22:23:31Z",
+      "updated_at": "2026-12-25T23:46:35Z",
+      "pushed_at": "2026-12-24T22:26:21Z"
     },
     {
       "id": 1401821001,
@@ -3795,31 +3820,6 @@
       "pushed_at": "2026-12-17T18:51:53Z"
     },
     {
-      "id": 1510687439,
-      "name": "magic-scraper",
-      "full_name": "Abomination81/magic-scraper",
-      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-      "html_url": "https://github.com/Abomination81/magic-scraper",
-      "homepage": "https://abomination81.com/magic-scraper/",
-      "stars": 444,
-      "forks": 56,
-      "language": "Python",
-      "topics": [
-        "cli",
-        "csv",
-        "data-extraction",
-        "json",
-        "mcp-server",
-        "model-context-protocol",
-        "python",
-        "web-scraper",
-        "web-scraping"
-      ],
-      "created_at": "2026-12-24T22:23:31Z",
-      "updated_at": "2026-12-25T19:35:31Z",
-      "pushed_at": "2026-12-24T22:26:21Z"
-    },
-    {
       "id": 1437812726,
       "name": "shisei",
       "full_name": "wquguru/shisei",
@@ -4605,6 +4605,21 @@
       "pushed_at": "2026-11-21T12:36:53Z"
     },
     {
+      "id": 1503809989,
+      "name": "K2XPC",
+      "full_name": "dodoflump/K2XPC",
+      "description": "Killzone 2 running natively on Windows, Linux and Steam Deck, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+      "html_url": "https://github.com/dodoflump/K2XPC",
+      "homepage": null,
+      "stars": 410,
+      "forks": 15,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-19T23:55:47Z",
+      "updated_at": "2026-12-25T22:54:48Z",
+      "pushed_at": "2026-12-24T13:56:46Z"
+    },
+    {
       "id": 1466769365,
       "name": "postman-pro-win",
       "full_name": "northbranch2004/postman-pro-win",
@@ -4667,21 +4682,6 @@
       "created_at": "2026-10-04T11:37:45Z",
       "updated_at": "2026-10-04T11:50:18Z",
       "pushed_at": "2026-10-04T11:37:50Z"
-    },
-    {
-      "id": 1503809989,
-      "name": "K2XPC",
-      "full_name": "dodoflump/K2XPC",
-      "description": "Killzone 2 running natively on Windows, Linux and Steam Deck, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign and Skirmish, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
-      "html_url": "https://github.com/dodoflump/K2XPC",
-      "homepage": null,
-      "stars": 408,
-      "forks": 14,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-19T23:55:47Z",
-      "updated_at": "2026-12-25T19:23:52Z",
-      "pushed_at": "2026-12-24T13:56:46Z"
     },
     {
       "id": 1466651695,
@@ -9895,12 +9895,12 @@
       "description": "Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.",
       "html_url": "https://github.com/ycwdjb599-hub/ThreadFit",
       "homepage": "https://threadfit-emi.pages.dev/",
-      "stars": 366,
+      "stars": 367,
       "forks": 49,
       "language": "C++",
       "topics": [],
       "created_at": "2026-12-20T05:30:44Z",
-      "updated_at": "2026-12-25T19:02:47Z",
+      "updated_at": "2026-12-25T22:51:19Z",
       "pushed_at": "2026-12-24T11:11:43Z"
     },
     {
@@ -10398,7 +10398,7 @@
       ],
       "created_at": "2026-12-23T22:15:44Z",
       "updated_at": "2026-12-25T18:50:09Z",
-      "pushed_at": "2026-12-23T23:24:48Z"
+      "pushed_at": "2026-12-25T19:49:18Z"
     },
     {
       "id": 1434973188,
@@ -18357,7 +18357,7 @@
       ],
       "created_at": "2026-12-20T20:59:37Z",
       "updated_at": "2026-12-25T18:48:28Z",
-      "pushed_at": "2026-12-23T22:56:27Z"
+      "pushed_at": "2026-12-25T19:48:42Z"
     },
     {
       "id": 1448033453,
@@ -33995,7 +33995,7 @@
       ],
       "created_at": "2026-12-20T21:00:09Z",
       "updated_at": "2026-12-25T18:59:16Z",
-      "pushed_at": "2026-12-23T22:58:35Z"
+      "pushed_at": "2026-12-25T19:49:46Z"
     },
     {
       "id": 1473749252,
@@ -45372,7 +45372,7 @@
       ],
       "created_at": "2026-12-23T13:24:14Z",
       "updated_at": "2026-12-25T10:13:47Z",
-      "pushed_at": "2026-12-25T19:37:10Z"
+      "pushed_at": "2026-12-25T23:45:37Z"
     },
     {
       "id": 1377007152,
@@ -52892,6 +52892,42 @@
       "pushed_at": "2026-12-07T10:46:05Z"
     },
     {
+      "id": 1509388830,
+      "name": "open-maker",
+      "full_name": "afterlight-engineering/open-maker",
+      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+      "html_url": "https://github.com/afterlight-engineering/open-maker",
+      "homepage": "https://open-maker.app",
+      "stars": 71,
+      "forks": 10,
+      "language": "TypeScript",
+      "topics": [
+        "3d-builds-alternative",
+        "3d-design",
+        "3d-modeling",
+        "3d-printing",
+        "3mf",
+        "afterlight-engineering",
+        "ai-agents",
+        "ai-cad",
+        "build123d",
+        "cad",
+        "cad-software",
+        "claude",
+        "claude-code",
+        "codex",
+        "macos",
+        "open-source",
+        "parametric-cad",
+        "stl",
+        "text-to-3d",
+        "text-to-cad"
+      ],
+      "created_at": "2026-12-23T23:59:52Z",
+      "updated_at": "2026-12-25T23:36:11Z",
+      "pushed_at": "2026-12-25T20:09:38Z"
+    },
+    {
       "id": 1392901645,
       "name": "Simple-WAM",
       "full_name": "LeapLabTHU/Simple-WAM",
@@ -54362,7 +54398,7 @@
       ],
       "created_at": "2026-12-23T17:02:55Z",
       "updated_at": "2026-12-24T21:04:54Z",
-      "pushed_at": "2026-12-25T17:00:49Z"
+      "pushed_at": "2026-12-25T22:25:21Z"
     },
     {
       "id": 1388637178,
@@ -55593,42 +55629,6 @@
       "created_at": "2026-12-01T20:56:00Z",
       "updated_at": "2026-12-07T11:50:24Z",
       "pushed_at": "2026-12-01T20:56:21Z"
-    },
-    {
-      "id": 1509388830,
-      "name": "open-maker",
-      "full_name": "afterlight-engineering/open-maker",
-      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
-      "html_url": "https://github.com/afterlight-engineering/open-maker",
-      "homepage": "https://open-maker.app",
-      "stars": 58,
-      "forks": 8,
-      "language": "TypeScript",
-      "topics": [
-        "3d-builds-alternative",
-        "3d-design",
-        "3d-modeling",
-        "3d-printing",
-        "3mf",
-        "afterlight-engineering",
-        "ai-agents",
-        "ai-cad",
-        "build123d",
-        "cad",
-        "cad-software",
-        "claude",
-        "claude-code",
-        "codex",
-        "macos",
-        "open-source",
-        "parametric-cad",
-        "stl",
-        "text-to-3d",
-        "text-to-cad"
-      ],
-      "created_at": "2026-12-23T23:59:52Z",
-      "updated_at": "2026-12-25T19:37:57Z",
-      "pushed_at": "2026-12-25T19:31:11Z"
     },
     {
       "id": 1446940366,
@@ -57026,7 +57026,7 @@
       ],
       "created_at": "2026-12-23T01:21:05Z",
       "updated_at": "2026-12-25T01:00:43Z",
-      "pushed_at": "2026-12-25T17:31:51Z"
+      "pushed_at": "2026-12-25T22:37:01Z"
     },
     {
       "id": 1507937891,
@@ -57050,7 +57050,7 @@
       ],
       "created_at": "2026-12-23T01:01:23Z",
       "updated_at": "2026-12-25T01:00:42Z",
-      "pushed_at": "2026-12-25T15:19:46Z"
+      "pushed_at": "2026-12-25T20:59:19Z"
     },
     {
       "id": 1507976490,
@@ -57076,7 +57076,7 @@
       ],
       "created_at": "2026-12-23T01:48:44Z",
       "updated_at": "2026-12-25T01:00:45Z",
-      "pushed_at": "2026-12-25T15:19:13Z"
+      "pushed_at": "2026-12-25T20:58:58Z"
     },
     {
       "id": 1507951890,
@@ -57108,7 +57108,7 @@
       ],
       "created_at": "2026-12-23T01:19:05Z",
       "updated_at": "2026-12-25T01:00:43Z",
-      "pushed_at": "2026-12-25T17:03:53Z"
+      "pushed_at": "2026-12-25T22:28:57Z"
     },
     {
       "id": 1507970932,
@@ -57134,7 +57134,7 @@
       ],
       "created_at": "2026-12-23T01:42:01Z",
       "updated_at": "2026-12-25T01:00:45Z",
-      "pushed_at": "2026-12-25T17:10:52Z"
+      "pushed_at": "2026-12-25T22:33:11Z"
     },
     {
       "id": 1507871797,
@@ -57167,7 +57167,7 @@
       ],
       "created_at": "2026-12-22T23:34:48Z",
       "updated_at": "2026-12-25T01:00:36Z",
-      "pushed_at": "2026-12-25T18:30:31Z"
+      "pushed_at": "2026-12-25T23:19:24Z"
     },
     {
       "id": 1392926487,
