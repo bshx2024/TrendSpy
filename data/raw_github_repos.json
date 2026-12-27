@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/28 02:45:29",
-  "total_repos": 2433,
+  "fetched_at": "2026/12/28 07:34:54",
+  "total_repos": 2434,
   "repos": [
     {
       "id": 1476474556,
@@ -3446,6 +3446,33 @@
       "pushed_at": "2026-11-30T03:36:22Z"
     },
     {
+      "id": 1506545665,
+      "name": "WenFeng",
+      "full_name": "ZackO2o/WenFeng",
+      "description": "WenFeng v1.18.8: Zero-dep Rust + Blackwell sm_121a 4x GB10 DeepSeek-V4.1-Flash-1214 direct HF Safetensors engine — 100% lossless (ΔNLL=0.000000), 17.0K prefill (17.6K peak, 1M 66.9s), C=32 396.3/392.4, 0-leak DSML/XML/</think>, 285/285 0-spill SASS, 236/236 tests.",
+      "html_url": "https://github.com/ZackO2o/WenFeng",
+      "homepage": null,
+      "stars": 477,
+      "forks": 74,
+      "language": "Rust",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "dgx-spark",
+        "gb10",
+        "llm-inference",
+        "lora",
+        "rocev2",
+        "rust",
+        "wenfeng",
+        "zero-dependency"
+      ],
+      "created_at": "2026-12-22T04:00:16Z",
+      "updated_at": "2026-12-27T23:05:19Z",
+      "pushed_at": "2026-12-27T19:38:18Z"
+    },
+    {
       "id": 1415910250,
       "name": "Discord-Server-Raider",
       "full_name": "Aquafitzdisconnect/Discord-Server-Raider",
@@ -3487,33 +3514,6 @@
       "created_at": "2026-10-14T14:59:36Z",
       "updated_at": "2026-10-20T18:01:10Z",
       "pushed_at": "2026-10-20T18:32:09Z"
-    },
-    {
-      "id": 1506545665,
-      "name": "WenFeng",
-      "full_name": "ZackO2o/WenFeng",
-      "description": "WenFeng v1.18.8: Zero-dep Rust + Blackwell sm_121a 4x GB10 DeepSeek-V4.1-Flash-1214 direct HF Safetensors engine — 100% lossless (ΔNLL=0.000000), 17.0K prefill (17.6K peak, 1M 66.9s), C=32 396.3/392.4, 0-leak DSML/XML/</think>, 285/285 0-spill SASS, 236/236 tests.",
-      "html_url": "https://github.com/ZackO2o/WenFeng",
-      "homepage": null,
-      "stars": 470,
-      "forks": 74,
-      "language": "Rust",
-      "topics": [
-        "blackwell",
-        "cuda",
-        "deepseek",
-        "dgx-spark",
-        "gb10",
-        "llm-inference",
-        "lora",
-        "rocev2",
-        "rust",
-        "wenfeng",
-        "zero-dependency"
-      ],
-      "created_at": "2026-12-22T04:00:16Z",
-      "updated_at": "2026-12-27T18:23:08Z",
-      "pushed_at": "2026-12-27T16:59:08Z"
     },
     {
       "id": 1491977679,
@@ -5141,6 +5141,42 @@
       "created_at": "2026-12-22T23:28:47Z",
       "updated_at": "2026-12-27T11:38:54Z",
       "pushed_at": "2026-12-24T14:16:32Z"
+    },
+    {
+      "id": 1507835763,
+      "name": "cherry-audio-memorymode",
+      "full_name": "mahmoud-rastogi/cherry-audio-memorymode",
+      "description": "Emulates classic analog polysynth tones with dual oscillators, filters and chorus in the Windows plugin Cherry Audio Memorymode.",
+      "html_url": "https://github.com/mahmoud-rastogi/cherry-audio-memorymode",
+      "homepage": "https://mahmoud-rastogi.github.io/cherry-audio-memorymode/",
+      "stars": 438,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "audio",
+        "audio-memorymode",
+        "beginner-cherry-audio",
+        "cherry",
+        "cherry-audio-memorymode",
+        "cherry-audio-memorymode-desktop",
+        "cherry-audio-memorymode-pc",
+        "cherry-audio-memorymode-review",
+        "cherry-audio-memorymode-tutorial",
+        "cherry-audio-voltage",
+        "cherry-audio-voltage-modular",
+        "cherry-audio-voltage-modular-beginner-guide",
+        "cherry-audio-voltage-modular-course",
+        "cherry-audio-voltage-modular-for-beginners",
+        "cherry-audio-voltage-modular-review",
+        "cherry-audio-voltage-modular-tutorial",
+        "cherrypy",
+        "cherryusb",
+        "pro-tools-audio"
+      ],
+      "created_at": "2026-12-22T22:50:46Z",
+      "updated_at": "2026-12-27T12:25:00Z",
+      "pushed_at": "2026-12-24T14:15:32Z"
     },
     {
       "id": 1437812726,
@@ -27031,6 +27067,34 @@
       "pushed_at": "2026-11-28T18:29:14Z"
     },
     {
+      "id": 1509891167,
+      "name": "OpenPersonGS",
+      "full_name": "justianbuilds/OpenPersonGS",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+      "html_url": "https://github.com/justianbuilds/OpenPersonGS",
+      "homepage": "https://x.com/justianbuilds",
+      "stars": 212,
+      "forks": 24,
+      "language": "Python",
+      "topics": [
+        "3d-avatar",
+        "3d-gaussian-splatting",
+        "3dgs",
+        "ai-agents",
+        "codex-skill",
+        "computer-vision",
+        "gaussian-splatting",
+        "gsplat",
+        "human-reconstruction",
+        "rtx-3090",
+        "single-image-3d",
+        "webgl"
+      ],
+      "created_at": "2026-12-24T09:21:01Z",
+      "updated_at": "2026-12-27T23:24:28Z",
+      "pushed_at": "2026-12-27T05:33:15Z"
+    },
+    {
       "id": 1458202799,
       "name": "pro-tools-desktop",
       "full_name": "alicebrown323/pro-tools-desktop",
@@ -27211,6 +27275,42 @@
       "created_at": "2026-12-17T03:58:19Z",
       "updated_at": "2026-12-21T20:42:17Z",
       "pushed_at": "2026-12-22T03:45:42Z"
+    },
+    {
+      "id": 1509388830,
+      "name": "open-maker",
+      "full_name": "afterlight-engineering/open-maker",
+      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+      "html_url": "https://github.com/afterlight-engineering/open-maker",
+      "homepage": "https://open-maker.app",
+      "stars": 211,
+      "forks": 16,
+      "language": "Python",
+      "topics": [
+        "3d-builds-alternative",
+        "3d-design",
+        "3d-modeling",
+        "3d-printing",
+        "3mf",
+        "afterlight-engineering",
+        "ai-agents",
+        "ai-cad",
+        "build123d",
+        "cad",
+        "cad-software",
+        "claude",
+        "claude-code",
+        "codex",
+        "macos",
+        "open-source",
+        "parametric-cad",
+        "stl",
+        "text-to-3d",
+        "text-to-cad"
+      ],
+      "created_at": "2026-12-23T23:59:52Z",
+      "updated_at": "2026-12-27T22:39:31Z",
+      "pushed_at": "2026-12-27T16:20:36Z"
     },
     {
       "id": 1423658114,
@@ -27966,34 +28066,6 @@
       "created_at": "2026-12-22T22:49:19Z",
       "updated_at": "2026-12-24T23:51:22Z",
       "pushed_at": "2026-12-24T14:15:24Z"
-    },
-    {
-      "id": 1509891167,
-      "name": "OpenPersonGS",
-      "full_name": "justianbuilds/OpenPersonGS",
-      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
-      "html_url": "https://github.com/justianbuilds/OpenPersonGS",
-      "homepage": "https://x.com/justianbuilds",
-      "stars": 207,
-      "forks": 23,
-      "language": "Python",
-      "topics": [
-        "3d-avatar",
-        "3d-gaussian-splatting",
-        "3dgs",
-        "ai-agents",
-        "codex-skill",
-        "computer-vision",
-        "gaussian-splatting",
-        "gsplat",
-        "human-reconstruction",
-        "rtx-3090",
-        "single-image-3d",
-        "webgl"
-      ],
-      "created_at": "2026-12-24T09:21:01Z",
-      "updated_at": "2026-12-27T17:43:19Z",
-      "pushed_at": "2026-12-27T05:33:15Z"
     },
     {
       "id": 1440615468,
@@ -30278,42 +30350,6 @@
       "created_at": "2026-12-15T22:21:29Z",
       "updated_at": "2026-12-18T12:15:14Z",
       "pushed_at": "2026-12-17T16:47:11Z"
-    },
-    {
-      "id": 1509388830,
-      "name": "open-maker",
-      "full_name": "afterlight-engineering/open-maker",
-      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
-      "html_url": "https://github.com/afterlight-engineering/open-maker",
-      "homepage": "https://open-maker.app",
-      "stars": 198,
-      "forks": 15,
-      "language": "Python",
-      "topics": [
-        "3d-builds-alternative",
-        "3d-design",
-        "3d-modeling",
-        "3d-printing",
-        "3mf",
-        "afterlight-engineering",
-        "ai-agents",
-        "ai-cad",
-        "build123d",
-        "cad",
-        "cad-software",
-        "claude",
-        "claude-code",
-        "codex",
-        "macos",
-        "open-source",
-        "parametric-cad",
-        "stl",
-        "text-to-3d",
-        "text-to-cad"
-      ],
-      "created_at": "2026-12-23T23:59:52Z",
-      "updated_at": "2026-12-27T18:37:57Z",
-      "pushed_at": "2026-12-27T16:20:36Z"
     },
     {
       "id": 1474737713,
@@ -44994,8 +45030,8 @@
         "roblox-pet-simulator-script-windows"
       ],
       "created_at": "2026-12-26T18:24:25Z",
-      "updated_at": "2026-12-27T18:18:23Z",
-      "pushed_at": "2026-12-27T18:18:24Z"
+      "updated_at": "2026-12-27T23:06:54Z",
+      "pushed_at": "2026-12-27T23:06:55Z"
     },
     {
       "id": 1449091596,
@@ -47039,7 +47075,7 @@
       ],
       "created_at": "2026-12-23T13:24:14Z",
       "updated_at": "2026-12-25T10:13:47Z",
-      "pushed_at": "2026-12-27T18:45:09Z"
+      "pushed_at": "2026-12-27T23:33:27Z"
     },
     {
       "id": 1377007152,
@@ -58608,7 +58644,7 @@
       ],
       "created_at": "2026-12-23T01:21:05Z",
       "updated_at": "2026-12-25T01:00:43Z",
-      "pushed_at": "2026-12-27T14:20:33Z"
+      "pushed_at": "2026-12-27T19:29:49Z"
     },
     {
       "id": 1507937891,
@@ -58632,7 +58668,7 @@
       ],
       "created_at": "2026-12-23T01:01:23Z",
       "updated_at": "2026-12-25T01:00:42Z",
-      "pushed_at": "2026-12-27T16:43:51Z"
+      "pushed_at": "2026-12-27T21:10:36Z"
     },
     {
       "id": 1507976490,
@@ -58658,7 +58694,7 @@
       ],
       "created_at": "2026-12-23T01:48:44Z",
       "updated_at": "2026-12-25T01:00:45Z",
-      "pushed_at": "2026-12-27T16:43:20Z"
+      "pushed_at": "2026-12-27T21:10:42Z"
     },
     {
       "id": 1507951890,
@@ -58690,7 +58726,7 @@
       ],
       "created_at": "2026-12-23T01:19:05Z",
       "updated_at": "2026-12-25T01:00:43Z",
-      "pushed_at": "2026-12-27T14:14:16Z"
+      "pushed_at": "2026-12-27T23:29:39Z"
     },
     {
       "id": 1507970932,
@@ -58716,7 +58752,7 @@
       ],
       "created_at": "2026-12-23T01:42:01Z",
       "updated_at": "2026-12-25T01:00:45Z",
-      "pushed_at": "2026-12-27T14:16:21Z"
+      "pushed_at": "2026-12-27T23:31:48Z"
     },
     {
       "id": 1507871797,
@@ -58749,7 +58785,7 @@
       ],
       "created_at": "2026-12-22T23:34:48Z",
       "updated_at": "2026-12-25T01:00:36Z",
-      "pushed_at": "2026-12-27T15:52:31Z"
+      "pushed_at": "2026-12-27T20:23:31Z"
     },
     {
       "id": 1392926487,
