@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026/12/27 20:52:50",
+  "fetched_at": "2026/12/28 02:45:29",
   "total_repos": 2433,
   "repos": [
     {
@@ -146,6 +146,31 @@
       "pushed_at": "2026-11-24T03:06:55Z"
     },
     {
+      "id": 1510687439,
+      "name": "magic-scraper",
+      "full_name": "Abomination81/magic-scraper",
+      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
+      "html_url": "https://github.com/Abomination81/magic-scraper",
+      "homepage": "https://abomination81.com/magic-scraper/",
+      "stars": 599,
+      "forks": 80,
+      "language": "Python",
+      "topics": [
+        "cli",
+        "csv",
+        "data-extraction",
+        "json",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "web-scraper",
+        "web-scraping"
+      ],
+      "created_at": "2026-12-24T22:23:31Z",
+      "updated_at": "2026-12-27T18:25:17Z",
+      "pushed_at": "2026-12-24T22:26:21Z"
+    },
+    {
       "id": 1425658028,
       "name": "spritefusion-sprite-normals",
       "full_name": "Hugo-Dz/spritefusion-sprite-normals",
@@ -196,31 +221,6 @@
       "created_at": "2026-11-29T09:36:49Z",
       "updated_at": "2026-11-30T20:58:16Z",
       "pushed_at": "2026-11-29T09:37:56Z"
-    },
-    {
-      "id": 1510687439,
-      "name": "magic-scraper",
-      "full_name": "Abomination81/magic-scraper",
-      "description": "A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.",
-      "html_url": "https://github.com/Abomination81/magic-scraper",
-      "homepage": "https://abomination81.com/magic-scraper/",
-      "stars": 597,
-      "forks": 80,
-      "language": "Python",
-      "topics": [
-        "cli",
-        "csv",
-        "data-extraction",
-        "json",
-        "mcp-server",
-        "model-context-protocol",
-        "python",
-        "web-scraper",
-        "web-scraping"
-      ],
-      "created_at": "2026-12-24T22:23:31Z",
-      "updated_at": "2026-12-27T09:07:10Z",
-      "pushed_at": "2026-12-24T22:26:21Z"
     },
     {
       "id": 1402525166,
@@ -1704,6 +1704,21 @@
       "pushed_at": "2026-11-18T13:30:07Z"
     },
     {
+      "id": 1505624592,
+      "name": "UiUi",
+      "full_name": "ktiays/UiUi",
+      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
+      "html_url": "https://github.com/ktiays/UiUi",
+      "homepage": "https://uikit.even.how",
+      "stars": 525,
+      "forks": 29,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-21T12:38:31Z",
+      "updated_at": "2026-12-27T16:24:50Z",
+      "pushed_at": "2026-12-23T13:00:34Z"
+    },
+    {
       "id": 1469938415,
       "name": "ScarlettPort",
       "full_name": "ZigZagBoi1/ScarlettPort",
@@ -1735,21 +1750,6 @@
       "created_at": "2026-11-24T09:36:26Z",
       "updated_at": "2026-11-26T21:01:37Z",
       "pushed_at": "2026-11-26T20:59:03Z"
-    },
-    {
-      "id": 1505624592,
-      "name": "UiUi",
-      "full_name": "ktiays/UiUi",
-      "description": "UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring animations, and glass materials for iOS, macOS, Android, and Web",
-      "html_url": "https://github.com/ktiays/UiUi",
-      "homepage": "https://uikit.even.how",
-      "stars": 524,
-      "forks": 29,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-21T12:38:31Z",
-      "updated_at": "2026-12-27T12:00:49Z",
-      "pushed_at": "2026-12-23T13:00:34Z"
     },
     {
       "id": 1455742253,
@@ -3489,6 +3489,33 @@
       "pushed_at": "2026-10-20T18:32:09Z"
     },
     {
+      "id": 1506545665,
+      "name": "WenFeng",
+      "full_name": "ZackO2o/WenFeng",
+      "description": "WenFeng v1.18.8: Zero-dep Rust + Blackwell sm_121a 4x GB10 DeepSeek-V4.1-Flash-1214 direct HF Safetensors engine — 100% lossless (ΔNLL=0.000000), 17.0K prefill (17.6K peak, 1M 66.9s), C=32 396.3/392.4, 0-leak DSML/XML/</think>, 285/285 0-spill SASS, 236/236 tests.",
+      "html_url": "https://github.com/ZackO2o/WenFeng",
+      "homepage": null,
+      "stars": 470,
+      "forks": 74,
+      "language": "Rust",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "dgx-spark",
+        "gb10",
+        "llm-inference",
+        "lora",
+        "rocev2",
+        "rust",
+        "wenfeng",
+        "zero-dependency"
+      ],
+      "created_at": "2026-12-22T04:00:16Z",
+      "updated_at": "2026-12-27T18:23:08Z",
+      "pushed_at": "2026-12-27T16:59:08Z"
+    },
+    {
       "id": 1491977679,
       "name": "r2modman-Enhanced",
       "full_name": "agentassistantrouter/r2modman-Enhanced",
@@ -3609,33 +3636,6 @@
       "created_at": "2026-11-27T22:52:49Z",
       "updated_at": "2026-12-03T14:04:12Z",
       "pushed_at": "2026-12-01T06:14:43Z"
-    },
-    {
-      "id": 1506545665,
-      "name": "WenFeng",
-      "full_name": "ZackO2o/WenFeng",
-      "description": "WenFeng v1.18.7: Zero-dep Rust + Blackwell sm_121a 4x GB10 DeepSeek-V4.1-Flash-1214 direct HF Safetensors engine — 100% lossless (ΔNLL=0.000000), 17.0K prefill (17.6K peak, 1M 66.9s), C=32 396.3/392.4, 0-leak DSML, 285/285 0-spill SASS, 234/234 tests.",
-      "html_url": "https://github.com/ZackO2o/WenFeng",
-      "homepage": null,
-      "stars": 460,
-      "forks": 73,
-      "language": "Rust",
-      "topics": [
-        "blackwell",
-        "cuda",
-        "deepseek",
-        "dgx-spark",
-        "gb10",
-        "llm-inference",
-        "lora",
-        "rocev2",
-        "rust",
-        "wenfeng",
-        "zero-dependency"
-      ],
-      "created_at": "2026-12-22T04:00:16Z",
-      "updated_at": "2026-12-27T12:11:45Z",
-      "pushed_at": "2026-12-27T11:24:43Z"
     },
     {
       "id": 1420454266,
@@ -4459,6 +4459,42 @@
       "pushed_at": "2026-12-24T14:16:19Z"
     },
     {
+      "id": 1507838439,
+      "name": "cursor-project-rules",
+      "full_name": "Chauhanfatih/cursor-project-rules",
+      "description": "Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping, rule versioning, team sharing across workspaces.",
+      "html_url": "https://github.com/Chauhanfatih/cursor-project-rules",
+      "homepage": "https://chauhanfatih.github.io/cursor-project-rules/",
+      "stars": 440,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "beginner-cursor-project-rules",
+        "copilot",
+        "cursor",
+        "cursor-chinese-tutorial",
+        "cursor-pro",
+        "cursor-project-rules",
+        "cursor-project-rules-basics",
+        "cursor-project-rules-desktop",
+        "cursor-project-rules-pc",
+        "cursor-project-rules-review",
+        "cursor-project-rules-tutorial",
+        "cursor-project-rules-windows",
+        "cursor-rules",
+        "cursor-rules-alternative",
+        "cursor-rules-backend-api-platform",
+        "cursor-skills",
+        "cursor-tutorial",
+        "productivity",
+        "windsurf"
+      ],
+      "created_at": "2026-12-22T22:53:40Z",
+      "updated_at": "2026-12-27T13:03:19Z",
+      "pushed_at": "2026-12-24T14:15:40Z"
+    },
+    {
       "id": 1507863144,
       "name": "softube-parallels",
       "full_name": "Jonathansite/softube-parallels",
@@ -4745,42 +4781,6 @@
       "created_at": "2026-12-22T23:39:47Z",
       "updated_at": "2026-12-27T12:05:00Z",
       "pushed_at": "2026-12-24T14:17:16Z"
-    },
-    {
-      "id": 1507838439,
-      "name": "cursor-project-rules",
-      "full_name": "Chauhanfatih/cursor-project-rules",
-      "description": "Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping, rule versioning, team sharing across workspaces.",
-      "html_url": "https://github.com/Chauhanfatih/cursor-project-rules",
-      "homepage": "https://chauhanfatih.github.io/cursor-project-rules/",
-      "stars": 439,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "agent",
-        "beginner-cursor-project-rules",
-        "copilot",
-        "cursor",
-        "cursor-chinese-tutorial",
-        "cursor-pro",
-        "cursor-project-rules",
-        "cursor-project-rules-basics",
-        "cursor-project-rules-desktop",
-        "cursor-project-rules-pc",
-        "cursor-project-rules-review",
-        "cursor-project-rules-tutorial",
-        "cursor-project-rules-windows",
-        "cursor-rules",
-        "cursor-rules-alternative",
-        "cursor-rules-backend-api-platform",
-        "cursor-skills",
-        "cursor-tutorial",
-        "productivity",
-        "windsurf"
-      ],
-      "created_at": "2026-12-22T22:53:40Z",
-      "updated_at": "2026-12-27T12:12:36Z",
-      "pushed_at": "2026-12-24T14:15:40Z"
     },
     {
       "id": 1507872728,
@@ -27968,6 +27968,34 @@
       "pushed_at": "2026-12-24T14:15:24Z"
     },
     {
+      "id": 1509891167,
+      "name": "OpenPersonGS",
+      "full_name": "justianbuilds/OpenPersonGS",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+      "html_url": "https://github.com/justianbuilds/OpenPersonGS",
+      "homepage": "https://x.com/justianbuilds",
+      "stars": 207,
+      "forks": 23,
+      "language": "Python",
+      "topics": [
+        "3d-avatar",
+        "3d-gaussian-splatting",
+        "3dgs",
+        "ai-agents",
+        "codex-skill",
+        "computer-vision",
+        "gaussian-splatting",
+        "gsplat",
+        "human-reconstruction",
+        "rtx-3090",
+        "single-image-3d",
+        "webgl"
+      ],
+      "created_at": "2026-12-24T09:21:01Z",
+      "updated_at": "2026-12-27T17:43:19Z",
+      "pushed_at": "2026-12-27T05:33:15Z"
+    },
+    {
       "id": 1440615468,
       "name": "Microsoft-365",
       "full_name": "DistributorFollow23/Microsoft-365",
@@ -30252,6 +30280,42 @@
       "pushed_at": "2026-12-17T16:47:11Z"
     },
     {
+      "id": 1509388830,
+      "name": "open-maker",
+      "full_name": "afterlight-engineering/open-maker",
+      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+      "html_url": "https://github.com/afterlight-engineering/open-maker",
+      "homepage": "https://open-maker.app",
+      "stars": 198,
+      "forks": 15,
+      "language": "Python",
+      "topics": [
+        "3d-builds-alternative",
+        "3d-design",
+        "3d-modeling",
+        "3d-printing",
+        "3mf",
+        "afterlight-engineering",
+        "ai-agents",
+        "ai-cad",
+        "build123d",
+        "cad",
+        "cad-software",
+        "claude",
+        "claude-code",
+        "codex",
+        "macos",
+        "open-source",
+        "parametric-cad",
+        "stl",
+        "text-to-3d",
+        "text-to-cad"
+      ],
+      "created_at": "2026-12-23T23:59:52Z",
+      "updated_at": "2026-12-27T18:37:57Z",
+      "pushed_at": "2026-12-27T16:20:36Z"
+    },
+    {
       "id": 1474737713,
       "name": "oil-slide",
       "full_name": "oil-oil/oil-slide",
@@ -31993,34 +32057,6 @@
       "pushed_at": "2026-12-17T16:55:56Z"
     },
     {
-      "id": 1509891167,
-      "name": "OpenPersonGS",
-      "full_name": "justianbuilds/OpenPersonGS",
-      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
-      "html_url": "https://github.com/justianbuilds/OpenPersonGS",
-      "homepage": "https://x.com/justianbuilds",
-      "stars": 191,
-      "forks": 20,
-      "language": "Python",
-      "topics": [
-        "3d-avatar",
-        "3d-gaussian-splatting",
-        "3dgs",
-        "ai-agents",
-        "codex-skill",
-        "computer-vision",
-        "gaussian-splatting",
-        "gsplat",
-        "human-reconstruction",
-        "rtx-3090",
-        "single-image-3d",
-        "webgl"
-      ],
-      "created_at": "2026-12-24T09:21:01Z",
-      "updated_at": "2026-12-27T12:42:58Z",
-      "pushed_at": "2026-12-27T05:33:15Z"
-    },
-    {
       "id": 1479663258,
       "name": "OBS-Studio-Windows-Portable",
       "full_name": "BrakemanCutters10/OBS-Studio-Windows-Portable",
@@ -33200,42 +33236,6 @@
       "created_at": "2026-12-22T22:57:43Z",
       "updated_at": "2026-12-24T19:37:47Z",
       "pushed_at": "2026-12-24T14:15:56Z"
-    },
-    {
-      "id": 1509388830,
-      "name": "open-maker",
-      "full_name": "afterlight-engineering/open-maker",
-      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
-      "html_url": "https://github.com/afterlight-engineering/open-maker",
-      "homepage": "https://open-maker.app",
-      "stars": 187,
-      "forks": 13,
-      "language": "TypeScript",
-      "topics": [
-        "3d-builds-alternative",
-        "3d-design",
-        "3d-modeling",
-        "3d-printing",
-        "3mf",
-        "afterlight-engineering",
-        "ai-agents",
-        "ai-cad",
-        "build123d",
-        "cad",
-        "cad-software",
-        "claude",
-        "claude-code",
-        "codex",
-        "macos",
-        "open-source",
-        "parametric-cad",
-        "stl",
-        "text-to-3d",
-        "text-to-cad"
-      ],
-      "created_at": "2026-12-23T23:59:52Z",
-      "updated_at": "2026-12-27T12:36:50Z",
-      "pushed_at": "2026-12-27T12:41:52Z"
     },
     {
       "id": 1417980343,
@@ -44962,6 +44962,42 @@
       "pushed_at": "2026-12-21T18:36:37Z"
     },
     {
+      "id": 1512880896,
+      "name": "adopt-me-free-pets-generator",
+      "full_name": "PlotRealmHollow/adopt-me-free-pets-generator",
+      "description": "Adopt Me Free Pets Generator 2026 — Free generator utility that hands out Adopt Me pets and Pet Simulator 99 rewards with no key checks and one-click setup. Page updated 27 December 2026.",
+      "html_url": "https://github.com/PlotRealmHollow/adopt-me-free-pets-generator",
+      "homepage": null,
+      "stars": 113,
+      "forks": 24,
+      "language": null,
+      "topics": [
+        "adopt-me-free-pets-generator",
+        "adopt-me-free-pets-generator-2026",
+        "adopt-me-free-pets-generator-install",
+        "adopt-me-free-pets-generator-latest",
+        "adopt-me-free-pets-generator-pc",
+        "adopt-me-free-pets-generator-setup",
+        "adopt-me-free-pets-generator-windows",
+        "get-roblox-pet-simulator-script-free",
+        "pet-simulator-99",
+        "pet-simulator-99-auto-farm",
+        "pet-simulator-99-script",
+        "roblox",
+        "roblox-hack",
+        "roblox-pet-simulator-script-2026",
+        "roblox-pet-simulator-script-download",
+        "roblox-pet-simulator-script-free",
+        "roblox-pet-simulator-script-free-downloa",
+        "roblox-pet-simulator-script-latest",
+        "roblox-pet-simulator-script-pc",
+        "roblox-pet-simulator-script-windows"
+      ],
+      "created_at": "2026-12-26T18:24:25Z",
+      "updated_at": "2026-12-27T18:18:23Z",
+      "pushed_at": "2026-12-27T18:18:24Z"
+    },
+    {
       "id": 1449091596,
       "name": "MOSS-Live",
       "full_name": "OpenMOSS/MOSS-Live",
@@ -47003,7 +47039,7 @@
       ],
       "created_at": "2026-12-23T13:24:14Z",
       "updated_at": "2026-12-25T10:13:47Z",
-      "pushed_at": "2026-12-27T12:50:00Z"
+      "pushed_at": "2026-12-27T18:45:09Z"
     },
     {
       "id": 1377007152,
@@ -53707,42 +53743,6 @@
       "pushed_at": "2026-12-17T12:17:18Z"
     },
     {
-      "id": 1512880896,
-      "name": "adopt-me-free-pets-generator",
-      "full_name": "PlotRealmHollow/adopt-me-free-pets-generator",
-      "description": "Adopt Me Free Pets Generator 2026 — Free generator utility that hands out Adopt Me pets and Pet Simulator 99 rewards with no key checks and one-click setup. Page updated 27 December 2026.",
-      "html_url": "https://github.com/PlotRealmHollow/adopt-me-free-pets-generator",
-      "homepage": null,
-      "stars": 79,
-      "forks": 24,
-      "language": null,
-      "topics": [
-        "adopt-me-free-pets-generator",
-        "adopt-me-free-pets-generator-2026",
-        "adopt-me-free-pets-generator-install",
-        "adopt-me-free-pets-generator-latest",
-        "adopt-me-free-pets-generator-pc",
-        "adopt-me-free-pets-generator-setup",
-        "adopt-me-free-pets-generator-windows",
-        "get-roblox-pet-simulator-script-free",
-        "pet-simulator-99",
-        "pet-simulator-99-auto-farm",
-        "pet-simulator-99-script",
-        "roblox",
-        "roblox-hack",
-        "roblox-pet-simulator-script-2026",
-        "roblox-pet-simulator-script-download",
-        "roblox-pet-simulator-script-free",
-        "roblox-pet-simulator-script-free-downloa",
-        "roblox-pet-simulator-script-latest",
-        "roblox-pet-simulator-script-pc",
-        "roblox-pet-simulator-script-windows"
-      ],
-      "created_at": "2026-12-26T18:24:25Z",
-      "updated_at": "2026-12-27T12:52:00Z",
-      "pushed_at": "2026-12-27T12:20:43Z"
-    },
-    {
       "id": 1408229138,
       "name": "unpaired-rosetta",
       "full_name": "dominik-schnaus/unpaired-rosetta",
@@ -58608,7 +58608,7 @@
       ],
       "created_at": "2026-12-23T01:21:05Z",
       "updated_at": "2026-12-25T01:00:43Z",
-      "pushed_at": "2026-12-27T06:55:53Z"
+      "pushed_at": "2026-12-27T14:20:33Z"
     },
     {
       "id": 1507937891,
@@ -58632,7 +58632,7 @@
       ],
       "created_at": "2026-12-23T01:01:23Z",
       "updated_at": "2026-12-25T01:00:42Z",
-      "pushed_at": "2026-12-27T09:37:30Z"
+      "pushed_at": "2026-12-27T16:43:51Z"
     },
     {
       "id": 1507976490,
@@ -58658,7 +58658,7 @@
       ],
       "created_at": "2026-12-23T01:48:44Z",
       "updated_at": "2026-12-25T01:00:45Z",
-      "pushed_at": "2026-12-27T09:36:45Z"
+      "pushed_at": "2026-12-27T16:43:20Z"
     },
     {
       "id": 1507951890,
@@ -58690,7 +58690,7 @@
       ],
       "created_at": "2026-12-23T01:19:05Z",
       "updated_at": "2026-12-25T01:00:43Z",
-      "pushed_at": "2026-12-27T06:51:25Z"
+      "pushed_at": "2026-12-27T14:14:16Z"
     },
     {
       "id": 1507970932,
@@ -58716,7 +58716,7 @@
       ],
       "created_at": "2026-12-23T01:42:01Z",
       "updated_at": "2026-12-25T01:00:45Z",
-      "pushed_at": "2026-12-27T06:53:28Z"
+      "pushed_at": "2026-12-27T14:16:21Z"
     },
     {
       "id": 1507871797,
@@ -58749,7 +58749,7 @@
       ],
       "created_at": "2026-12-22T23:34:48Z",
       "updated_at": "2026-12-25T01:00:36Z",
-      "pushed_at": "2026-12-27T08:15:27Z"
+      "pushed_at": "2026-12-27T15:52:31Z"
     },
     {
       "id": 1392926487,
@@ -60022,6 +60022,21 @@
       "pushed_at": "2026-12-03T09:37:02Z"
     },
     {
+      "id": 1506443878,
+      "name": "image-pro-max",
+      "full_name": "tensorlabtech/image-pro-max",
+      "description": "A skill for Claude Code, Codex and Gemini CLI that makes posters, posts and covers in many graphic styles. No AI slop.",
+      "html_url": "https://github.com/tensorlabtech/image-pro-max",
+      "homepage": null,
+      "stars": 42,
+      "forks": 11,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-22T01:59:48Z",
+      "updated_at": "2026-12-27T16:49:49Z",
+      "pushed_at": "2026-12-22T10:29:15Z"
+    },
+    {
       "id": 1377057562,
       "name": "crayfish",
       "full_name": "skydoves/crayfish",
@@ -60140,21 +60155,6 @@
       "created_at": "2026-10-17T17:30:55Z",
       "updated_at": "2026-10-22T02:18:36Z",
       "pushed_at": "2026-10-22T02:18:35Z"
-    },
-    {
-      "id": 1506443878,
-      "name": "image-pro-max",
-      "full_name": "tensorlabtech/image-pro-max",
-      "description": "A skill for Claude Code, Codex and Gemini CLI that makes posters, posts and covers in many graphic styles. No AI slop.",
-      "html_url": "https://github.com/tensorlabtech/image-pro-max",
-      "homepage": null,
-      "stars": 41,
-      "forks": 11,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-22T01:59:48Z",
-      "updated_at": "2026-12-27T05:27:27Z",
-      "pushed_at": "2026-12-22T10:29:15Z"
     },
     {
       "id": 1378383465,
@@ -60949,6 +60949,21 @@
       "created_at": "2026-12-17T20:08:07Z",
       "updated_at": "2026-12-18T09:05:49Z",
       "pushed_at": "2026-12-23T00:39:20Z"
+    },
+    {
+      "id": 1510445914,
+      "name": "nixperf",
+      "full_name": "ryantm/nixperf",
+      "description": "Nix evaluation profiler, LLM-digestible trace generator, and ultra-fast pathological-pattern linter",
+      "html_url": "https://github.com/ryantm/nixperf",
+      "homepage": "https://ryantm.github.io/nixperf/",
+      "stars": 35,
+      "forks": 0,
+      "language": "Go",
+      "topics": [],
+      "created_at": "2026-12-24T17:43:14Z",
+      "updated_at": "2026-12-26T17:43:01Z",
+      "pushed_at": "2026-12-26T19:37:08Z"
     },
     {
       "id": 1440886314,
@@ -61938,21 +61953,6 @@
       "created_at": "2026-12-08T13:45:36Z",
       "updated_at": "2026-12-09T01:32:26Z",
       "pushed_at": "2026-12-09T00:27:13Z"
-    },
-    {
-      "id": 1510445914,
-      "name": "nixperf",
-      "full_name": "ryantm/nixperf",
-      "description": "Nix evaluation profiler, LLM-digestible trace generator, and ultra-fast pathological-pattern linter",
-      "html_url": "https://github.com/ryantm/nixperf",
-      "homepage": "https://ryantm.github.io/nixperf/",
-      "stars": 31,
-      "forks": 0,
-      "language": "Go",
-      "topics": [],
-      "created_at": "2026-12-24T17:43:14Z",
-      "updated_at": "2026-12-26T01:52:30Z",
-      "pushed_at": "2026-12-26T03:16:28Z"
     },
     {
       "id": 1481790231,
