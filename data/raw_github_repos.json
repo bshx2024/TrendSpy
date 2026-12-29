@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/30 01:47:26",
-  "total_repos": 2501,
+  "fetched_at": "2026/12/30 07:16:18",
+  "total_repos": 2507,
   "repos": [
     {
       "id": 1476474556,
@@ -6071,6 +6071,37 @@
       "pushed_at": "2026-12-24T14:15:53Z"
     },
     {
+      "id": 1508375396,
+      "name": "awesome-geo-benchmarks",
+      "full_name": "Albert-Weasker/awesome-geo-benchmarks",
+      "description": "Open AI visibility benchmark dataset: 85 SaaS & AI brands, 2,377 ChatGPT/Perplexity answers, 15,720 cited URLs (JSON/CSV) + Open-Source & Commercial GEO Tools Comparison (NiubiGEO, Elmo, Profound, Peec AI, Otterly.AI).",
+      "html_url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
+      "homepage": "https://niubigeo.ai/en/research",
+      "stars": 439,
+      "forks": 48,
+      "language": null,
+      "topics": [
+        "aeo",
+        "ai-search",
+        "ai-visibility",
+        "benchmarks",
+        "chatgpt-seo",
+        "dataset",
+        "generative-engine-optimization",
+        "geo",
+        "geo-tool",
+        "llm-evaluation",
+        "llm-seo",
+        "niubigeo",
+        "open-source-geo",
+        "perplexity",
+        "seo"
+      ],
+      "created_at": "2026-12-23T08:49:07Z",
+      "updated_at": "2026-12-29T23:15:27Z",
+      "pushed_at": "2026-12-29T06:28:04Z"
+    },
+    {
       "id": 1507842445,
       "name": "fabfilter-timeless-3",
       "full_name": "cesarpinto1997/fabfilter-timeless-3",
@@ -6293,37 +6324,6 @@
       "created_at": "2026-11-02T10:31:12Z",
       "updated_at": "2026-11-08T23:16:58Z",
       "pushed_at": "2026-11-08T11:43:14Z"
-    },
-    {
-      "id": 1508375396,
-      "name": "awesome-geo-benchmarks",
-      "full_name": "Albert-Weasker/awesome-geo-benchmarks",
-      "description": "Open AI visibility benchmark dataset: 85 SaaS & AI brands, 2,377 ChatGPT/Perplexity answers, 15,720 cited URLs (JSON/CSV) + Open-Source & Commercial GEO Tools Comparison (NiubiGEO, Elmo, Profound, Peec AI, Otterly.AI).",
-      "html_url": "https://github.com/Albert-Weasker/awesome-geo-benchmarks",
-      "homepage": "https://niubigeo.ai/en/research",
-      "stars": 433,
-      "forks": 48,
-      "language": null,
-      "topics": [
-        "aeo",
-        "ai-search",
-        "ai-visibility",
-        "benchmarks",
-        "chatgpt-seo",
-        "dataset",
-        "generative-engine-optimization",
-        "geo",
-        "geo-tool",
-        "llm-evaluation",
-        "llm-seo",
-        "niubigeo",
-        "open-source-geo",
-        "perplexity",
-        "seo"
-      ],
-      "created_at": "2026-12-23T08:49:07Z",
-      "updated_at": "2026-12-29T17:36:58Z",
-      "pushed_at": "2026-12-29T06:28:04Z"
     },
     {
       "id": 1506789433,
@@ -8318,6 +8318,37 @@
       "created_at": "2026-11-21T16:02:57Z",
       "updated_at": "2026-11-23T06:33:12Z",
       "pushed_at": "2026-11-21T16:08:12Z"
+    },
+    {
+      "id": 1514255185,
+      "name": "assemblium",
+      "full_name": "abedelez/assemblium",
+      "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
+      "html_url": "https://github.com/abedelez/assemblium",
+      "homepage": null,
+      "stars": 403,
+      "forks": 17,
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "browser-engine",
+        "headless-browser",
+        "http3",
+        "jit-compiler",
+        "mcp",
+        "nasm",
+        "playwright",
+        "post-quantum",
+        "quic",
+        "web-browser",
+        "webassembly",
+        "webgpu",
+        "x86-64",
+        "zero-dependencies"
+      ],
+      "created_at": "2026-12-27T20:51:02Z",
+      "updated_at": "2026-12-29T22:51:30Z",
+      "pushed_at": "2026-12-28T23:09:00Z"
     },
     {
       "id": 1466630862,
@@ -13374,37 +13405,6 @@
       "pushed_at": "2026-12-12T09:04:03Z"
     },
     {
-      "id": 1514255185,
-      "name": "assemblium",
-      "full_name": "abedelez/assemblium",
-      "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
-      "html_url": "https://github.com/abedelez/assemblium",
-      "homepage": null,
-      "stars": 366,
-      "forks": 14,
-      "language": "Assembly",
-      "topics": [
-        "assembly",
-        "browser-engine",
-        "headless-browser",
-        "http3",
-        "jit-compiler",
-        "mcp",
-        "nasm",
-        "playwright",
-        "post-quantum",
-        "quic",
-        "web-browser",
-        "webassembly",
-        "webgpu",
-        "x86-64",
-        "zero-dependencies"
-      ],
-      "created_at": "2026-12-27T20:51:02Z",
-      "updated_at": "2026-12-29T17:40:49Z",
-      "pushed_at": "2026-12-28T23:09:00Z"
-    },
-    {
       "id": 1425306307,
       "name": "ai-live-avatar",
       "full_name": "garycaogan/ai-live-avatar",
@@ -13612,6 +13612,21 @@
       "pushed_at": "2026-11-27T15:28:38Z"
     },
     {
+      "id": 1509256058,
+      "name": "wobble-fx",
+      "full_name": "dxu/wobble-fx",
+      "description": "interactive breakdowns of game effects & mechanics, recreated in three.js",
+      "html_url": "https://github.com/dxu/wobble-fx",
+      "homepage": "https://dxu.github.io/wobble-fx/realistic-water/",
+      "stars": 362,
+      "forks": 40,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-23T21:23:37Z",
+      "updated_at": "2026-12-29T23:10:15Z",
+      "pushed_at": "2026-12-29T22:31:30Z"
+    },
+    {
       "id": 1500913374,
       "name": "AI-Manga-Girl-Generator",
       "full_name": "anbianpatrick/AI-Manga-Girl-Generator",
@@ -13654,12 +13669,12 @@
       "description": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
       "html_url": "https://github.com/RysanaOS/FTLC",
       "homepage": null,
-      "stars": 357,
+      "stars": 356,
       "forks": 0,
       "language": "JavaScript",
       "topics": [],
       "created_at": "2026-12-26T12:26:00Z",
-      "updated_at": "2026-12-29T12:42:43Z",
+      "updated_at": "2026-12-29T19:48:52Z",
       "pushed_at": "2026-12-26T12:28:14Z"
     },
     {
@@ -13787,31 +13802,6 @@
       "pushed_at": "2026-12-05T23:06:19Z"
     },
     {
-      "id": 1509303879,
-      "name": "deepseek-harness-pojia",
-      "full_name": "bharinosha/deepseek-harness-pojia",
-      "description": "deepseek harness pojia — DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 相关：DSH破甲, DeepSeek Harness 破甲, deepseek harness jailbreak。",
-      "html_url": "https://github.com/bharinosha/deepseek-harness-pojia",
-      "homepage": "https://bharinosha.github.io/deepseek-harness-pojia/",
-      "stars": 352,
-      "forks": 8,
-      "language": "Python",
-      "topics": [
-        "ai",
-        "deepseek-harness",
-        "deepseek-harness-pojia",
-        "dsh",
-        "dsh-pojia",
-        "jailbreak",
-        "llm",
-        "plugin",
-        "prompt"
-      ],
-      "created_at": "2026-12-23T22:15:44Z",
-      "updated_at": "2026-12-29T12:42:42Z",
-      "pushed_at": "2026-12-28T04:35:43Z"
-    },
-    {
       "id": 1438540053,
       "name": "Mika",
       "full_name": "wangzan101/Mika",
@@ -13881,6 +13871,31 @@
       "created_at": "2026-12-11T10:28:51Z",
       "updated_at": "2026-12-17T14:21:47Z",
       "pushed_at": "2026-12-11T10:28:54Z"
+    },
+    {
+      "id": 1509303879,
+      "name": "deepseek-harness-pojia",
+      "full_name": "bharinosha/deepseek-harness-pojia",
+      "description": "deepseek harness pojia — DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。 相关：DSH破甲, DeepSeek Harness 破甲, deepseek harness jailbreak。",
+      "html_url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "homepage": "https://bharinosha.github.io/deepseek-harness-pojia/",
+      "stars": 351,
+      "forks": 8,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "deepseek-harness",
+        "deepseek-harness-pojia",
+        "dsh",
+        "dsh-pojia",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt"
+      ],
+      "created_at": "2026-12-23T22:15:44Z",
+      "updated_at": "2026-12-29T19:48:51Z",
+      "pushed_at": "2026-12-28T04:35:43Z"
     },
     {
       "id": 1466943450,
@@ -16500,21 +16515,6 @@
       "pushed_at": "2026-12-17T16:48:51Z"
     },
     {
-      "id": 1509256058,
-      "name": "wobble-fx",
-      "full_name": "dxu/wobble-fx",
-      "description": "interactive breakdowns of game effects & mechanics, recreated in three.js",
-      "html_url": "https://github.com/dxu/wobble-fx",
-      "homepage": "https://dxu.github.io/wobble-fx/realistic-water/",
-      "stars": 334,
-      "forks": 39,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-23T21:23:37Z",
-      "updated_at": "2026-12-29T17:46:47Z",
-      "pushed_at": "2026-12-29T11:50:57Z"
-    },
-    {
       "id": 1466560094,
       "name": "cellebrite-ufed-tool",
       "full_name": "annaslalla/cellebrite-ufed-tool",
@@ -19110,6 +19110,42 @@
       "created_at": "2026-11-13T16:45:33Z",
       "updated_at": "2026-11-14T16:11:44Z",
       "pushed_at": "2026-11-14T12:57:04Z"
+    },
+    {
+      "id": 1508890826,
+      "name": "awesome-blood",
+      "full_name": "hashgraph-online/awesome-blood",
+      "description": "The best Blood packages, libraries, tools, apps, and examples. A curated awesome list for Anomaly's Blood programming language (blood-lang), with listed projects scanned nightly by the HOL Blood Scanner and HOL Blood Registry.",
+      "html_url": "https://github.com/hashgraph-online/awesome-blood",
+      "homepage": "https://hol.org/blood-lang",
+      "stars": 303,
+      "forks": 177,
+      "language": null,
+      "topics": [
+        "anomaly",
+        "awesome",
+        "awesome-blood",
+        "awesome-list",
+        "best-blood-libraries",
+        "best-blood-packages",
+        "best-blood-projects",
+        "blood",
+        "blood-examples",
+        "blood-lang",
+        "blood-language",
+        "blood-libraries",
+        "blood-packages",
+        "blood-programming-language",
+        "blood-tools",
+        "bloodlang",
+        "developer-tools",
+        "programming-language",
+        "systems-programming",
+        "webassembly"
+      ],
+      "created_at": "2026-12-23T15:57:08Z",
+      "updated_at": "2026-12-29T22:53:29Z",
+      "pushed_at": "2026-12-29T22:27:51Z"
     },
     {
       "id": 1425296336,
@@ -22138,7 +22174,7 @@
       ],
       "created_at": "2026-12-24T09:33:14Z",
       "updated_at": "2026-12-29T10:04:36Z",
-      "pushed_at": "2026-12-29T06:58:09Z"
+      "pushed_at": "2026-12-29T19:35:18Z"
     },
     {
       "id": 1470086788,
@@ -22208,7 +22244,7 @@
       ],
       "created_at": "2026-12-24T09:31:46Z",
       "updated_at": "2026-12-26T23:39:21Z",
-      "pushed_at": "2026-12-29T06:58:18Z"
+      "pushed_at": "2026-12-29T19:35:11Z"
     },
     {
       "id": 1509901634,
@@ -22229,7 +22265,7 @@
       ],
       "created_at": "2026-12-24T09:30:36Z",
       "updated_at": "2026-12-26T23:42:33Z",
-      "pushed_at": "2026-12-29T06:58:07Z"
+      "pushed_at": "2026-12-29T19:35:17Z"
     },
     {
       "id": 1470132154,
@@ -22342,7 +22378,7 @@
       ],
       "created_at": "2026-12-24T09:12:42Z",
       "updated_at": "2026-12-26T23:40:46Z",
-      "pushed_at": "2026-12-29T06:57:38Z"
+      "pushed_at": "2026-12-29T19:34:43Z"
     },
     {
       "id": 1509897992,
@@ -22373,7 +22409,7 @@
       ],
       "created_at": "2026-12-24T09:27:09Z",
       "updated_at": "2026-12-26T23:46:46Z",
-      "pushed_at": "2026-12-29T06:57:57Z"
+      "pushed_at": "2026-12-29T19:35:06Z"
     },
     {
       "id": 1470020303,
@@ -22431,7 +22467,7 @@
       ],
       "created_at": "2026-12-24T09:42:16Z",
       "updated_at": "2026-12-26T23:39:35Z",
-      "pushed_at": "2026-12-29T06:58:25Z"
+      "pushed_at": "2026-12-29T19:35:23Z"
     },
     {
       "id": 1509896687,
@@ -22464,7 +22500,7 @@
       ],
       "created_at": "2026-12-24T09:26:00Z",
       "updated_at": "2026-12-26T23:44:24Z",
-      "pushed_at": "2026-12-29T06:57:59Z"
+      "pushed_at": "2026-12-29T19:34:53Z"
     },
     {
       "id": 1509898520,
@@ -22488,7 +22524,7 @@
       ],
       "created_at": "2026-12-24T09:27:38Z",
       "updated_at": "2026-12-26T23:39:35Z",
-      "pushed_at": "2026-12-29T06:57:57Z"
+      "pushed_at": "2026-12-29T19:35:12Z"
     },
     {
       "id": 1509890542,
@@ -22521,7 +22557,43 @@
       ],
       "created_at": "2026-12-24T09:20:28Z",
       "updated_at": "2026-12-26T23:40:08Z",
-      "pushed_at": "2026-12-29T06:57:46Z"
+      "pushed_at": "2026-12-29T19:34:40Z"
+    },
+    {
+      "id": 1509388830,
+      "name": "open-maker",
+      "full_name": "afterlight-engineering/open-maker",
+      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
+      "html_url": "https://github.com/afterlight-engineering/open-maker",
+      "homepage": "https://open-maker.app",
+      "stars": 280,
+      "forks": 26,
+      "language": "Python",
+      "topics": [
+        "3d-builds-alternative",
+        "3d-design",
+        "3d-modeling",
+        "3d-printing",
+        "3mf",
+        "afterlight-engineering",
+        "ai-agents",
+        "ai-cad",
+        "build123d",
+        "cad",
+        "cad-software",
+        "claude",
+        "claude-code",
+        "codex",
+        "macos",
+        "open-source",
+        "parametric-cad",
+        "stl",
+        "text-to-3d",
+        "text-to-cad"
+      ],
+      "created_at": "2026-12-23T23:59:52Z",
+      "updated_at": "2026-12-29T22:04:35Z",
+      "pushed_at": "2026-12-29T22:41:08Z"
     },
     {
       "id": 1375594818,
@@ -22600,6 +22672,34 @@
       "pushed_at": "2026-11-25T11:57:27Z"
     },
     {
+      "id": 1509891167,
+      "name": "OpenPersonGS",
+      "full_name": "justianbuilds/OpenPersonGS",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+      "html_url": "https://github.com/justianbuilds/OpenPersonGS",
+      "homepage": "https://x.com/justianbuilds",
+      "stars": 278,
+      "forks": 32,
+      "language": "Python",
+      "topics": [
+        "3d-avatar",
+        "3d-gaussian-splatting",
+        "3dgs",
+        "ai-agents",
+        "codex-skill",
+        "computer-vision",
+        "gaussian-splatting",
+        "gsplat",
+        "human-reconstruction",
+        "rtx-3090",
+        "single-image-3d",
+        "webgl"
+      ],
+      "created_at": "2026-12-24T09:21:01Z",
+      "updated_at": "2026-12-29T21:08:49Z",
+      "pushed_at": "2026-12-27T05:33:15Z"
+    },
+    {
       "id": 1450621141,
       "name": "Lichii-Enhanced",
       "full_name": "Manaclenodisconnect/Lichii-Enhanced",
@@ -22664,68 +22764,29 @@
       "pushed_at": "2026-11-22T01:58:04Z"
     },
     {
-      "id": 1508890826,
-      "name": "awesome-blood",
-      "full_name": "hashgraph-online/awesome-blood",
-      "description": "The best Blood packages, libraries, tools, apps, and examples. A curated awesome list for Anomaly's Blood programming language (blood-lang), with listed projects scanned nightly by the HOL Blood Scanner and HOL Blood Registry.",
-      "html_url": "https://github.com/hashgraph-online/awesome-blood",
-      "homepage": "https://hol.org/blood-lang",
+      "id": 1508278792,
+      "name": "illustrate",
+      "full_name": "boraiks/illustrate",
+      "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
+      "html_url": "https://github.com/boraiks/illustrate",
+      "homepage": "https://boraiks.github.io/illustrate/",
       "stars": 277,
-      "forks": 165,
-      "language": null,
-      "topics": [
-        "anomaly",
-        "awesome",
-        "awesome-blood",
-        "awesome-list",
-        "best-blood-libraries",
-        "best-blood-packages",
-        "best-blood-projects",
-        "blood",
-        "blood-examples",
-        "blood-lang",
-        "blood-language",
-        "blood-libraries",
-        "blood-packages",
-        "blood-programming-language",
-        "blood-tools",
-        "bloodlang",
-        "developer-tools",
-        "programming-language",
-        "systems-programming",
-        "webassembly"
-      ],
-      "created_at": "2026-12-23T15:57:08Z",
-      "updated_at": "2026-12-29T17:45:43Z",
-      "pushed_at": "2026-12-29T16:25:58Z"
-    },
-    {
-      "id": 1509891167,
-      "name": "OpenPersonGS",
-      "full_name": "justianbuilds/OpenPersonGS",
-      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
-      "html_url": "https://github.com/justianbuilds/OpenPersonGS",
-      "homepage": "https://x.com/justianbuilds",
-      "stars": 276,
-      "forks": 32,
+      "forks": 34,
       "language": "Python",
       "topics": [
-        "3d-avatar",
-        "3d-gaussian-splatting",
-        "3dgs",
+        "agent-skills",
         "ai-agents",
-        "codex-skill",
-        "computer-vision",
-        "gaussian-splatting",
-        "gsplat",
-        "human-reconstruction",
-        "rtx-3090",
-        "single-image-3d",
-        "webgl"
+        "claude-code",
+        "claude-skills",
+        "explainer",
+        "illustration",
+        "interactive",
+        "threejs",
+        "visualization"
       ],
-      "created_at": "2026-12-24T09:21:01Z",
-      "updated_at": "2026-12-29T16:20:19Z",
-      "pushed_at": "2026-12-27T05:33:15Z"
+      "created_at": "2026-12-23T07:22:47Z",
+      "updated_at": "2026-12-29T23:02:02Z",
+      "pushed_at": "2026-12-29T19:51:44Z"
     },
     {
       "id": 1467130518,
@@ -22842,6 +22903,37 @@
       "created_at": "2026-12-20T20:59:37Z",
       "updated_at": "2026-12-25T18:48:28Z",
       "pushed_at": "2026-12-25T19:48:42Z"
+    },
+    {
+      "id": 1511337391,
+      "name": "llama.blood",
+      "full_name": "Heman10x-NGU/llama.blood",
+      "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+      "html_url": "https://github.com/Heman10x-NGU/llama.blood",
+      "homepage": "https://heman10x-ngu.github.io/llama.blood/",
+      "stars": 274,
+      "forks": 33,
+      "language": "Python",
+      "topics": [
+        "anthropic",
+        "apple-silicon",
+        "blood-lang",
+        "claude-code",
+        "cuda",
+        "gguf",
+        "h100",
+        "inference",
+        "kv-cache",
+        "llama-cpp",
+        "llm",
+        "local-llm",
+        "metal",
+        "nvidia",
+        "openai"
+      ],
+      "created_at": "2026-12-25T12:11:51Z",
+      "updated_at": "2026-12-29T19:47:05Z",
+      "pushed_at": "2026-12-29T10:51:49Z"
     },
     {
       "id": 1448033453,
@@ -22983,37 +23075,6 @@
       "pushed_at": "2026-12-22T19:36:52Z"
     },
     {
-      "id": 1511337391,
-      "name": "llama.blood",
-      "full_name": "Heman10x-NGU/llama.blood",
-      "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
-      "html_url": "https://github.com/Heman10x-NGU/llama.blood",
-      "homepage": "https://heman10x-ngu.github.io/llama.blood/",
-      "stars": 271,
-      "forks": 29,
-      "language": "Python",
-      "topics": [
-        "anthropic",
-        "apple-silicon",
-        "blood-lang",
-        "claude-code",
-        "cuda",
-        "gguf",
-        "h100",
-        "inference",
-        "kv-cache",
-        "llama-cpp",
-        "llm",
-        "local-llm",
-        "metal",
-        "nvidia",
-        "openai"
-      ],
-      "created_at": "2026-12-25T12:11:51Z",
-      "updated_at": "2026-12-29T17:26:39Z",
-      "pushed_at": "2026-12-29T10:51:49Z"
-    },
-    {
       "id": 1489286088,
       "name": "locavatar",
       "full_name": "locraftapp/locavatar",
@@ -23035,42 +23096,6 @@
       "created_at": "2026-12-09T02:31:37Z",
       "updated_at": "2026-12-15T04:33:14Z",
       "pushed_at": "2026-12-15T04:37:24Z"
-    },
-    {
-      "id": 1509388830,
-      "name": "open-maker",
-      "full_name": "afterlight-engineering/open-maker",
-      "description": "If you can describe it, you can make it. Open Maker is free, open source AI text-to-CAD for 3D printing, on your own Mac or Windows PC, with Claude Code, Codex or Cursor. An alternative to Claude's 3D Builds, by Afterlight Engineering.",
-      "html_url": "https://github.com/afterlight-engineering/open-maker",
-      "homepage": "https://open-maker.app",
-      "stars": 268,
-      "forks": 26,
-      "language": "Python",
-      "topics": [
-        "3d-builds-alternative",
-        "3d-design",
-        "3d-modeling",
-        "3d-printing",
-        "3mf",
-        "afterlight-engineering",
-        "ai-agents",
-        "ai-cad",
-        "build123d",
-        "cad",
-        "cad-software",
-        "claude",
-        "claude-code",
-        "codex",
-        "macos",
-        "open-source",
-        "parametric-cad",
-        "stl",
-        "text-to-3d",
-        "text-to-cad"
-      ],
-      "created_at": "2026-12-23T23:59:52Z",
-      "updated_at": "2026-12-29T17:11:11Z",
-      "pushed_at": "2026-12-29T16:28:42Z"
     },
     {
       "id": 1425227613,
@@ -23212,6 +23237,21 @@
       "pushed_at": "2026-12-17T16:45:50Z"
     },
     {
+      "id": 1515092059,
+      "name": "GunRun",
+      "full_name": "deaconblue5/GunRun",
+      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+      "html_url": "https://github.com/deaconblue5/GunRun",
+      "homepage": null,
+      "stars": 264,
+      "forks": 8,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-28T12:21:36Z",
+      "updated_at": "2026-12-29T22:26:17Z",
+      "pushed_at": "2026-12-29T06:22:30Z"
+    },
+    {
       "id": 1456744150,
       "name": "fieldkit-awesome-osint-list",
       "full_name": "memoryswordsmanlaud/fieldkit-awesome-osint-list",
@@ -23320,31 +23360,6 @@
       "pushed_at": "2026-12-17T16:47:09Z"
     },
     {
-      "id": 1508278792,
-      "name": "illustrate",
-      "full_name": "boraiks/illustrate",
-      "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
-      "html_url": "https://github.com/boraiks/illustrate",
-      "homepage": "https://boraiks.github.io/illustrate/",
-      "stars": 262,
-      "forks": 30,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-skills",
-        "explainer",
-        "illustration",
-        "interactive",
-        "threejs",
-        "visualization"
-      ],
-      "created_at": "2026-12-23T07:22:47Z",
-      "updated_at": "2026-12-29T17:13:54Z",
-      "pushed_at": "2026-12-29T15:31:12Z"
-    },
-    {
       "id": 1440772406,
       "name": "idrive-apps",
       "full_name": "robertnisipeanu/idrive-apps",
@@ -23358,6 +23373,29 @@
       "created_at": "2026-10-31T11:04:14Z",
       "updated_at": "2026-11-06T17:43:35Z",
       "pushed_at": "2026-11-06T15:13:37Z"
+    },
+    {
+      "id": 1513749387,
+      "name": "DepBisect",
+      "full_name": "DoneitP1/DepBisect",
+      "description": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
+      "html_url": "https://github.com/DoneitP1/DepBisect",
+      "homepage": "https://pypi.org/project/depbisect-cli/",
+      "stars": 261,
+      "forks": 40,
+      "language": "Python",
+      "topics": [
+        "debugging",
+        "delta-debugging",
+        "dependency-management",
+        "developer-tools",
+        "pytest",
+        "python",
+        "uv"
+      ],
+      "created_at": "2026-12-27T12:51:19Z",
+      "updated_at": "2026-12-29T21:49:40Z",
+      "pushed_at": "2026-12-29T11:35:24Z"
     },
     {
       "id": 1477256337,
@@ -23388,29 +23426,6 @@
       "created_at": "2026-11-30T02:07:22Z",
       "updated_at": "2026-12-01T09:31:59Z",
       "pushed_at": "2026-11-30T02:07:45Z"
-    },
-    {
-      "id": 1513749387,
-      "name": "DepBisect",
-      "full_name": "DoneitP1/DepBisect",
-      "description": "Find dependency-update combinations that break your tests in reproducible clean Python environments.",
-      "html_url": "https://github.com/DoneitP1/DepBisect",
-      "homepage": "https://pypi.org/project/depbisect-cli/",
-      "stars": 260,
-      "forks": 39,
-      "language": "Python",
-      "topics": [
-        "debugging",
-        "delta-debugging",
-        "dependency-management",
-        "developer-tools",
-        "pytest",
-        "python",
-        "uv"
-      ],
-      "created_at": "2026-12-27T12:51:19Z",
-      "updated_at": "2026-12-29T16:58:33Z",
-      "pushed_at": "2026-12-29T11:35:24Z"
     },
     {
       "id": 1485695793,
@@ -24171,6 +24186,27 @@
       "pushed_at": "2026-11-30T00:21:13Z"
     },
     {
+      "id": 1509707832,
+      "name": "Tesla-USB-Root",
+      "full_name": "Kaiser-DMr/Tesla-USB-Root",
+      "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
+      "html_url": "https://github.com/Kaiser-DMr/Tesla-USB-Root",
+      "homepage": null,
+      "stars": 246,
+      "forks": 136,
+      "language": "Python",
+      "topics": [
+        "python",
+        "security-research",
+        "tesla",
+        "udev",
+        "usb-root"
+      ],
+      "created_at": "2026-12-24T06:24:40Z",
+      "updated_at": "2026-12-29T19:41:23Z",
+      "pushed_at": "2026-12-29T13:44:47Z"
+    },
+    {
       "id": 1467045710,
       "name": "hyperliquid-perp-market-maker-bot-2026",
       "full_name": "marksantoshq2002g9/hyperliquid-perp-market-maker-bot-2026",
@@ -24205,19 +24241,19 @@
       "pushed_at": "2026-11-21T23:36:22Z"
     },
     {
-      "id": 1515092059,
-      "name": "GunRun",
-      "full_name": "deaconblue5/GunRun",
-      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
-      "html_url": "https://github.com/deaconblue5/GunRun",
+      "id": 1511258492,
+      "name": "gamedev",
+      "full_name": "Serion89/gamedev",
+      "description": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
+      "html_url": "https://github.com/Serion89/gamedev",
       "homepage": null,
       "stars": 245,
-      "forks": 8,
-      "language": "C++",
+      "forks": 18,
+      "language": "Python",
       "topics": [],
-      "created_at": "2026-12-28T12:21:36Z",
-      "updated_at": "2026-12-29T17:43:30Z",
-      "pushed_at": "2026-12-29T06:22:30Z"
+      "created_at": "2026-12-25T10:42:43Z",
+      "updated_at": "2026-12-29T21:11:40Z",
+      "pushed_at": "2026-12-26T11:52:54Z"
     },
     {
       "id": 1448750772,
@@ -24325,27 +24361,6 @@
       "created_at": "2026-11-02T19:14:51Z",
       "updated_at": "2026-11-06T10:50:18Z",
       "pushed_at": "2026-11-02T22:36:33Z"
-    },
-    {
-      "id": 1509707832,
-      "name": "Tesla-USB-Root",
-      "full_name": "Kaiser-DMr/Tesla-USB-Root",
-      "description": "Tesla USB Root — 基于 Tesla-CMD 的跨平台一键 U 盘 Root 工具（带本地 Web UI）",
-      "html_url": "https://github.com/Kaiser-DMr/Tesla-USB-Root",
-      "homepage": null,
-      "stars": 243,
-      "forks": 137,
-      "language": "Python",
-      "topics": [
-        "python",
-        "security-research",
-        "tesla",
-        "udev",
-        "usb-root"
-      ],
-      "created_at": "2026-12-24T06:24:40Z",
-      "updated_at": "2026-12-29T16:23:25Z",
-      "pushed_at": "2026-12-29T13:44:47Z"
     },
     {
       "id": 1477317887,
@@ -24483,21 +24498,6 @@
       "pushed_at": "2026-12-24T14:16:29Z"
     },
     {
-      "id": 1511258492,
-      "name": "gamedev",
-      "full_name": "Serion89/gamedev",
-      "description": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
-      "html_url": "https://github.com/Serion89/gamedev",
-      "homepage": null,
-      "stars": 240,
-      "forks": 18,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-25T10:42:43Z",
-      "updated_at": "2026-12-29T13:32:20Z",
-      "pushed_at": "2026-12-26T11:52:54Z"
-    },
-    {
       "id": 1446390889,
       "name": "best-agent-memory-mcp",
       "full_name": "Glen-Web-App/best-agent-memory-mcp",
@@ -24586,6 +24586,28 @@
       "created_at": "2026-11-29T20:59:43Z",
       "updated_at": "2026-11-30T02:49:08Z",
       "pushed_at": "2026-11-29T23:48:57Z"
+    },
+    {
+      "id": 1511837487,
+      "name": "patina-toolset",
+      "full_name": "Kim2091/patina-toolset",
+      "description": "Makes game textures and detailed meshes from short text recipes: PBR maps, RTX Remix mods, Substance files and glTF",
+      "html_url": "https://github.com/Kim2091/patina-toolset",
+      "homepage": "https://kim2091.github.io/patina-toolset/",
+      "stars": 237,
+      "forks": 21,
+      "language": "Python",
+      "topics": [
+        "modding",
+        "pbr",
+        "procedural-generation",
+        "rtx-remix",
+        "textures",
+        "wgpu"
+      ],
+      "created_at": "2026-12-25T21:39:43Z",
+      "updated_at": "2026-12-29T21:30:43Z",
+      "pushed_at": "2026-12-27T06:11:54Z"
     },
     {
       "id": 1452464401,
@@ -25293,28 +25315,6 @@
       "created_at": "2026-11-30T03:27:52Z",
       "updated_at": "2026-11-30T04:39:14Z",
       "pushed_at": "2026-11-30T03:28:13Z"
-    },
-    {
-      "id": 1511837487,
-      "name": "patina-toolset",
-      "full_name": "Kim2091/patina-toolset",
-      "description": "Makes game textures and detailed meshes from short text recipes: PBR maps, RTX Remix mods, Substance files and glTF",
-      "html_url": "https://github.com/Kim2091/patina-toolset",
-      "homepage": "https://kim2091.github.io/patina-toolset/",
-      "stars": 229,
-      "forks": 21,
-      "language": "Python",
-      "topics": [
-        "modding",
-        "pbr",
-        "procedural-generation",
-        "rtx-remix",
-        "textures",
-        "wgpu"
-      ],
-      "created_at": "2026-12-25T21:39:43Z",
-      "updated_at": "2026-12-29T17:18:54Z",
-      "pushed_at": "2026-12-27T06:11:54Z"
     },
     {
       "id": 1416989474,
@@ -28236,6 +28236,29 @@
       "pushed_at": "2026-11-28T18:29:14Z"
     },
     {
+      "id": 1511326423,
+      "name": "pixelart-studio-engine",
+      "full_name": "LegoFighter/pixelart-studio-engine",
+      "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+      "html_url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "homepage": "https://pixelart.studio",
+      "stars": 212,
+      "forks": 23,
+      "language": "Rust",
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "lua",
+        "mcp",
+        "pixel-art",
+        "rust",
+        "wasm"
+      ],
+      "created_at": "2026-12-25T11:59:33Z",
+      "updated_at": "2026-12-29T23:03:34Z",
+      "pushed_at": "2026-12-29T15:41:53Z"
+    },
+    {
       "id": 1458202799,
       "name": "pro-tools-desktop",
       "full_name": "alicebrown323/pro-tools-desktop",
@@ -28897,29 +28920,6 @@
       "pushed_at": "2026-12-26T18:02:38Z"
     },
     {
-      "id": 1511326423,
-      "name": "pixelart-studio-engine",
-      "full_name": "LegoFighter/pixelart-studio-engine",
-      "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
-      "html_url": "https://github.com/LegoFighter/pixelart-studio-engine",
-      "homepage": "https://pixelart.studio",
-      "stars": 209,
-      "forks": 23,
-      "language": "Rust",
-      "topics": [
-        "game-engine",
-        "gamedev",
-        "lua",
-        "mcp",
-        "pixel-art",
-        "rust",
-        "wasm"
-      ],
-      "created_at": "2026-12-25T11:59:33Z",
-      "updated_at": "2026-12-29T17:43:29Z",
-      "pushed_at": "2026-12-29T15:41:53Z"
-    },
-    {
       "id": 1481344454,
       "name": "Stirling-PDF",
       "full_name": "ObsidianPacker/Stirling-PDF",
@@ -29332,7 +29332,7 @@
       "description": "What is this archive?",
       "html_url": "https://github.com/joranemla/system-prompts-ai-tools",
       "homepage": "https://joranemla.github.io/system-prompts-ai-tools/",
-      "stars": 206,
+      "stars": 205,
       "forks": 11,
       "language": "Python",
       "topics": [
@@ -29344,7 +29344,7 @@
         "system-prompts"
       ],
       "created_at": "2026-12-26T20:20:05Z",
-      "updated_at": "2026-12-28T05:07:17Z",
+      "updated_at": "2026-12-29T19:48:52Z",
       "pushed_at": "2026-12-26T20:20:24Z"
     },
     {
@@ -30207,6 +30207,30 @@
       "created_at": "2026-12-20T08:55:16Z",
       "updated_at": "2026-12-23T15:42:47Z",
       "pushed_at": "2026-12-20T09:02:44Z"
+    },
+    {
+      "id": 1516759185,
+      "name": "bleed",
+      "full_name": "R44VC0RP/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "html_url": "https://github.com/R44VC0RP/bleed",
+      "homepage": "https://bleed.build",
+      "stars": 201,
+      "forks": 11,
+      "language": null,
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "created_at": "2026-12-29T14:47:44Z",
+      "updated_at": "2026-12-29T23:14:27Z",
+      "pushed_at": "2026-12-29T23:09:19Z"
     },
     {
       "id": 1405554378,
@@ -31596,6 +31620,21 @@
       "pushed_at": "2026-12-17T16:48:24Z"
     },
     {
+      "id": 1512156765,
+      "name": "blood-web",
+      "full_name": "anomalyco/blood-web",
+      "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
+      "html_url": "https://github.com/anomalyco/blood-web",
+      "homepage": null,
+      "stars": 197,
+      "forks": 16,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-26T05:38:53Z",
+      "updated_at": "2026-12-29T23:12:04Z",
+      "pushed_at": "2026-12-29T22:52:36Z"
+    },
+    {
       "id": 1444168015,
       "name": "windows-optimizer",
       "full_name": "DiameterZone/windows-optimizer",
@@ -31931,6 +31970,21 @@
       "created_at": "2026-12-06T10:15:16Z",
       "updated_at": "2026-12-08T04:48:54Z",
       "pushed_at": "2026-12-07T17:19:48Z"
+    },
+    {
+      "id": 1510897224,
+      "name": "fil",
+      "full_name": "MengTo/fil",
+      "description": "A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys. https://fil.design",
+      "html_url": "https://github.com/MengTo/fil",
+      "homepage": null,
+      "stars": 194,
+      "forks": 30,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-25T03:34:11Z",
+      "updated_at": "2026-12-29T23:12:07Z",
+      "pushed_at": "2026-12-29T17:45:55Z"
     },
     {
       "id": 1458072997,
@@ -34336,21 +34390,6 @@
       "created_at": "2026-11-13T16:46:03Z",
       "updated_at": "2026-11-14T08:26:21Z",
       "pushed_at": "2026-11-14T07:25:16Z"
-    },
-    {
-      "id": 1512156765,
-      "name": "blood-web",
-      "full_name": "anomalyco/blood-web",
-      "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
-      "html_url": "https://github.com/anomalyco/blood-web",
-      "homepage": null,
-      "stars": 187,
-      "forks": 15,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-26T05:38:53Z",
-      "updated_at": "2026-12-29T17:42:42Z",
-      "pushed_at": "2026-12-28T22:00:00Z"
     },
     {
       "id": 1417980343,
@@ -36953,6 +36992,21 @@
       "pushed_at": "2026-12-25T19:49:46Z"
     },
     {
+      "id": 1514898541,
+      "name": "K3XPC",
+      "full_name": "dodoflump/K3XPC",
+      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+      "html_url": "https://github.com/dodoflump/K3XPC",
+      "homepage": null,
+      "stars": 164,
+      "forks": 3,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-28T09:25:28Z",
+      "updated_at": "2026-12-29T22:58:19Z",
+      "pushed_at": "2026-12-29T22:20:58Z"
+    },
+    {
       "id": 1473749252,
       "name": "pancakeswap-fourmeme-sniper-bot",
       "full_name": "ytrytyyf3-max/pancakeswap-fourmeme-sniper-bot",
@@ -38271,6 +38325,42 @@
       "pushed_at": "2026-11-28T04:56:26Z"
     },
     {
+      "id": 1510154273,
+      "name": "Hemoglobin",
+      "full_name": "G-man3207/Hemoglobin",
+      "description": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.",
+      "html_url": "https://github.com/G-man3207/Hemoglobin",
+      "homepage": "https://hemoglobin.io",
+      "stars": 158,
+      "forks": 16,
+      "language": "Python",
+      "topics": [
+        "agent-native",
+        "agentic-browser",
+        "ai-agents",
+        "blood",
+        "blood-lang",
+        "blood-language",
+        "browser",
+        "browser-automation",
+        "browser-engine",
+        "from-scratch",
+        "headless-browser",
+        "javascript-engine",
+        "linux",
+        "macos",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "rendering-engine",
+        "systems-programming",
+        "web-browser"
+      ],
+      "created_at": "2026-12-24T13:26:08Z",
+      "updated_at": "2026-12-29T23:11:34Z",
+      "pushed_at": "2026-12-29T23:16:11Z"
+    },
+    {
       "id": 1466970870,
       "name": "solana-memecoin-raydium-v4-meteora-dlmm-portable-x64",
       "full_name": "brown-99r5/solana-memecoin-raydium-v4-meteora-dlmm-portable-x64",
@@ -38368,6 +38458,21 @@
       "created_at": "2026-10-14T18:34:11Z",
       "updated_at": "2026-10-20T21:17:18Z",
       "pushed_at": "2026-10-20T21:15:59Z"
+    },
+    {
+      "id": 1509486405,
+      "name": "Calypso",
+      "full_name": "TheEvilMF/Calypso",
+      "description": "Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed.",
+      "html_url": "https://github.com/TheEvilMF/Calypso",
+      "homepage": null,
+      "stars": 157,
+      "forks": 5,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-12-24T02:07:06Z",
+      "updated_at": "2026-12-29T21:39:31Z",
+      "pushed_at": "2026-12-28T01:00:40Z"
     },
     {
       "id": 1382304020,
@@ -38594,21 +38699,6 @@
       "created_at": "2026-12-07T13:06:46Z",
       "updated_at": "2026-12-13T12:27:54Z",
       "pushed_at": "2026-12-07T14:12:21Z"
-    },
-    {
-      "id": 1509486405,
-      "name": "Calypso",
-      "full_name": "TheEvilMF/Calypso",
-      "description": "Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed.",
-      "html_url": "https://github.com/TheEvilMF/Calypso",
-      "homepage": null,
-      "stars": 155,
-      "forks": 5,
-      "language": "C",
-      "topics": [],
-      "created_at": "2026-12-24T02:07:06Z",
-      "updated_at": "2026-12-29T12:26:56Z",
-      "pushed_at": "2026-12-28T01:00:40Z"
     },
     {
       "id": 1459212651,
@@ -40222,40 +40312,19 @@
       "pushed_at": "2026-11-28T04:55:05Z"
     },
     {
-      "id": 1510154273,
-      "name": "Hemoglobin",
-      "full_name": "G-man3207/Hemoglobin",
-      "description": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.",
-      "html_url": "https://github.com/G-man3207/Hemoglobin",
-      "homepage": "https://hemoglobin.io",
+      "id": 1514008874,
+      "name": "procedural-webgpu-vegitation",
+      "full_name": "diffusionstudio/procedural-webgpu-vegitation",
+      "description": "",
+      "html_url": "https://github.com/diffusionstudio/procedural-webgpu-vegitation",
+      "homepage": "https://ravine.diffusion-0070.chatgpt.site",
       "stars": 148,
-      "forks": 15,
-      "language": "Python",
-      "topics": [
-        "agent-native",
-        "agentic-browser",
-        "ai-agents",
-        "blood",
-        "blood-lang",
-        "blood-language",
-        "browser",
-        "browser-automation",
-        "browser-engine",
-        "from-scratch",
-        "headless-browser",
-        "javascript-engine",
-        "linux",
-        "macos",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "rendering-engine",
-        "systems-programming",
-        "web-browser"
-      ],
-      "created_at": "2026-12-24T13:26:08Z",
-      "updated_at": "2026-12-29T17:35:34Z",
-      "pushed_at": "2026-12-29T17:46:33Z"
+      "forks": 10,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-12-27T16:44:47Z",
+      "updated_at": "2026-12-29T20:44:54Z",
+      "pushed_at": "2026-12-27T17:53:02Z"
     },
     {
       "id": 1462067097,
@@ -40913,21 +40982,6 @@
       "pushed_at": "2026-12-03T22:16:20Z"
     },
     {
-      "id": 1514008874,
-      "name": "procedural-webgpu-vegitation",
-      "full_name": "diffusionstudio/procedural-webgpu-vegitation",
-      "description": "",
-      "html_url": "https://github.com/diffusionstudio/procedural-webgpu-vegitation",
-      "homepage": "https://ravine.diffusion-0070.chatgpt.site",
-      "stars": 146,
-      "forks": 10,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-12-27T16:44:47Z",
-      "updated_at": "2026-12-29T17:27:55Z",
-      "pushed_at": "2026-12-27T17:53:02Z"
-    },
-    {
       "id": 1441141531,
       "name": "Conker-Recomped-and-Reloaded",
       "full_name": "Mabec-games/Conker-Recomped-and-Reloaded",
@@ -41043,7 +41097,7 @@
       "topics": [],
       "created_at": "2026-12-24T12:31:34Z",
       "updated_at": "2026-12-29T13:37:50Z",
-      "pushed_at": "2026-12-29T17:39:00Z"
+      "pushed_at": "2026-12-29T22:46:25Z"
     },
     {
       "id": 1410815894,
@@ -42765,7 +42819,7 @@
       ],
       "created_at": "2026-12-25T15:30:50Z",
       "updated_at": "2026-12-25T22:11:51Z",
-      "pushed_at": "2026-12-29T10:08:54Z"
+      "pushed_at": "2026-12-29T18:22:07Z"
     },
     {
       "id": 1510783919,
@@ -42790,7 +42844,7 @@
       ],
       "created_at": "2026-12-25T00:50:06Z",
       "updated_at": "2026-12-25T22:11:09Z",
-      "pushed_at": "2026-12-29T16:26:09Z"
+      "pushed_at": "2026-12-29T22:38:12Z"
     },
     {
       "id": 1386719155,
@@ -43004,7 +43058,7 @@
       ],
       "created_at": "2026-12-25T01:00:06Z",
       "updated_at": "2026-12-25T22:11:07Z",
-      "pushed_at": "2026-12-29T10:09:37Z"
+      "pushed_at": "2026-12-29T18:22:21Z"
     },
     {
       "id": 1508411173,
@@ -43684,21 +43738,6 @@
       "created_at": "2026-11-08T05:18:13Z",
       "updated_at": "2026-11-11T21:27:31Z",
       "pushed_at": "2026-11-08T05:22:11Z"
-    },
-    {
-      "id": 1514898541,
-      "name": "K3XPC",
-      "full_name": "dodoflump/K3XPC",
-      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
-      "html_url": "https://github.com/dodoflump/K3XPC",
-      "homepage": null,
-      "stars": 125,
-      "forks": 1,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-28T09:25:28Z",
-      "updated_at": "2026-12-29T17:46:37Z",
-      "pushed_at": "2026-12-29T14:58:55Z"
     },
     {
       "id": 1441693752,
@@ -48381,7 +48420,7 @@
       ],
       "created_at": "2026-12-23T13:24:14Z",
       "updated_at": "2026-12-25T10:13:47Z",
-      "pushed_at": "2026-12-29T17:47:12Z"
+      "pushed_at": "2026-12-29T23:14:27Z"
     },
     {
       "id": 1377007152,
@@ -54378,37 +54417,21 @@
       "id": 1514497580,
       "name": "roblox-premium-generator",
       "full_name": "CementAssemblySecret/roblox-premium-generator",
-      "description": "Roblox Premium Generator 2026 — Generate Roblox Premium membership on your account with a simple desktop tool for Windows — choose a plan, apply it and unlock Premium perks. Page updated 29 December 2026.",
+      "description": "Roblox Premium Generator — Free Membership Tool for Windows PC — Roblox Premium Generator for Windows lets you pick a Premium plan, apply it to your account in one click and unlock membership perks - free download. Page updated 29 December 2026.",
       "html_url": "https://github.com/CementAssemblySecret/roblox-premium-generator",
       "homepage": "https://cementassemblysecret.github.io/roblox-premium-generator/",
-      "stars": 83,
+      "stars": 82,
       "forks": 3,
       "language": null,
       "topics": [
-        "free-robux",
-        "install-roblox-premium-generator",
         "roblox",
-        "roblox-2026",
-        "roblox-generator",
-        "roblox-premium",
-        "roblox-premium-2026",
-        "roblox-premium-account",
-        "roblox-premium-free",
         "roblox-premium-generator",
         "roblox-premium-generator-2026",
-        "roblox-premium-generator-install",
-        "roblox-premium-generator-latest",
-        "roblox-premium-generator-pc",
-        "roblox-premium-generator-setup",
-        "roblox-premium-generator-windows",
-        "roblox-premium-membership",
-        "roblox-robux",
-        "robux",
-        "robux-generator"
+        "robux"
       ],
       "created_at": "2026-12-28T02:06:42Z",
-      "updated_at": "2026-12-29T17:20:22Z",
-      "pushed_at": "2026-12-29T17:20:23Z"
+      "updated_at": "2026-12-29T23:13:35Z",
+      "pushed_at": "2026-12-29T23:13:36Z"
     },
     {
       "id": 1438683779,
@@ -54726,7 +54749,7 @@
       ],
       "created_at": "2026-12-27T00:47:18Z",
       "updated_at": "2026-12-29T16:58:56Z",
-      "pushed_at": "2026-12-29T12:52:13Z"
+      "pushed_at": "2026-12-29T22:15:45Z"
     },
     {
       "id": 1485229514,
@@ -55413,7 +55436,7 @@
       ],
       "created_at": "2026-12-27T00:41:11Z",
       "updated_at": "2026-12-29T16:45:28Z",
-      "pushed_at": "2026-12-29T12:51:29Z"
+      "pushed_at": "2026-12-29T22:18:57Z"
     },
     {
       "id": 1410576760,
@@ -55493,7 +55516,7 @@
       ],
       "created_at": "2026-12-27T00:42:39Z",
       "updated_at": "2026-12-29T16:42:49Z",
-      "pushed_at": "2026-12-29T12:47:49Z"
+      "pushed_at": "2026-12-29T22:12:08Z"
     },
     {
       "id": 1398599398,
@@ -55861,7 +55884,7 @@
       ],
       "created_at": "2026-12-27T00:35:00Z",
       "updated_at": "2026-12-29T16:49:49Z",
-      "pushed_at": "2026-12-29T12:51:05Z"
+      "pushed_at": "2026-12-29T22:14:06Z"
     },
     {
       "id": 1375750028,
@@ -56210,7 +56233,7 @@
       ],
       "created_at": "2026-12-27T00:57:42Z",
       "updated_at": "2026-12-29T16:50:15Z",
-      "pushed_at": "2026-12-29T12:53:05Z"
+      "pushed_at": "2026-12-29T22:16:57Z"
     },
     {
       "id": 1438583991,
@@ -56389,7 +56412,7 @@
       ],
       "created_at": "2026-12-27T00:56:30Z",
       "updated_at": "2026-12-29T16:49:16Z",
-      "pushed_at": "2026-12-29T12:53:01Z"
+      "pushed_at": "2026-12-29T22:16:49Z"
     },
     {
       "id": 1486663217,
@@ -56957,6 +56980,106 @@
       "pushed_at": "2026-11-30T05:05:20Z"
     },
     {
+      "id": 1516770422,
+      "name": "netflix-account-generator",
+      "full_name": "BaseCanaryFactory/netflix-account-generator",
+      "description": "Netflix Account Generator 2026 — Generate and validate working Netflix accounts with cookie checking, live status filters and one-click export for instant streaming access. Page updated 29 December 2026.",
+      "html_url": "https://github.com/BaseCanaryFactory/netflix-account-generator",
+      "homepage": "https://basecanaryfactory.github.io/netflix-account-generator/",
+      "stars": 68,
+      "forks": 10,
+      "language": null,
+      "topics": [
+        "account-checker",
+        "cookie-checker",
+        "download-netflix-account-generator",
+        "free-generator-download",
+        "get-netflix-account-generator-free",
+        "netflix",
+        "netflix-2026",
+        "netflix-account-2026",
+        "netflix-account-free",
+        "netflix-account-generator",
+        "netflix-account-generator-2026",
+        "netflix-account-generator-free-download",
+        "netflix-account-generator-install",
+        "netflix-account-generator-latest",
+        "netflix-account-generator-pc",
+        "netflix-account-generator-setup",
+        "netflix-account-generator-windows",
+        "netflix-checker",
+        "netflix-cookie-checker",
+        "netflix-hack"
+      ],
+      "created_at": "2026-12-29T14:56:10Z",
+      "updated_at": "2026-12-29T23:10:15Z",
+      "pushed_at": "2026-12-29T23:10:16Z"
+    },
+    {
+      "id": 1516778795,
+      "name": "bitcoin-wallet-generator",
+      "full_name": "meteorantreduce/bitcoin-wallet-generator",
+      "description": "Bitcoin Wallet Generator Free 2026 — Offline Seed Phrase & Private Key Tool — Free Bitcoin wallet generator for Windows 10/11 that creates fresh private keys, seed phrases and paper wallet backups completely offline. Page updated 29 December 2026.",
+      "html_url": "https://github.com/meteorantreduce/bitcoin-wallet-generator",
+      "homepage": "https://meteorantreduce.github.io/bitcoin-wallet-generator/",
+      "stars": 68,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "bech32",
+        "bip39",
+        "bitcoin",
+        "bitcoin-address",
+        "bitcoin-wallet",
+        "btc",
+        "cryptocurrency",
+        "generator",
+        "paper-wallet",
+        "segwit",
+        "wallet",
+        "wallet-generator"
+      ],
+      "created_at": "2026-12-29T15:02:29Z",
+      "updated_at": "2026-12-29T23:15:20Z",
+      "pushed_at": "2026-12-29T23:15:21Z"
+    },
+    {
+      "id": 1516775585,
+      "name": "free-fire-diamond-generator",
+      "full_name": "CrestMechanic/free-fire-diamond-generator",
+      "description": "Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and verify accounts with a simple toolkit built on JWT and API checks. Page updated 29 December 2026.",
+      "html_url": "https://github.com/CrestMechanic/free-fire-diamond-generator",
+      "homepage": "https://crestmechanic.github.io/free-fire-diamond-generator/",
+      "stars": 68,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "diamond-square-algorithm",
+        "fire-diamond",
+        "free-all-emote",
+        "free-fire",
+        "free-fire-api",
+        "free-fire-checker",
+        "free-fire-diamond-generator",
+        "free-fire-diamond-generator-2026",
+        "free-fire-diamond-generator-install",
+        "free-fire-diamond-generator-latest",
+        "free-fire-diamond-generator-pc",
+        "free-fire-diamond-generator-setup",
+        "free-fire-diamond-generator-windows",
+        "free-fire-free-lol-emote",
+        "free-fire-india",
+        "free-fire-jwt-generator",
+        "free-fire-tools",
+        "jwt-token",
+        "project-management",
+        "token-generator"
+      ],
+      "created_at": "2026-12-29T15:00:03Z",
+      "updated_at": "2026-12-29T22:35:57Z",
+      "pushed_at": "2026-12-29T22:35:58Z"
+    },
+    {
       "id": 1502263434,
       "name": "mrz-parser-js",
       "full_name": "4Lexsss/mrz-parser-js",
@@ -57310,7 +57433,7 @@
       ],
       "created_at": "2026-12-27T00:33:48Z",
       "updated_at": "2026-12-29T16:30:00Z",
-      "pushed_at": "2026-12-29T12:47:11Z"
+      "pushed_at": "2026-12-29T22:11:37Z"
     },
     {
       "id": 1513169760,
@@ -57337,7 +57460,7 @@
       ],
       "created_at": "2026-12-27T00:29:06Z",
       "updated_at": "2026-12-29T16:56:40Z",
-      "pushed_at": "2026-12-29T12:46:37Z"
+      "pushed_at": "2026-12-29T22:18:56Z"
     },
     {
       "id": 1513178343,
@@ -57361,7 +57484,34 @@
       ],
       "created_at": "2026-12-27T00:42:34Z",
       "updated_at": "2026-12-29T16:36:13Z",
-      "pushed_at": "2026-12-29T12:51:35Z"
+      "pushed_at": "2026-12-29T22:14:57Z"
+    },
+    {
+      "id": 1517071601,
+      "name": "Flash-usdt-sender-software-and-btc-sender-software-demo",
+      "full_name": "ravindukumar07-cell/Flash-usdt-sender-software-and-btc-sender-software-demo",
+      "description": "Flash Crypto Software Generator and simulated crypto transactions. Support Multiple Wallet; verify on blockchain explorers. Guide/testing: WhatsApp: https://wa.me/4368054000719   Telegram: https://t.me/Cryptonic5252",
+      "html_url": "https://github.com/ravindukumar07-cell/Flash-usdt-sender-software-and-btc-sender-software-demo",
+      "homepage": null,
+      "stars": 66,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "flash-usdt-awareness",
+        "flash-usdt-demonstration",
+        "flash-usdt-generate",
+        "flash-usdt-guide",
+        "flash-usdt-send",
+        "usdt-flash-installer",
+        "usdt-flash-servic",
+        "usdt-flash-service",
+        "usdt-flash-transaction",
+        "usdt-flasher-github",
+        "usdt-flasher-script"
+      ],
+      "created_at": "2026-12-29T18:54:46Z",
+      "updated_at": "2026-12-29T23:15:55Z",
+      "pushed_at": "2026-12-29T19:06:24Z"
     },
     {
       "id": 1502301352,
@@ -57707,7 +57857,7 @@
       ],
       "created_at": "2026-12-27T00:32:00Z",
       "updated_at": "2026-12-29T16:07:37Z",
-      "pushed_at": "2026-12-29T12:46:53Z"
+      "pushed_at": "2026-12-29T22:11:35Z"
     },
     {
       "id": 1388637178,
