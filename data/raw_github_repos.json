@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026/12/31 10:18:53",
-  "total_repos": 2540,
+  "fetched_at": "2026/12/31 20:00:01",
+  "total_repos": 2541,
   "repos": [
     {
       "id": 1476474556,
@@ -1475,6 +1475,21 @@
       "pushed_at": "2026-11-12T14:33:16Z"
     },
     {
+      "id": 1517420558,
+      "name": "game-mechanics-skill",
+      "full_name": "luisMDev/game-mechanics-skill",
+      "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+      "html_url": "https://github.com/luisMDev/game-mechanics-skill",
+      "homepage": null,
+      "stars": 548,
+      "forks": 45,
+      "language": null,
+      "topics": [],
+      "created_at": "2026-12-30T01:21:27Z",
+      "updated_at": "2026-12-31T11:56:48Z",
+      "pushed_at": "2026-12-31T11:12:59Z"
+    },
+    {
       "id": 1446545253,
       "name": "Exodus-Fake-Balance",
       "full_name": "Danuse84/Exodus-Fake-Balance",
@@ -2074,6 +2089,30 @@
       "created_at": "2026-10-21T14:44:06Z",
       "updated_at": "2026-10-27T15:15:59Z",
       "pushed_at": "2026-10-21T14:49:16Z"
+    },
+    {
+      "id": 1516759185,
+      "name": "bleed",
+      "full_name": "anomalyco/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "html_url": "https://github.com/anomalyco/bleed",
+      "homepage": "https://bleed.build",
+      "stars": 504,
+      "forks": 35,
+      "language": null,
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "created_at": "2026-12-29T14:47:44Z",
+      "updated_at": "2026-12-31T11:59:57Z",
+      "pushed_at": "2026-12-31T10:59:42Z"
     },
     {
       "id": 1425063138,
@@ -4701,6 +4740,37 @@
       "pushed_at": "2026-12-28T12:09:24Z"
     },
     {
+      "id": 1514255185,
+      "name": "assemblium",
+      "full_name": "abedelez/assemblium",
+      "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
+      "html_url": "https://github.com/abedelez/assemblium",
+      "homepage": null,
+      "stars": 462,
+      "forks": 25,
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "browser-engine",
+        "headless-browser",
+        "http3",
+        "jit-compiler",
+        "mcp",
+        "nasm",
+        "playwright",
+        "post-quantum",
+        "quic",
+        "web-browser",
+        "webassembly",
+        "webgpu",
+        "x86-64",
+        "zero-dependencies"
+      ],
+      "created_at": "2026-12-27T20:51:02Z",
+      "updated_at": "2026-12-31T08:49:05Z",
+      "pushed_at": "2026-12-28T23:09:00Z"
+    },
+    {
       "id": 1423410732,
       "name": "a7c2-fl23-research",
       "full_name": "QAQLeonard/a7c2-fl23-research",
@@ -5096,37 +5166,6 @@
       "created_at": "2026-10-28T04:29:29Z",
       "updated_at": "2026-10-28T22:16:48Z",
       "pushed_at": "2026-10-28T11:35:35Z"
-    },
-    {
-      "id": 1514255185,
-      "name": "assemblium",
-      "full_name": "abedelez/assemblium",
-      "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
-      "html_url": "https://github.com/abedelez/assemblium",
-      "homepage": null,
-      "stars": 456,
-      "forks": 25,
-      "language": "Assembly",
-      "topics": [
-        "assembly",
-        "browser-engine",
-        "headless-browser",
-        "http3",
-        "jit-compiler",
-        "mcp",
-        "nasm",
-        "playwright",
-        "post-quantum",
-        "quic",
-        "web-browser",
-        "webassembly",
-        "webgpu",
-        "x86-64",
-        "zero-dependencies"
-      ],
-      "created_at": "2026-12-27T20:51:02Z",
-      "updated_at": "2026-12-31T01:56:14Z",
-      "pushed_at": "2026-12-28T23:09:00Z"
     },
     {
       "id": 1482823965,
@@ -6310,30 +6349,6 @@
       "pushed_at": "2026-11-02T14:10:19Z"
     },
     {
-      "id": 1516759185,
-      "name": "bleed",
-      "full_name": "anomalyco/bleed",
-      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "html_url": "https://github.com/anomalyco/bleed",
-      "homepage": "https://bleed.build",
-      "stars": 436,
-      "forks": 31,
-      "language": null,
-      "topics": [
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor",
-        "webassembly",
-        "webgpu"
-      ],
-      "created_at": "2026-12-29T14:47:44Z",
-      "updated_at": "2026-12-31T01:56:12Z",
-      "pushed_at": "2026-12-31T02:12:45Z"
-    },
-    {
       "id": 1424201691,
       "name": "nanoui",
       "full_name": "justrach/nanoui",
@@ -6935,6 +6950,21 @@
       "created_at": "2026-11-21T16:19:50Z",
       "updated_at": "2026-11-23T06:27:03Z",
       "pushed_at": "2026-11-21T16:24:25Z"
+    },
+    {
+      "id": 1512156765,
+      "name": "blood-web",
+      "full_name": "anomalyco/blood-web",
+      "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
+      "html_url": "https://github.com/anomalyco/blood-web",
+      "homepage": null,
+      "stars": 417,
+      "forks": 29,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-26T05:38:53Z",
+      "updated_at": "2026-12-31T11:55:55Z",
+      "pushed_at": "2026-12-31T09:02:39Z"
     },
     {
       "id": 1466762026,
@@ -7777,21 +7807,6 @@
       "created_at": "2026-12-22T22:46:41Z",
       "updated_at": "2026-12-26T23:19:46Z",
       "pushed_at": "2026-12-24T14:15:14Z"
-    },
-    {
-      "id": 1517420558,
-      "name": "game-mechanics-skill",
-      "full_name": "luisMDev/game-mechanics-skill",
-      "description": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
-      "html_url": "https://github.com/luisMDev/game-mechanics-skill",
-      "homepage": null,
-      "stars": 406,
-      "forks": 32,
-      "language": null,
-      "topics": [],
-      "created_at": "2026-12-30T01:21:27Z",
-      "updated_at": "2026-12-31T02:18:25Z",
-      "pushed_at": "2026-12-30T15:55:22Z"
     },
     {
       "id": 1466691807,
@@ -12102,21 +12117,6 @@
       "pushed_at": "2026-12-17T16:45:10Z"
     },
     {
-      "id": 1512156765,
-      "name": "blood-web",
-      "full_name": "anomalyco/blood-web",
-      "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
-      "html_url": "https://github.com/anomalyco/blood-web",
-      "homepage": null,
-      "stars": 381,
-      "forks": 26,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-26T05:38:53Z",
-      "updated_at": "2026-12-31T02:13:19Z",
-      "pushed_at": "2026-12-31T02:05:39Z"
-    },
-    {
       "id": 1498439328,
       "name": "movavi-video-editor-2025-business",
       "full_name": "sigittech/movavi-video-editor-2025-business",
@@ -13115,6 +13115,21 @@
       "pushed_at": "2026-12-19T07:46:39Z"
     },
     {
+      "id": 1510897224,
+      "name": "fil",
+      "full_name": "MengTo/fil",
+      "description": "A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys. https://fil.design",
+      "html_url": "https://github.com/MengTo/fil",
+      "homepage": null,
+      "stars": 372,
+      "forks": 53,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-25T03:34:11Z",
+      "updated_at": "2026-12-31T11:50:34Z",
+      "pushed_at": "2026-12-29T17:45:55Z"
+    },
+    {
       "id": 1458099058,
       "name": "ai--manus2.0",
       "full_name": "trackersnailgrip/ai--manus2.0",
@@ -13259,6 +13274,21 @@
       "created_at": "2026-11-27T15:22:34Z",
       "updated_at": "2026-11-27T22:33:21Z",
       "pushed_at": "2026-11-27T15:23:08Z"
+    },
+    {
+      "id": 1515092059,
+      "name": "GunRun",
+      "full_name": "deaconblue5/GunRun",
+      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+      "html_url": "https://github.com/deaconblue5/GunRun",
+      "homepage": null,
+      "stars": 370,
+      "forks": 20,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-28T12:21:36Z",
+      "updated_at": "2026-12-31T10:53:02Z",
+      "pushed_at": "2026-12-31T09:22:24Z"
     },
     {
       "id": 1458099063,
@@ -13744,12 +13774,12 @@
       "description": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
       "html_url": "https://github.com/RysanaOS/FTLC",
       "homepage": null,
-      "stars": 356,
+      "stars": 357,
       "forks": 0,
       "language": "JavaScript",
       "topics": [],
       "created_at": "2026-12-26T12:26:00Z",
-      "updated_at": "2026-12-30T10:40:31Z",
+      "updated_at": "2026-12-31T04:13:07Z",
       "pushed_at": "2026-12-26T12:28:14Z"
     },
     {
@@ -14822,21 +14852,6 @@
       "pushed_at": "2026-12-24T14:15:19Z"
     },
     {
-      "id": 1515092059,
-      "name": "GunRun",
-      "full_name": "deaconblue5/GunRun",
-      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
-      "html_url": "https://github.com/deaconblue5/GunRun",
-      "homepage": null,
-      "stars": 345,
-      "forks": 17,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-28T12:21:36Z",
-      "updated_at": "2026-12-31T01:57:16Z",
-      "pushed_at": "2026-12-30T07:36:21Z"
-    },
-    {
       "id": 1452733335,
       "name": "awesome-fable-5.2",
       "full_name": "fengyiqicoder/awesome-fable-5.2",
@@ -15393,28 +15408,13 @@
       "description": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
       "html_url": "https://github.com/AlbionDevTeam/albion-security-disclosure",
       "homepage": null,
-      "stars": 338,
+      "stars": 337,
       "forks": 238,
       "language": null,
       "topics": [],
       "created_at": "2026-12-28T00:05:46Z",
-      "updated_at": "2026-12-28T09:01:23Z",
+      "updated_at": "2026-12-31T08:24:13Z",
       "pushed_at": "2026-12-28T00:13:02Z"
-    },
-    {
-      "id": 1510897224,
-      "name": "fil",
-      "full_name": "MengTo/fil",
-      "description": "A canvas for making images, video, 3D, code and audio with AI models, on your own computer, with your own API keys. https://fil.design",
-      "html_url": "https://github.com/MengTo/fil",
-      "homepage": null,
-      "stars": 338,
-      "forks": 49,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-25T03:34:11Z",
-      "updated_at": "2026-12-31T01:49:38Z",
-      "pushed_at": "2026-12-29T17:45:55Z"
     },
     {
       "id": 1466777430,
@@ -19330,6 +19330,37 @@
       "pushed_at": "2026-11-10T16:09:00Z"
     },
     {
+      "id": 1511337391,
+      "name": "llama.blood",
+      "full_name": "Heman10x-NGU/llama.blood",
+      "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+      "html_url": "https://github.com/Heman10x-NGU/llama.blood",
+      "homepage": "https://heman10x-ngu.github.io/llama.blood/",
+      "stars": 302,
+      "forks": 36,
+      "language": "Python",
+      "topics": [
+        "anthropic",
+        "apple-silicon",
+        "blood-lang",
+        "claude-code",
+        "cuda",
+        "gguf",
+        "h100",
+        "inference",
+        "kv-cache",
+        "llama-cpp",
+        "llm",
+        "local-llm",
+        "metal",
+        "nvidia",
+        "openai"
+      ],
+      "created_at": "2026-12-25T12:11:51Z",
+      "updated_at": "2026-12-31T08:56:37Z",
+      "pushed_at": "2026-12-30T21:52:52Z"
+    },
+    {
       "id": 1502932759,
       "name": "html-canvas",
       "full_name": "tt-a1i/html-canvas",
@@ -20632,37 +20663,6 @@
       "created_at": "2026-11-05T05:25:24Z",
       "updated_at": "2026-11-11T20:45:58Z",
       "pushed_at": "2026-11-11T02:44:00Z"
-    },
-    {
-      "id": 1511337391,
-      "name": "llama.blood",
-      "full_name": "Heman10x-NGU/llama.blood",
-      "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
-      "html_url": "https://github.com/Heman10x-NGU/llama.blood",
-      "homepage": "https://heman10x-ngu.github.io/llama.blood/",
-      "stars": 296,
-      "forks": 36,
-      "language": "Python",
-      "topics": [
-        "anthropic",
-        "apple-silicon",
-        "blood-lang",
-        "claude-code",
-        "cuda",
-        "gguf",
-        "h100",
-        "inference",
-        "kv-cache",
-        "llama-cpp",
-        "llm",
-        "local-llm",
-        "metal",
-        "nvidia",
-        "openai"
-      ],
-      "created_at": "2026-12-25T12:11:51Z",
-      "updated_at": "2026-12-31T01:58:12Z",
-      "pushed_at": "2026-12-30T21:52:52Z"
     },
     {
       "id": 1470063440,
@@ -22760,6 +22760,21 @@
       "pushed_at": "2026-12-29T22:41:08Z"
     },
     {
+      "id": 1512539133,
+      "name": "claude-2D-animation",
+      "full_name": "sanskarprajapati/claude-2D-animation",
+      "description": "Make short 2D animated clips with Claude in two styles: /storytime (funny, talking) and /nightfall (dark, cinematic, no words). Works with any image tool.",
+      "html_url": "https://github.com/sanskarprajapati/claude-2D-animation",
+      "homepage": null,
+      "stars": 280,
+      "forks": 33,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-26T12:57:43Z",
+      "updated_at": "2026-12-31T11:48:19Z",
+      "pushed_at": "2026-12-30T16:42:43Z"
+    },
+    {
       "id": 1375594818,
       "name": "desktop-habitats",
       "full_name": "chaseleantj/desktop-habitats",
@@ -22925,6 +22940,41 @@
       "pushed_at": "2026-12-29T19:51:44Z"
     },
     {
+      "id": 1516139447,
+      "name": "hardwire",
+      "full_name": "Keven-Crick/hardwire",
+      "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+      "html_url": "https://github.com/Keven-Crick/hardwire",
+      "homepage": "https://kevencrick.com/p/hardwire/",
+      "stars": 277,
+      "forks": 24,
+      "language": "JavaScript",
+      "topics": [
+        "agent-client-protocol",
+        "ai-agent",
+        "arduino",
+        "breadboard",
+        "electronics",
+        "embedded",
+        "emulator",
+        "esp32",
+        "firmware",
+        "inventory",
+        "maker",
+        "mcp",
+        "microcontroller",
+        "platformio",
+        "raspberry-pi-pico",
+        "rp2040",
+        "serial-monitor",
+        "simulator",
+        "stm32"
+      ],
+      "created_at": "2026-12-29T05:40:04Z",
+      "updated_at": "2026-12-31T11:36:16Z",
+      "pushed_at": "2026-12-31T11:58:32Z"
+    },
+    {
       "id": 1467130518,
       "name": "pump-fun-volume-bump-bot-pro",
       "full_name": "kylebrowncodef1/pump-fun-volume-bump-bot-pro",
@@ -23039,6 +23089,21 @@
       "created_at": "2026-12-20T20:59:37Z",
       "updated_at": "2026-12-25T18:48:28Z",
       "pushed_at": "2026-12-25T19:48:42Z"
+    },
+    {
+      "id": 1514898541,
+      "name": "K3XPC",
+      "full_name": "dodoflump/K3XPC",
+      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+      "html_url": "https://github.com/dodoflump/K3XPC",
+      "homepage": null,
+      "stars": 274,
+      "forks": 9,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-28T09:25:28Z",
+      "updated_at": "2026-12-31T11:14:56Z",
+      "pushed_at": "2026-12-31T00:41:49Z"
     },
     {
       "id": 1448033453,
@@ -23342,6 +23407,21 @@
       "pushed_at": "2026-12-17T16:45:50Z"
     },
     {
+      "id": 1511258492,
+      "name": "gamedev",
+      "full_name": "Serion89/gamedev",
+      "description": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
+      "html_url": "https://github.com/Serion89/gamedev",
+      "homepage": null,
+      "stars": 264,
+      "forks": 19,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-25T10:42:43Z",
+      "updated_at": "2026-12-31T11:42:04Z",
+      "pushed_at": "2026-12-26T11:52:54Z"
+    },
+    {
       "id": 1456744150,
       "name": "fieldkit-awesome-osint-list",
       "full_name": "memoryswordsmanlaud/fieldkit-awesome-osint-list",
@@ -23518,34 +23598,19 @@
       "pushed_at": "2026-11-30T02:07:45Z"
     },
     {
-      "id": 1511258492,
-      "name": "gamedev",
-      "full_name": "Serion89/gamedev",
-      "description": "Claude Code skill that improves how a game looks, moves, sounds and runs. Tested in Godot and Unity.",
-      "html_url": "https://github.com/Serion89/gamedev",
+      "id": 1517398149,
+      "name": "smear",
+      "full_name": "alecharmon/smear",
+      "description": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
+      "html_url": "https://github.com/alecharmon/smear",
       "homepage": null,
       "stars": 260,
-      "forks": 19,
+      "forks": 10,
       "language": "Python",
       "topics": [],
-      "created_at": "2026-12-25T10:42:43Z",
-      "updated_at": "2026-12-31T00:27:15Z",
-      "pushed_at": "2026-12-26T11:52:54Z"
-    },
-    {
-      "id": 1514898541,
-      "name": "K3XPC",
-      "full_name": "dodoflump/K3XPC",
-      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
-      "html_url": "https://github.com/dodoflump/K3XPC",
-      "homepage": null,
-      "stars": 260,
-      "forks": 7,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-28T09:25:28Z",
-      "updated_at": "2026-12-31T01:54:56Z",
-      "pushed_at": "2026-12-31T00:41:49Z"
+      "created_at": "2026-12-30T00:53:30Z",
+      "updated_at": "2026-12-31T11:57:28Z",
+      "pushed_at": "2026-12-30T20:25:10Z"
     },
     {
       "id": 1485695793,
@@ -23582,21 +23647,6 @@
       "created_at": "2026-12-06T11:32:02Z",
       "updated_at": "2026-12-12T08:26:22Z",
       "pushed_at": "2026-12-06T14:11:19Z"
-    },
-    {
-      "id": 1512539133,
-      "name": "claude-2D-animation",
-      "full_name": "sanskarprajapati/claude-2D-animation",
-      "description": "Make short 2D animated clips with Claude in two styles: /storytime (funny, talking) and /nightfall (dark, cinematic, no words). Works with any image tool.",
-      "html_url": "https://github.com/sanskarprajapati/claude-2D-animation",
-      "homepage": null,
-      "stars": 259,
-      "forks": 29,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-26T12:57:43Z",
-      "updated_at": "2026-12-31T02:11:28Z",
-      "pushed_at": "2026-12-30T16:42:43Z"
     },
     {
       "id": 1481509577,
@@ -23680,41 +23730,6 @@
       "pushed_at": "2026-11-30T03:29:40Z"
     },
     {
-      "id": 1516139447,
-      "name": "hardwire",
-      "full_name": "Keven-Crick/hardwire",
-      "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
-      "html_url": "https://github.com/Keven-Crick/hardwire",
-      "homepage": "https://kevencrick.com/p/hardwire/",
-      "stars": 255,
-      "forks": 21,
-      "language": "JavaScript",
-      "topics": [
-        "agent-client-protocol",
-        "ai-agent",
-        "arduino",
-        "breadboard",
-        "electronics",
-        "embedded",
-        "emulator",
-        "esp32",
-        "firmware",
-        "inventory",
-        "maker",
-        "mcp",
-        "microcontroller",
-        "platformio",
-        "raspberry-pi-pico",
-        "rp2040",
-        "serial-monitor",
-        "simulator",
-        "stm32"
-      ],
-      "created_at": "2026-12-29T05:40:04Z",
-      "updated_at": "2026-12-31T02:00:12Z",
-      "pushed_at": "2026-12-30T20:53:21Z"
-    },
-    {
       "id": 1477318942,
       "name": "dify-ai-webui",
       "full_name": "saddle-jetty/dify-ai-webui",
@@ -23743,6 +23758,28 @@
       "pushed_at": "2026-11-30T03:33:45Z"
     },
     {
+      "id": 1511837487,
+      "name": "patina-toolset",
+      "full_name": "Kim2091/patina-toolset",
+      "description": "Makes game textures and detailed meshes from short text recipes: PBR maps, RTX Remix mods, Substance files and glTF",
+      "html_url": "https://github.com/Kim2091/patina-toolset",
+      "homepage": "https://kim2091.github.io/patina-toolset/",
+      "stars": 254,
+      "forks": 23,
+      "language": "Python",
+      "topics": [
+        "modding",
+        "pbr",
+        "procedural-generation",
+        "rtx-remix",
+        "textures",
+        "wgpu"
+      ],
+      "created_at": "2026-12-25T21:39:43Z",
+      "updated_at": "2026-12-31T06:54:47Z",
+      "pushed_at": "2026-12-31T02:25:30Z"
+    },
+    {
       "id": 1477334743,
       "name": "searge-sdxl-evolved-v4-3-2-webui",
       "full_name": "ratelimit482/searge-sdxl-evolved-v4-3-2-webui",
@@ -23769,6 +23806,21 @@
       "created_at": "2026-11-30T03:54:31Z",
       "updated_at": "2026-11-30T05:31:20Z",
       "pushed_at": "2026-11-30T03:54:53Z"
+    },
+    {
+      "id": 1518292789,
+      "name": "social-farm",
+      "full_name": "gabrielbuzziv/social-farm",
+      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "html_url": "https://github.com/gabrielbuzziv/social-farm",
+      "homepage": null,
+      "stars": 253,
+      "forks": 62,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2026-12-30T15:40:12Z",
+      "updated_at": "2026-12-31T11:58:06Z",
+      "pushed_at": "2026-12-30T21:10:05Z"
     },
     {
       "id": 1423660177,
@@ -24122,28 +24174,6 @@
       "created_at": "2026-11-23T15:34:32Z",
       "updated_at": "2026-11-23T19:54:16Z",
       "pushed_at": "2026-11-23T19:20:47Z"
-    },
-    {
-      "id": 1511837487,
-      "name": "patina-toolset",
-      "full_name": "Kim2091/patina-toolset",
-      "description": "Makes game textures and detailed meshes from short text recipes: PBR maps, RTX Remix mods, Substance files and glTF",
-      "html_url": "https://github.com/Kim2091/patina-toolset",
-      "homepage": "https://kim2091.github.io/patina-toolset/",
-      "stars": 250,
-      "forks": 23,
-      "language": "Python",
-      "topics": [
-        "modding",
-        "pbr",
-        "procedural-generation",
-        "rtx-remix",
-        "textures",
-        "wgpu"
-      ],
-      "created_at": "2026-12-25T21:39:43Z",
-      "updated_at": "2026-12-31T01:10:30Z",
-      "pushed_at": "2026-12-31T02:10:56Z"
     },
     {
       "id": 1477337745,
@@ -25087,6 +25117,21 @@
       "pushed_at": "2026-11-30T02:33:48Z"
     },
     {
+      "id": 1511492560,
+      "name": "free-heygen-avatar",
+      "full_name": "sanskarprajapati/free-heygen-avatar",
+      "description": "Train a talking-head avatar on your own video and render voiceovers locally. Hand SKILL.md to your AI agent. Not affiliated with HeyGen.",
+      "html_url": "https://github.com/sanskarprajapati/free-heygen-avatar",
+      "homepage": null,
+      "stars": 233,
+      "forks": 34,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-25T14:56:35Z",
+      "updated_at": "2026-12-31T08:42:47Z",
+      "pushed_at": "2026-12-25T14:56:40Z"
+    },
+    {
       "id": 1445373522,
       "name": "cellebrite-ufed",
       "full_name": "spybarongrid/cellebrite-ufed",
@@ -25261,21 +25306,6 @@
       "created_at": "2026-12-03T16:49:49Z",
       "updated_at": "2026-12-09T10:20:42Z",
       "pushed_at": "2026-12-06T01:08:32Z"
-    },
-    {
-      "id": 1511492560,
-      "name": "free-heygen-avatar",
-      "full_name": "sanskarprajapati/free-heygen-avatar",
-      "description": "Train a talking-head avatar on your own video and render voiceovers locally. Hand SKILL.md to your AI agent. Not affiliated with HeyGen.",
-      "html_url": "https://github.com/sanskarprajapati/free-heygen-avatar",
-      "homepage": null,
-      "stars": 231,
-      "forks": 32,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-25T14:56:35Z",
-      "updated_at": "2026-12-31T01:54:00Z",
-      "pushed_at": "2026-12-25T14:56:40Z"
     },
     {
       "id": 1445372499,
@@ -26971,6 +27001,29 @@
       "pushed_at": "2026-11-06T17:23:56Z"
     },
     {
+      "id": 1511326423,
+      "name": "pixelart-studio-engine",
+      "full_name": "LegoFighter/pixelart-studio-engine",
+      "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+      "html_url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "homepage": "https://pixelart.studio",
+      "stars": 220,
+      "forks": 25,
+      "language": "Rust",
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "lua",
+        "mcp",
+        "pixel-art",
+        "rust",
+        "wasm"
+      ],
+      "created_at": "2026-12-25T11:59:33Z",
+      "updated_at": "2026-12-31T09:15:40Z",
+      "pushed_at": "2026-12-30T12:04:13Z"
+    },
+    {
       "id": 1487775607,
       "name": "synthetic-test-documents-api-python",
       "full_name": "veristack-ai/synthetic-test-documents-api-python",
@@ -27188,29 +27241,6 @@
       "created_at": "2026-12-09T07:58:43Z",
       "updated_at": "2026-12-15T04:16:04Z",
       "pushed_at": "2026-12-14T14:13:36Z"
-    },
-    {
-      "id": 1511326423,
-      "name": "pixelart-studio-engine",
-      "full_name": "LegoFighter/pixelart-studio-engine",
-      "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
-      "html_url": "https://github.com/LegoFighter/pixelart-studio-engine",
-      "homepage": "https://pixelart.studio",
-      "stars": 219,
-      "forks": 25,
-      "language": "Rust",
-      "topics": [
-        "game-engine",
-        "gamedev",
-        "lua",
-        "mcp",
-        "pixel-art",
-        "rust",
-        "wasm"
-      ],
-      "created_at": "2026-12-25T11:59:33Z",
-      "updated_at": "2026-12-31T01:27:44Z",
-      "pushed_at": "2026-12-30T12:04:13Z"
     },
     {
       "id": 1475037307,
@@ -28588,21 +28618,6 @@
       "created_at": "2026-12-17T03:58:19Z",
       "updated_at": "2026-12-21T20:42:17Z",
       "pushed_at": "2026-12-22T03:45:42Z"
-    },
-    {
-      "id": 1517398149,
-      "name": "smear",
-      "full_name": "alecharmon/smear",
-      "description": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
-      "html_url": "https://github.com/alecharmon/smear",
-      "homepage": null,
-      "stars": 211,
-      "forks": 6,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-30T00:53:30Z",
-      "updated_at": "2026-12-31T01:59:03Z",
-      "pushed_at": "2026-12-30T20:25:10Z"
     },
     {
       "id": 1423658114,
@@ -32133,6 +32148,27 @@
       "pushed_at": "2026-12-07T17:19:48Z"
     },
     {
+      "id": 1510839552,
+      "name": "sanderling",
+      "full_name": "sanderlingbrowser/sanderling",
+      "description": "A quick little browser, 100% Rust, with its own JavaScript engine and WebGL. Blocks ads and runs Chromium extensions. Early preview for Windows, macOS and Linux.",
+      "html_url": "https://github.com/sanderlingbrowser/sanderling",
+      "homepage": "https://sanderlingbrowser.com",
+      "stars": 194,
+      "forks": 5,
+      "language": "Rust",
+      "topics": [
+        "browser",
+        "rust",
+        "sanderling",
+        "servo",
+        "web"
+      ],
+      "created_at": "2026-12-25T02:13:09Z",
+      "updated_at": "2026-12-31T11:35:06Z",
+      "pushed_at": "2026-12-31T11:47:40Z"
+    },
+    {
       "id": 1458072997,
       "name": "GoW-Ascension-Recomp",
       "full_name": "bc160201983/GoW-Ascension-Recomp",
@@ -34771,21 +34807,6 @@
       "pushed_at": "2026-12-21T00:34:35Z"
     },
     {
-      "id": 1518292789,
-      "name": "social-farm",
-      "full_name": "gabrielbuzziv/social-farm",
-      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
-      "html_url": "https://github.com/gabrielbuzziv/social-farm",
-      "homepage": null,
-      "stars": 184,
-      "forks": 51,
-      "language": "TypeScript",
-      "topics": [],
-      "created_at": "2026-12-30T15:40:12Z",
-      "updated_at": "2026-12-31T02:10:08Z",
-      "pushed_at": "2026-12-30T21:10:05Z"
-    },
-    {
       "id": 1387387974,
       "name": "SeeCut",
       "full_name": "YeJe-cpu/SeeCut",
@@ -34892,27 +34913,6 @@
       "created_at": "2026-12-14T00:11:42Z",
       "updated_at": "2026-12-17T05:07:37Z",
       "pushed_at": "2026-12-14T00:12:32Z"
-    },
-    {
-      "id": 1510839552,
-      "name": "sanderling",
-      "full_name": "sanderlingbrowser/sanderling",
-      "description": "A quick little browser, built in Rust, with its own JavaScript engine and WebGL. Blocks ads and runs Chromium extensions. Early preview for Windows, macOS and Linux.",
-      "html_url": "https://github.com/sanderlingbrowser/sanderling",
-      "homepage": "https://sanderlingbrowser.com",
-      "stars": 181,
-      "forks": 4,
-      "language": "Rust",
-      "topics": [
-        "browser",
-        "rust",
-        "sanderling",
-        "servo",
-        "web"
-      ],
-      "created_at": "2026-12-25T02:13:09Z",
-      "updated_at": "2026-12-31T02:11:48Z",
-      "pushed_at": "2026-12-31T02:12:06Z"
     },
     {
       "id": 1415164610,
@@ -35651,6 +35651,21 @@
       "pushed_at": "2026-11-25T00:41:40Z"
     },
     {
+      "id": 1511774686,
+      "name": "librefilenow",
+      "full_name": "loganknox/librefilenow",
+      "description": "Paste a link and keep the file. Video, audio, images and torrents, plus 156 tools. Free and open source.",
+      "html_url": "https://github.com/loganknox/librefilenow",
+      "homepage": null,
+      "stars": 176,
+      "forks": 14,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-12-25T20:16:17Z",
+      "updated_at": "2026-12-31T11:33:48Z",
+      "pushed_at": "2026-12-29T12:40:23Z"
+    },
+    {
       "id": 1474634766,
       "name": "hyperliquid-perp-market-maker-bot-jalelin",
       "full_name": "Duowriters/hyperliquid-perp-market-maker-bot-jalelin",
@@ -36068,6 +36083,29 @@
       "created_at": "2026-12-13T02:02:59Z",
       "updated_at": "2026-12-17T04:55:10Z",
       "pushed_at": "2026-12-13T02:09:55Z"
+    },
+    {
+      "id": 1512646323,
+      "name": "BenchAuditor",
+      "full_name": "Benchmarks-Last-Exam/BenchAuditor",
+      "description": "Benchmarks test AI. BenchAuditor tests the benchmarks.",
+      "html_url": "https://github.com/Benchmarks-Last-Exam/BenchAuditor",
+      "homepage": "https://benchmarks-last-exam.com/",
+      "stars": 174,
+      "forks": 6,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-evaluation",
+        "benchmarks",
+        "llm-evaluation",
+        "python",
+        "reproducibility"
+      ],
+      "created_at": "2026-12-26T14:39:58Z",
+      "updated_at": "2026-12-31T10:08:18Z",
+      "pushed_at": "2026-12-30T10:03:48Z"
     },
     {
       "id": 1473607997,
@@ -36776,21 +36814,6 @@
       "pushed_at": "2026-12-13T18:57:11Z"
     },
     {
-      "id": 1511774686,
-      "name": "librefilenow",
-      "full_name": "loganknox/librefilenow",
-      "description": "Paste a link and keep the file. Video, audio, images and torrents, plus 156 tools. Free and open source.",
-      "html_url": "https://github.com/loganknox/librefilenow",
-      "homepage": null,
-      "stars": 167,
-      "forks": 14,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-12-25T20:16:17Z",
-      "updated_at": "2026-12-31T01:09:06Z",
-      "pushed_at": "2026-12-29T12:40:23Z"
-    },
-    {
       "id": 1440797906,
       "name": "chanh-dien-online",
       "full_name": "kentjuno/chanh-dien-online",
@@ -37302,6 +37325,32 @@
       "created_at": "2026-12-20T21:00:09Z",
       "updated_at": "2026-12-25T18:59:16Z",
       "pushed_at": "2026-12-25T19:49:46Z"
+    },
+    {
+      "id": 1516714118,
+      "name": "Atelier-Canvas",
+      "full_name": "zhengxinlan1995-code/Atelier-Canvas",
+      "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+      "html_url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+      "homepage": null,
+      "stars": 164,
+      "forks": 58,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "canvas",
+        "creative-tools",
+        "image-generation",
+        "infinite-canvas",
+        "mcp",
+        "react",
+        "tauri",
+        "typescript",
+        "video-generation"
+      ],
+      "created_at": "2026-12-29T14:13:39Z",
+      "updated_at": "2026-12-31T11:49:33Z",
+      "pushed_at": "2026-12-30T14:48:51Z"
     },
     {
       "id": 1473749252,
@@ -38580,29 +38629,6 @@
       "pushed_at": "2026-12-04T01:04:27Z"
     },
     {
-      "id": 1512646323,
-      "name": "BenchAuditor",
-      "full_name": "Benchmarks-Last-Exam/BenchAuditor",
-      "description": "Benchmarks test AI. BenchAuditor tests the benchmarks.",
-      "html_url": "https://github.com/Benchmarks-Last-Exam/BenchAuditor",
-      "homepage": "https://benchmarks-last-exam.com/",
-      "stars": 159,
-      "forks": 4,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-evaluation",
-        "benchmarks",
-        "llm-evaluation",
-        "python",
-        "reproducibility"
-      ],
-      "created_at": "2026-12-26T14:39:58Z",
-      "updated_at": "2026-12-30T04:20:20Z",
-      "pushed_at": "2026-12-28T04:51:59Z"
-    },
-    {
       "id": 1482705730,
       "name": "clipvault-video-downloader",
       "full_name": "quakeraikagearm/clipvault-video-downloader",
@@ -38816,6 +38842,21 @@
       "created_at": "2026-10-14T18:34:11Z",
       "updated_at": "2026-10-20T21:17:18Z",
       "pushed_at": "2026-10-20T21:15:59Z"
+    },
+    {
+      "id": 1514008874,
+      "name": "procedural-webgpu-vegitation",
+      "full_name": "diffusionstudio/procedural-webgpu-vegitation",
+      "description": "",
+      "html_url": "https://github.com/diffusionstudio/procedural-webgpu-vegitation",
+      "homepage": "https://ravine.diffusion-0070.chatgpt.site",
+      "stars": 157,
+      "forks": 12,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-12-27T16:44:47Z",
+      "updated_at": "2026-12-31T09:22:14Z",
+      "pushed_at": "2026-12-27T17:53:02Z"
     },
     {
       "id": 1382304020,
@@ -39042,21 +39083,6 @@
       "created_at": "2026-12-07T13:06:46Z",
       "updated_at": "2026-12-13T12:27:54Z",
       "pushed_at": "2026-12-07T14:12:21Z"
-    },
-    {
-      "id": 1514008874,
-      "name": "procedural-webgpu-vegitation",
-      "full_name": "diffusionstudio/procedural-webgpu-vegitation",
-      "description": "",
-      "html_url": "https://github.com/diffusionstudio/procedural-webgpu-vegitation",
-      "homepage": "https://ravine.diffusion-0070.chatgpt.site",
-      "stars": 155,
-      "forks": 11,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-12-27T16:44:47Z",
-      "updated_at": "2026-12-30T12:05:04Z",
-      "pushed_at": "2026-12-27T17:53:02Z"
     },
     {
       "id": 1513177469,
@@ -43126,32 +43152,6 @@
       "created_at": "2026-12-18T18:47:07Z",
       "updated_at": "2026-12-24T03:14:04Z",
       "pushed_at": "2026-12-24T02:06:26Z"
-    },
-    {
-      "id": 1516714118,
-      "name": "Atelier-Canvas",
-      "full_name": "zhengxinlan1995-code/Atelier-Canvas",
-      "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
-      "html_url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
-      "homepage": null,
-      "stars": 137,
-      "forks": 45,
-      "language": "TypeScript",
-      "topics": [
-        "ai",
-        "canvas",
-        "creative-tools",
-        "image-generation",
-        "infinite-canvas",
-        "mcp",
-        "react",
-        "tauri",
-        "typescript",
-        "video-generation"
-      ],
-      "created_at": "2026-12-29T14:13:39Z",
-      "updated_at": "2026-12-30T13:04:38Z",
-      "pushed_at": "2026-12-30T04:32:47Z"
     },
     {
       "id": 1502433766,
@@ -54991,6 +54991,31 @@
       "pushed_at": "2026-12-29T17:18:27Z"
     },
     {
+      "id": 1511916917,
+      "name": "picolinux",
+      "full_name": "andrei-staicu/picolinux",
+      "description": "Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card",
+      "html_url": "https://github.com/andrei-staicu/picolinux",
+      "homepage": "https://andrei-staicu.github.io/picolinux/",
+      "stars": 84,
+      "forks": 8,
+      "language": "C",
+      "topics": [
+        "cortex-m33",
+        "embedded-linux",
+        "linux",
+        "microcontroller",
+        "nommu",
+        "operating-system",
+        "pico2",
+        "raspberry-pi-pico",
+        "rp2350"
+      ],
+      "created_at": "2026-12-25T23:36:52Z",
+      "updated_at": "2026-12-31T11:29:11Z",
+      "pushed_at": "2026-12-31T11:53:56Z"
+    },
+    {
       "id": 1434014736,
       "name": "bdo-wardrobe-rpocket-team",
       "full_name": "LeafOrder39005/bdo-wardrobe-rpocket-team",
@@ -56340,6 +56365,21 @@
       "pushed_at": "2026-11-06T10:29:00Z"
     },
     {
+      "id": 1516299269,
+      "name": "ps3-store",
+      "full_name": "DoctorXGR/ps3-store",
+      "description": "ActionSTORE PS3: PS3 PSN store for PS5 (PPSA99424) — one card per game with all regional versions inside, downloads packages + RAP licences into PS5SX3, self-updates from GitHub releases",
+      "html_url": "https://github.com/DoctorXGR/ps3-store",
+      "homepage": null,
+      "stars": 76,
+      "forks": 1,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-12-29T08:14:01Z",
+      "updated_at": "2026-12-31T11:16:07Z",
+      "pushed_at": "2026-12-31T05:40:55Z"
+    },
+    {
       "id": 1410576760,
       "name": "GenIA",
       "full_name": "facebookresearch/GenIA",
@@ -56762,21 +56802,6 @@
       "created_at": "2026-10-23T04:54:55Z",
       "updated_at": "2026-10-29T15:28:18Z",
       "pushed_at": "2026-10-29T04:31:09Z"
-    },
-    {
-      "id": 1516299269,
-      "name": "ps3-store",
-      "full_name": "DoctorXGR/ps3-store",
-      "description": "ActionSTORE PS3: PS3 PSN store for PS5 (PPSA99424) — one card per game with all regional versions inside, downloads packages + RAP licences into PS5SX3, self-updates from GitHub releases",
-      "html_url": "https://github.com/DoctorXGR/ps3-store",
-      "homepage": null,
-      "stars": 72,
-      "forks": 1,
-      "language": "C",
-      "topics": [],
-      "created_at": "2026-12-29T08:14:01Z",
-      "updated_at": "2026-12-31T00:47:55Z",
-      "pushed_at": "2026-12-30T18:18:23Z"
     },
     {
       "id": 1375750028,
@@ -57900,7 +57925,7 @@
       "description": "Bitcoin Wallet Generator Free 2026 — Offline Seed Phrase & Private Key Tool — Free Bitcoin wallet generator for Windows 10/11 that creates fresh private keys, seed phrases and paper wallet backups completely offline. Page updated 31 December 2026.",
       "html_url": "https://github.com/meteorantreduce/bitcoin-wallet-generator",
       "homepage": "https://meteorantreduce.github.io/bitcoin-wallet-generator/",
-      "stars": 67,
+      "stars": 68,
       "forks": 0,
       "language": null,
       "topics": [
@@ -57926,8 +57951,8 @@
         "wasabi-wallet"
       ],
       "created_at": "2026-12-29T15:02:29Z",
-      "updated_at": "2026-12-31T01:41:36Z",
-      "pushed_at": "2026-12-31T01:41:37Z"
+      "updated_at": "2026-12-31T11:24:05Z",
+      "pushed_at": "2026-12-31T11:24:06Z"
     },
     {
       "id": 1502263434,
@@ -58037,31 +58062,6 @@
       "created_at": "2026-11-11T18:10:10Z",
       "updated_at": "2026-11-17T14:06:49Z",
       "pushed_at": "2026-11-17T13:25:36Z"
-    },
-    {
-      "id": 1511916917,
-      "name": "picolinux",
-      "full_name": "andrei-staicu/picolinux",
-      "description": "Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card",
-      "html_url": "https://github.com/andrei-staicu/picolinux",
-      "homepage": "https://andrei-staicu.github.io/picolinux/",
-      "stars": 67,
-      "forks": 6,
-      "language": "C",
-      "topics": [
-        "cortex-m33",
-        "embedded-linux",
-        "linux",
-        "microcontroller",
-        "nommu",
-        "operating-system",
-        "pico2",
-        "raspberry-pi-pico",
-        "rp2350"
-      ],
-      "created_at": "2026-12-25T23:36:52Z",
-      "updated_at": "2026-12-31T02:04:12Z",
-      "pushed_at": "2026-12-31T00:29:54Z"
     },
     {
       "id": 1502178487,
@@ -59227,6 +59227,21 @@
       "created_at": "2026-11-24T09:38:46Z",
       "updated_at": "2026-11-28T10:27:57Z",
       "pushed_at": "2026-11-24T09:39:41Z"
+    },
+    {
+      "id": 1519093169,
+      "name": "CardAtlas",
+      "full_name": "zxfccmm4/CardAtlas",
+      "description": "Native SwiftUI iOS catalog for 13,194 Apple Wallet card designs with built-in Wallet card skinning via WQ Files (GPL-3.0-or-later)",
+      "html_url": "https://github.com/zxfccmm4/CardAtlas",
+      "homepage": null,
+      "stars": 61,
+      "forks": 3,
+      "language": "Swift",
+      "topics": [],
+      "created_at": "2026-12-31T06:23:28Z",
+      "updated_at": "2026-12-31T11:54:45Z",
+      "pushed_at": "2026-12-31T07:18:49Z"
     },
     {
       "id": 1399378829,
@@ -62212,7 +62227,7 @@
       "html_url": "https://github.com/imagine-art/OpenHeyGen",
       "homepage": "https://imagine-art.github.io/OpenHeyGen/",
       "stars": 45,
-      "forks": 29,
+      "forks": 32,
       "language": "TypeScript",
       "topics": [
         "ai-avatar",
@@ -62786,7 +62801,7 @@
         "vue"
       ],
       "created_at": "2026-12-27T10:59:00Z",
-      "updated_at": "2026-12-30T18:21:17Z",
+      "updated_at": "2026-12-31T09:01:59Z",
       "pushed_at": "2026-12-30T14:50:05Z"
     },
     {
