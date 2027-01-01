@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2027/1/1 09:16:59",
-  "total_repos": 2552,
+  "fetched_at": "2027/1/1 17:29:37",
+  "total_repos": 2564,
   "repos": [
     {
       "id": 1476474556,
@@ -1328,6 +1328,37 @@
       "pushed_at": "2026-11-07T12:19:22Z"
     },
     {
+      "id": 1514255185,
+      "name": "assemblium",
+      "full_name": "abedelez/assemblium",
+      "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
+      "html_url": "https://github.com/abedelez/assemblium",
+      "homepage": null,
+      "stars": 553,
+      "forks": 36,
+      "language": "Assembly",
+      "topics": [
+        "assembly",
+        "browser-engine",
+        "headless-browser",
+        "http3",
+        "jit-compiler",
+        "mcp",
+        "nasm",
+        "playwright",
+        "post-quantum",
+        "quic",
+        "web-browser",
+        "webassembly",
+        "webgpu",
+        "x86-64",
+        "zero-dependencies"
+      ],
+      "created_at": "2026-12-27T20:51:02Z",
+      "updated_at": "2027-01-01T09:21:24Z",
+      "pushed_at": "2026-12-28T23:09:00Z"
+    },
+    {
       "id": 1469335791,
       "name": "ffmpeg-video-audio-converter",
       "full_name": "umbradev315/ffmpeg-video-audio-converter",
@@ -1755,35 +1786,19 @@
       "pushed_at": "2026-11-29T12:16:44Z"
     },
     {
-      "id": 1514255185,
-      "name": "assemblium",
-      "full_name": "abedelez/assemblium",
-      "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
-      "html_url": "https://github.com/abedelez/assemblium",
+      "id": 1512156765,
+      "name": "blood-web",
+      "full_name": "anomalyco/blood-web",
+      "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
+      "html_url": "https://github.com/anomalyco/blood-web",
       "homepage": null,
-      "stars": 528,
-      "forks": 33,
-      "language": "Assembly",
-      "topics": [
-        "assembly",
-        "browser-engine",
-        "headless-browser",
-        "http3",
-        "jit-compiler",
-        "mcp",
-        "nasm",
-        "playwright",
-        "post-quantum",
-        "quic",
-        "web-browser",
-        "webassembly",
-        "webgpu",
-        "x86-64",
-        "zero-dependencies"
-      ],
-      "created_at": "2026-12-27T20:51:02Z",
-      "updated_at": "2027-01-01T01:10:33Z",
-      "pushed_at": "2026-12-28T23:09:00Z"
+      "stars": 526,
+      "forks": 34,
+      "language": "JavaScript",
+      "topics": [],
+      "created_at": "2026-12-26T05:38:53Z",
+      "updated_at": "2027-01-01T09:26:51Z",
+      "pushed_at": "2027-01-01T08:24:51Z"
     },
     {
       "id": 1455933518,
@@ -2526,21 +2541,6 @@
       "created_at": "2026-12-17T21:32:42Z",
       "updated_at": "2026-12-23T21:56:53Z",
       "pushed_at": "2026-12-17T21:52:35Z"
-    },
-    {
-      "id": 1512156765,
-      "name": "blood-web",
-      "full_name": "anomalyco/blood-web",
-      "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
-      "html_url": "https://github.com/anomalyco/blood-web",
-      "homepage": null,
-      "stars": 491,
-      "forks": 33,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-12-26T05:38:53Z",
-      "updated_at": "2027-01-01T01:09:23Z",
-      "pushed_at": "2027-01-01T00:58:22Z"
     },
     {
       "id": 1477145361,
@@ -8345,6 +8345,21 @@
       "pushed_at": "2026-12-29T09:03:40Z"
     },
     {
+      "id": 1515092059,
+      "name": "GunRun",
+      "full_name": "deaconblue5/GunRun",
+      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
+      "html_url": "https://github.com/deaconblue5/GunRun",
+      "homepage": null,
+      "stars": 404,
+      "forks": 21,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-28T12:21:36Z",
+      "updated_at": "2027-01-01T09:22:09Z",
+      "pushed_at": "2027-01-01T07:30:45Z"
+    },
+    {
       "id": 1402294106,
       "name": "Ads-Blocker",
       "full_name": "SheikhSurvive/Ads-Blocker",
@@ -10346,21 +10361,6 @@
       "pushed_at": "2026-12-17T16:49:51Z"
     },
     {
-      "id": 1515092059,
-      "name": "GunRun",
-      "full_name": "deaconblue5/GunRun",
-      "description": "Fan project that recompiles the Metal Slug games into native PC programs, with widescreen, 60fps, HDR and training tools in one launcher. No ROMs included.",
-      "html_url": "https://github.com/deaconblue5/GunRun",
-      "homepage": null,
-      "stars": 395,
-      "forks": 20,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-28T12:21:36Z",
-      "updated_at": "2027-01-01T00:53:12Z",
-      "pushed_at": "2026-12-31T19:40:39Z"
-    },
-    {
       "id": 1502507004,
       "name": "tesla-stock",
       "full_name": "binkljinokef/tesla-stock",
@@ -12111,6 +12111,21 @@
       "pushed_at": "2026-12-17T16:45:32Z"
     },
     {
+      "id": 1517398149,
+      "name": "smear",
+      "full_name": "alecharmon/smear",
+      "description": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
+      "html_url": "https://github.com/alecharmon/smear",
+      "homepage": null,
+      "stars": 382,
+      "forks": 21,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-30T00:53:30Z",
+      "updated_at": "2027-01-01T09:11:12Z",
+      "pushed_at": "2026-12-31T14:03:47Z"
+    },
+    {
       "id": 1498429057,
       "name": "avid-pro-tools-intro",
       "full_name": "Goodplus15/avid-pro-tools-intro",
@@ -13774,12 +13789,12 @@
       "description": "A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.",
       "html_url": "https://github.com/RysanaOS/FTLC",
       "homepage": null,
-      "stars": 357,
+      "stars": 358,
       "forks": 0,
       "language": "JavaScript",
       "topics": [],
       "created_at": "2026-12-26T12:26:00Z",
-      "updated_at": "2026-12-31T04:13:07Z",
+      "updated_at": "2027-01-01T08:16:38Z",
       "pushed_at": "2026-12-26T12:28:14Z"
     },
     {
@@ -17519,21 +17534,6 @@
       "pushed_at": "2026-11-28T17:16:34Z"
     },
     {
-      "id": 1517398149,
-      "name": "smear",
-      "full_name": "alecharmon/smear",
-      "description": "Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.",
-      "html_url": "https://github.com/alecharmon/smear",
-      "homepage": null,
-      "stars": 329,
-      "forks": 15,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-30T00:53:30Z",
-      "updated_at": "2027-01-01T01:04:38Z",
-      "pushed_at": "2026-12-31T14:03:47Z"
-    },
-    {
       "id": 1475653878,
       "name": "magpie-upscaler-pro",
       "full_name": "treepatchtrue9785/magpie-upscaler-pro",
@@ -18354,6 +18354,21 @@
       "pushed_at": "2026-10-10T15:34:08Z"
     },
     {
+      "id": 1518292789,
+      "name": "social-farm",
+      "full_name": "gabrielbuzziv/social-farm",
+      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "html_url": "https://github.com/gabrielbuzziv/social-farm",
+      "homepage": null,
+      "stars": 321,
+      "forks": 76,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2026-12-30T15:40:12Z",
+      "updated_at": "2027-01-01T05:47:28Z",
+      "pushed_at": "2026-12-31T14:27:01Z"
+    },
+    {
       "id": 1496984529,
       "name": "Flash-btc-usdt-sender-software-and-free-demo-guide",
       "full_name": "jessmec53535/Flash-btc-usdt-sender-software-and-free-demo-guide",
@@ -18456,21 +18471,6 @@
       "created_at": "2026-12-12T11:38:12Z",
       "updated_at": "2026-12-13T01:51:23Z",
       "pushed_at": "2026-12-12T18:50:44Z"
-    },
-    {
-      "id": 1518292789,
-      "name": "social-farm",
-      "full_name": "gabrielbuzziv/social-farm",
-      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
-      "html_url": "https://github.com/gabrielbuzziv/social-farm",
-      "homepage": null,
-      "stars": 318,
-      "forks": 71,
-      "language": "TypeScript",
-      "topics": [],
-      "created_at": "2026-12-30T15:40:12Z",
-      "updated_at": "2027-01-01T01:06:32Z",
-      "pushed_at": "2026-12-31T14:27:01Z"
     },
     {
       "id": 1466935893,
@@ -18808,6 +18808,21 @@
       "created_at": "2026-11-02T17:03:14Z",
       "updated_at": "2026-11-08T23:11:13Z",
       "pushed_at": "2026-11-04T16:59:50Z"
+    },
+    {
+      "id": 1512539133,
+      "name": "claude-2D-animation",
+      "full_name": "sanskarprajapati/claude-2D-animation",
+      "description": "Make short 2D animated clips with Claude in two styles: /storytime (funny, talking) and /nightfall (dark, cinematic, no words). Works with any image tool.",
+      "html_url": "https://github.com/sanskarprajapati/claude-2D-animation",
+      "homepage": null,
+      "stars": 307,
+      "forks": 40,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-26T12:57:43Z",
+      "updated_at": "2027-01-01T05:55:22Z",
+      "pushed_at": "2026-12-30T16:42:43Z"
     },
     {
       "id": 1457250612,
@@ -19389,21 +19404,6 @@
       "created_at": "2026-11-10T16:08:52Z",
       "updated_at": "2026-11-10T21:27:56Z",
       "pushed_at": "2026-11-10T16:09:00Z"
-    },
-    {
-      "id": 1512539133,
-      "name": "claude-2D-animation",
-      "full_name": "sanskarprajapati/claude-2D-animation",
-      "description": "Make short 2D animated clips with Claude in two styles: /storytime (funny, talking) and /nightfall (dark, cinematic, no words). Works with any image tool.",
-      "html_url": "https://github.com/sanskarprajapati/claude-2D-animation",
-      "homepage": null,
-      "stars": 302,
-      "forks": 38,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-12-26T12:57:43Z",
-      "updated_at": "2026-12-31T19:56:57Z",
-      "pushed_at": "2026-12-30T16:42:43Z"
     },
     {
       "id": 1502932759,
@@ -21535,6 +21535,41 @@
       "pushed_at": "2026-11-30T03:48:54Z"
     },
     {
+      "id": 1516139447,
+      "name": "hardwire",
+      "full_name": "Keven-Crick/hardwire",
+      "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+      "html_url": "https://github.com/Keven-Crick/hardwire",
+      "homepage": "https://kevencrick.com/p/hardwire/",
+      "stars": 291,
+      "forks": 30,
+      "language": "JavaScript",
+      "topics": [
+        "agent-client-protocol",
+        "ai-agent",
+        "arduino",
+        "breadboard",
+        "electronics",
+        "embedded",
+        "emulator",
+        "esp32",
+        "firmware",
+        "inventory",
+        "maker",
+        "mcp",
+        "microcontroller",
+        "platformio",
+        "raspberry-pi-pico",
+        "rp2040",
+        "serial-monitor",
+        "simulator",
+        "stm32"
+      ],
+      "created_at": "2026-12-29T05:40:04Z",
+      "updated_at": "2027-01-01T08:40:39Z",
+      "pushed_at": "2027-01-01T09:28:39Z"
+    },
+    {
       "id": 1502000283,
       "name": "FaceSDK-Windows-Linux",
       "full_name": "QazSmartVision-AI/FaceSDK-Windows-Linux",
@@ -22157,6 +22192,21 @@
       "pushed_at": "2026-11-28T17:16:59Z"
     },
     {
+      "id": 1514898541,
+      "name": "K3XPC",
+      "full_name": "dodoflump/K3XPC",
+      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+      "html_url": "https://github.com/dodoflump/K3XPC",
+      "homepage": null,
+      "stars": 288,
+      "forks": 10,
+      "language": "C++",
+      "topics": [],
+      "created_at": "2026-12-28T09:25:28Z",
+      "updated_at": "2027-01-01T06:49:25Z",
+      "pushed_at": "2027-01-01T07:10:42Z"
+    },
+    {
       "id": 1470054226,
       "name": "discord-nitro-classic",
       "full_name": "hugheskartik80/discord-nitro-classic",
@@ -22259,41 +22309,6 @@
       "created_at": "2026-12-16T17:27:52Z",
       "updated_at": "2026-12-22T19:57:39Z",
       "pushed_at": "2026-12-16T18:47:21Z"
-    },
-    {
-      "id": 1516139447,
-      "name": "hardwire",
-      "full_name": "Keven-Crick/hardwire",
-      "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
-      "html_url": "https://github.com/Keven-Crick/hardwire",
-      "homepage": "https://kevencrick.com/p/hardwire/",
-      "stars": 286,
-      "forks": 30,
-      "language": "JavaScript",
-      "topics": [
-        "agent-client-protocol",
-        "ai-agent",
-        "arduino",
-        "breadboard",
-        "electronics",
-        "embedded",
-        "emulator",
-        "esp32",
-        "firmware",
-        "inventory",
-        "maker",
-        "mcp",
-        "microcontroller",
-        "platformio",
-        "raspberry-pi-pico",
-        "rp2040",
-        "serial-monitor",
-        "simulator",
-        "stm32"
-      ],
-      "created_at": "2026-12-29T05:40:04Z",
-      "updated_at": "2027-01-01T01:05:30Z",
-      "pushed_at": "2027-01-01T01:03:55Z"
     },
     {
       "id": 1469979028,
@@ -22482,21 +22497,6 @@
       "created_at": "2026-12-24T09:30:36Z",
       "updated_at": "2026-12-26T23:42:33Z",
       "pushed_at": "2026-12-29T19:35:17Z"
-    },
-    {
-      "id": 1514898541,
-      "name": "K3XPC",
-      "full_name": "dodoflump/K3XPC",
-      "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
-      "html_url": "https://github.com/dodoflump/K3XPC",
-      "homepage": null,
-      "stars": 284,
-      "forks": 10,
-      "language": "C++",
-      "topics": [],
-      "created_at": "2026-12-28T09:25:28Z",
-      "updated_at": "2026-12-31T23:06:30Z",
-      "pushed_at": "2026-12-31T00:41:49Z"
     },
     {
       "id": 1470132154,
@@ -27516,6 +27516,54 @@
       "pushed_at": "2026-11-28T18:29:27Z"
     },
     {
+      "id": 1513188913,
+      "name": "monogame-pipeline-tool",
+      "full_name": "wangjacqueline/monogame-pipeline-tool",
+      "description": "MonoGame Pipeline Tool; cross-platform content pipeline GUI for MonoGame; asset importing, build configuration and project packaging. Game developers targeting Windows, macOS, Linux and consoles.",
+      "html_url": "https://github.com/wangjacqueline/monogame-pipeline-tool",
+      "homepage": "https://wangjacqueline.github.io/monogame-pipeline-tool/",
+      "stars": 215,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "monogame",
+        "monogame-forms",
+        "monogame-pipeline-tool",
+        "pipeline",
+        "pipeline-tool",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:58:30Z",
+      "updated_at": "2027-01-01T09:26:44Z",
+      "pushed_at": "2027-01-01T00:27:23Z"
+    },
+    {
+      "id": 1513172598,
+      "name": "hidata-pro-portable",
+      "full_name": "egorhuang61/hidata-pro-portable",
+      "description": "Hidata Pro Portable; portable data acquisition and logger utility for Windows desktop; CSV export, serial device polling and timestamped session logs. Field technicians and test engineers.",
+      "html_url": "https://github.com/egorhuang61/hidata-pro-portable",
+      "homepage": "https://egorhuang61.github.io/hidata-pro-portable/",
+      "stars": 215,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "hidata-pro",
+        "hidata-pro-portable",
+        "hidata-pro-portable-free",
+        "hidata-pro-portable-pro",
+        "hidata-pro-portable-tips",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:33:29Z",
+      "updated_at": "2027-01-01T09:14:32Z",
+      "pushed_at": "2027-01-01T00:27:05Z"
+    },
+    {
       "id": 1475099641,
       "name": "talon-debloater-desktop-suite",
       "full_name": "Christos591/talon-debloater-desktop-suite",
@@ -28438,6 +28486,30 @@
       "pushed_at": "2026-11-28T18:29:14Z"
     },
     {
+      "id": 1513167527,
+      "name": "proxmox-ve-8",
+      "full_name": "alanjones490/proxmox-ve-8",
+      "description": "Proxmox Server Solutions ships Proxmox VE 8 as its open-source virtualization platform, combining KVM virtual machines and LXC containers with clustering and backup tools for Windows and Linux hosts.",
+      "html_url": "https://github.com/alanjones490/proxmox-ve-8",
+      "homepage": "https://alanjones490.github.io/proxmox-ve-8/",
+      "stars": 212,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "proxmox",
+        "proxmox-api",
+        "proxmox-tools",
+        "proxmox-ve",
+        "proxmox-ve-8",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:25:42Z",
+      "updated_at": "2027-01-01T09:29:13Z",
+      "pushed_at": "2027-01-01T00:26:59Z"
+    },
+    {
       "id": 1458202799,
       "name": "pro-tools-desktop",
       "full_name": "alicebrown323/pro-tools-desktop",
@@ -28618,6 +28690,57 @@
       "created_at": "2026-12-17T03:58:19Z",
       "updated_at": "2026-12-21T20:42:17Z",
       "pushed_at": "2026-12-22T03:45:42Z"
+    },
+    {
+      "id": 1513185950,
+      "name": "clipgrab-portable-3-9",
+      "full_name": "shortea5t/clipgrab-portable-3-9",
+      "description": "For Windows users grabbing web video, Clipgrab Portable 3 9 is the standalone tool that downloads and converts clips from video sites.",
+      "html_url": "https://github.com/shortea5t/clipgrab-portable-3-9",
+      "homepage": "https://shortea5t.github.io/clipgrab-portable-3-9/",
+      "stars": 211,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "clipgrab-portable-3-9",
+        "clipgrab-pro-studio",
+        "clipgrab-pro-studio-esp",
+        "clipgrab-pro-studio-overlay",
+        "clipgrab-pro-studio-trainer",
+        "desktop-app",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:53:45Z",
+      "updated_at": "2027-01-01T09:19:39Z",
+      "pushed_at": "2027-01-01T00:27:21Z"
+    },
+    {
+      "id": 1513175008,
+      "name": "tvpaint-animation-11-pro",
+      "full_name": "Heathkum/tvpaint-animation-11-pro",
+      "description": "TVPaint Animation 11 Pro; 2D animation and storyboarding software for the Windows desktop; bitmap drawing engine, camera and multiplane tools, audio timeline sync. Animators and studio production teams.",
+      "html_url": "https://github.com/Heathkum/tvpaint-animation-11-pro",
+      "homepage": "https://heathkum.github.io/tvpaint-animation-11-pro/",
+      "stars": 211,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "animation",
+        "animation-11",
+        "desktop-app",
+        "graphic-design",
+        "image-editing",
+        "pc-tvpaint",
+        "photo-editing",
+        "tvpaint",
+        "tvpaint-animation-11-pro",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:37:18Z",
+      "updated_at": "2027-01-01T09:01:54Z",
+      "pushed_at": "2027-01-01T00:26:50Z"
     },
     {
       "id": 1423658114,
@@ -28899,6 +29022,32 @@
       "pushed_at": "2026-11-30T06:59:53Z"
     },
     {
+      "id": 1513186531,
+      "name": "simpleocr-pro",
+      "full_name": "Songalberto/simpleocr-pro",
+      "description": "Simpleocr Pro; batch OCR and document capture tool for Windows desktop; PDF and image text extraction, searchable output, multi-page scanning.",
+      "html_url": "https://github.com/Songalberto/simpleocr-pro",
+      "homepage": "https://songalberto.github.io/simpleocr-pro/",
+      "stars": 210,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "ocr",
+        "pdf",
+        "productivity",
+        "simpleocr",
+        "simpleocr-ehancements",
+        "simpleocr-pro",
+        "simpleocr-pro-desktop",
+        "simpleocr-windows-11",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:54:41Z",
+      "updated_at": "2027-01-01T08:57:02Z",
+      "pushed_at": "2027-01-01T00:26:58Z"
+    },
+    {
       "id": 1458203239,
       "name": "discord-nitro-pro-desktop",
       "full_name": "cam-young-28/discord-nitro-pro-desktop",
@@ -29097,6 +29246,30 @@
       "created_at": "2026-12-25T09:04:29Z",
       "updated_at": "2026-12-29T08:33:47Z",
       "pushed_at": "2026-12-26T18:02:38Z"
+    },
+    {
+      "id": 1513174121,
+      "name": "rightfont-6-mac-pro",
+      "full_name": "gloriaaslan/rightfont-6-mac-pro",
+      "description": "Installs, activates and manages font libraries with preview and auto-activation tools in the Mac Pro app Rightfont 6.",
+      "html_url": "https://github.com/gloriaaslan/rightfont-6-mac-pro",
+      "homepage": "https://gloriaaslan.github.io/rightfont-6-mac-pro/",
+      "stars": 209,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "rightfont",
+        "rightfont-6",
+        "rightfont-6-mac-pro",
+        "rightfont-alternative",
+        "rightfont-mac",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:35:55Z",
+      "updated_at": "2027-01-01T08:45:22Z",
+      "pushed_at": "2027-01-01T00:27:08Z"
     },
     {
       "id": 1481344454,
@@ -29505,6 +29678,58 @@
       "pushed_at": "2026-12-24T14:15:24Z"
     },
     {
+      "id": 1513183416,
+      "name": "plex-media-server-pass",
+      "full_name": "radhamedina5216/plex-media-server-pass",
+      "description": "Plex Media Server Pass unlocks premium streaming features on a Windows media server, adding hardware transcoding and mobile sync for libraries shared across a household.",
+      "html_url": "https://github.com/radhamedina5216/plex-media-server-pass",
+      "homepage": "https://radhamedina5216.github.io/plex-media-server-pass/",
+      "stars": 206,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "converter",
+        "desktop-app",
+        "media",
+        "plex",
+        "plex-api",
+        "plex-media-server-pass",
+        "plex-server",
+        "video",
+        "video-editing",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:50:10Z",
+      "updated_at": "2027-01-01T09:09:30Z",
+      "pushed_at": "2027-01-01T00:27:19Z"
+    },
+    {
+      "id": 1513184124,
+      "name": "pcmark-10-professional-edition",
+      "full_name": "richardnet49/pcmark-10-professional-edition",
+      "description": "PCMark 10 Professional Edition; hardware benchmark suite for native Windows; office productivity scoring, content creation tests, battery life measurement. System builders and IT reviewers.",
+      "html_url": "https://github.com/richardnet49/pcmark-10-professional-edition",
+      "homepage": "https://richardnet49.github.io/pcmark-10-professional-edition/",
+      "stars": 206,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "benchmark",
+        "desktop-app",
+        "hardware",
+        "pcmark",
+        "pcmark-10",
+        "pcmark-10-professional-edition",
+        "pcmark-free",
+        "system-utility",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:51:08Z",
+      "updated_at": "2027-01-01T09:04:27Z",
+      "pushed_at": "2027-01-01T00:27:19Z"
+    },
+    {
       "id": 1482827494,
       "name": "LocalSend-Connect",
       "full_name": "brickpigeonport/LocalSend-Connect",
@@ -29609,6 +29834,83 @@
       "created_at": "2026-11-28T00:56:40Z",
       "updated_at": "2026-11-28T06:47:26Z",
       "pushed_at": "2026-11-28T04:54:03Z"
+    },
+    {
+      "id": 1513169760,
+      "name": "rpg-maker-with-nintendo-switch",
+      "full_name": "BudiDev94/rpg-maker-with-nintendo-switch",
+      "description": "Builds tile-based 2D RPG worlds with event editing and map creation in the Windows app Rpg Maker With Nintendo Switch.",
+      "html_url": "https://github.com/BudiDev94/rpg-maker-with-nintendo-switch",
+      "homepage": "https://budidev94.github.io/rpg-maker-with-nintendo-switch/",
+      "stars": 205,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "network-tools",
+        "networking",
+        "rpg",
+        "rpg-game",
+        "rpg-maker",
+        "rpg-maker-2k",
+        "rpg-maker-with-nintendo-switch",
+        "rpg-tool",
+        "utility",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:29:06Z",
+      "updated_at": "2027-01-01T09:21:02Z",
+      "pushed_at": "2027-01-01T00:26:46Z"
+    },
+    {
+      "id": 1513173506,
+      "name": "axure-rp-11-enterprise",
+      "full_name": "franciscogomes7/axure-rp-11-enterprise",
+      "description": "Axure Rp 11 Enterprise is the company's prototyping suite for product teams, adding team libraries and reusable widget sets for interactive wireframe design on Windows.",
+      "html_url": "https://github.com/franciscogomes7/axure-rp-11-enterprise",
+      "homepage": "https://franciscogomes7.github.io/axure-rp-11-enterprise/",
+      "stars": 205,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "axure",
+        "axure-library",
+        "axure-rp",
+        "axure-rp-11",
+        "axure-rp-11-enterprise",
+        "axure-rp-9",
+        "axure-widgets",
+        "desktop-app",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:34:59Z",
+      "updated_at": "2027-01-01T09:21:19Z",
+      "pushed_at": "2027-01-01T00:27:06Z"
+    },
+    {
+      "id": 1513189018,
+      "name": "kashoo-desktop-sync",
+      "full_name": "WarmSmall1987/kashoo-desktop-sync",
+      "description": "Kashoo Desktop Sync is a desktop tool that syncs Kashoo accounting data with local files on Windows. Supports automated two-way sync, offline access to ledgers and scheduled backup exports.",
+      "html_url": "https://github.com/WarmSmall1987/kashoo-desktop-sync",
+      "homepage": "https://warmsmall1987.github.io/kashoo-desktop-sync/",
+      "stars": 205,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "kashoo",
+        "kashoo-desktop-sync",
+        "kashoo-desktop-sync-desktop",
+        "kashoo-features",
+        "kashoo-sync-desktop",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:58:40Z",
+      "updated_at": "2027-01-01T09:29:34Z",
+      "pushed_at": "2027-01-01T00:27:00Z"
     },
     {
       "id": 1512985839,
@@ -29834,6 +30136,32 @@
       "pushed_at": "2026-12-31T19:43:43Z"
     },
     {
+      "id": 1513181287,
+      "name": "wondershare-pdfelement-android-pro",
+      "full_name": "North-patch9453/wondershare-pdfelement-android-pro",
+      "description": "Wondershare Pdfelement Android Pro is the company's PDF editor for tablet and phone users, with annotation tools and form filling built for on-the-go document work on Android devices.",
+      "html_url": "https://github.com/North-patch9453/wondershare-pdfelement-android-pro",
+      "homepage": "https://north-patch9453.github.io/wondershare-pdfelement-android-pro/",
+      "stars": 204,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "converter",
+        "desktop-app",
+        "pdf",
+        "pdfelement-android",
+        "pdfelement-pro-pdf-merging",
+        "video",
+        "video-editing",
+        "windows",
+        "wondershare-pdfelement",
+        "wondershare-pdfelement-android-pro"
+      ],
+      "created_at": "2026-12-27T00:46:58Z",
+      "updated_at": "2027-01-01T08:42:28Z",
+      "pushed_at": "2027-01-01T00:26:54Z"
+    },
+    {
       "id": 1423658562,
       "name": "Discord-Quest-Completer",
       "full_name": "ExistenceWolf/Discord-Quest-Completer",
@@ -29911,6 +30239,58 @@
       "created_at": "2026-12-29T01:38:31Z",
       "updated_at": "2026-12-31T00:40:11Z",
       "pushed_at": "2026-12-29T16:54:10Z"
+    },
+    {
+      "id": 1513176673,
+      "name": "wondershare-pdfelement-mac-pro",
+      "full_name": "Joshi5512/wondershare-pdfelement-mac-pro",
+      "description": "Wondershare PDFelement for Mac is a PDF editor that converts, annotates, and signs documents directly on macOS.",
+      "html_url": "https://github.com/Joshi5512/wondershare-pdfelement-mac-pro",
+      "homepage": "https://joshi5512.github.io/wondershare-pdfelement-mac-pro/",
+      "stars": 203,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "annotate-pdf-files-pdfelement",
+        "converter",
+        "desktop-app",
+        "pdf",
+        "pdfelement-pro-pdf-merging",
+        "video",
+        "video-editing",
+        "windows",
+        "wondershare-pdfelement",
+        "wondershare-pdfelement-mac-pro"
+      ],
+      "created_at": "2026-12-27T00:39:58Z",
+      "updated_at": "2027-01-01T09:20:54Z",
+      "pushed_at": "2027-01-01T00:26:52Z"
+    },
+    {
+      "id": 1513173397,
+      "name": "magix-movie-studio-2026-platinum-full",
+      "full_name": "Forgeserversmall8/magix-movie-studio-2026-platinum-full",
+      "description": "Edits multi-track video with color grading, effects and audio tools in the Windows application Magix Movie Studio 2026 Platinum Full.",
+      "html_url": "https://github.com/Forgeserversmall8/magix-movie-studio-2026-platinum-full",
+      "homepage": "https://forgeserversmall8.github.io/magix-movie-studio-2026-platinum-full/",
+      "stars": 203,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "converter",
+        "desktop-app",
+        "magix-movie",
+        "magix-movie-edit-pro-2019",
+        "magix-movie-edit-pro-user-guide",
+        "magix-movie-studio",
+        "magix-movie-studio-2026-platinum-full",
+        "video",
+        "video-editing",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:34:49Z",
+      "updated_at": "2027-01-01T09:02:20Z",
+      "pushed_at": "2027-01-01T00:26:49Z"
     },
     {
       "id": 1376284519,
@@ -30021,6 +30401,53 @@
       "created_at": "2026-12-18T20:43:01Z",
       "updated_at": "2026-12-24T15:59:14Z",
       "pushed_at": "2026-12-23T22:07:31Z"
+    },
+    {
+      "id": 1513171556,
+      "name": "magiciso-maker-5-5",
+      "full_name": "DediOrlov1996/magiciso-maker-5-5",
+      "description": "Creates and edits CD and DVD disc images with bootable and compressible ISO support in the Windows desktop utility Magiciso Maker 5 5.",
+      "html_url": "https://github.com/DediOrlov1996/magiciso-maker-5-5",
+      "homepage": "https://dediorlov1996.github.io/magiciso-maker-5-5/",
+      "stars": 202,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "magiciso",
+        "magiciso-maker",
+        "magiciso-maker-5-5",
+        "magiciso-premium-2026",
+        "magiciso-vs-poweriso",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:32:00Z",
+      "updated_at": "2027-01-01T09:25:52Z",
+      "pushed_at": "2027-01-01T00:26:49Z"
+    },
+    {
+      "id": 1513180321,
+      "name": "k-lite-codec-pack-standard",
+      "full_name": "n3wowlgreen/k-lite-codec-pack-standard",
+      "description": "K Lite Codec Pack Standard; codec bundle for Windows desktop playback; audio and video filter collection, DirectShow support, lightweight installer. Users needing core media format decoding.",
+      "html_url": "https://github.com/n3wowlgreen/k-lite-codec-pack-standard",
+      "homepage": "https://n3wowlgreen.github.io/k-lite-codec-pack-standard/",
+      "stars": 202,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "codec",
+        "desktop-app",
+        "k-lite-codec-pack-standard",
+        "media-player",
+        "video",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:45:33Z",
+      "updated_at": "2027-01-01T09:17:45Z",
+      "pushed_at": "2027-01-01T00:27:15Z"
     },
     {
       "id": 1482827598,
@@ -30443,6 +30870,30 @@
       "created_at": "2026-12-20T08:55:16Z",
       "updated_at": "2026-12-23T15:42:47Z",
       "pushed_at": "2026-12-20T09:02:44Z"
+    },
+    {
+      "id": 1513184913,
+      "name": "isl-online-standard",
+      "full_name": "S4xena1990/isl-online-standard",
+      "description": "For IT support teams and helpdesks, Isl Online Standard is the remote desktop tool that lets agents connect to and control users' computers over the web.",
+      "html_url": "https://github.com/S4xena1990/isl-online-standard",
+      "homepage": "https://s4xena1990.github.io/isl-online-standard/",
+      "stars": 201,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "isl",
+        "isl-online",
+        "isl-online-full",
+        "isl-online-standard",
+        "isl-standard-basics",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:52:16Z",
+      "updated_at": "2027-01-01T09:11:54Z",
+      "pushed_at": "2027-01-01T00:26:56Z"
     },
     {
       "id": 1405554378,
@@ -31433,6 +31884,30 @@
       "pushed_at": "2026-12-17T16:49:09Z"
     },
     {
+      "id": 1513183949,
+      "name": "on1-nostalgia-filter",
+      "full_name": "Raulmunoz57/on1-nostalgia-filter",
+      "description": "Applies film grain, color fading and vignette effects to photos and video in the Windows app On1 Nostalgia Filter.",
+      "html_url": "https://github.com/Raulmunoz57/on1-nostalgia-filter",
+      "homepage": "https://raulmunoz57.github.io/on1-nostalgia-filter/",
+      "stars": 200,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "ar-filter",
+        "desktop-app",
+        "nostalgia",
+        "on1-nostalgia-filter",
+        "photo-filter",
+        "sepia-filter",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:50:52Z",
+      "updated_at": "2027-01-01T09:06:37Z",
+      "pushed_at": "2027-01-01T00:26:56Z"
+    },
+    {
       "id": 1437373656,
       "name": "SketchUp-Pro",
       "full_name": "ScalarGrouse/SketchUp-Pro",
@@ -31583,6 +32058,84 @@
       "pushed_at": "2026-12-22T03:42:54Z"
     },
     {
+      "id": 1513173451,
+      "name": "serif-movieplus-x6",
+      "full_name": "forgla/serif-movieplus-x6",
+      "description": "Serif MoviePlus X6 is a video editing program for Windows that assembles, trims and exports clips into finished movies.",
+      "html_url": "https://github.com/forgla/serif-movieplus-x6",
+      "homepage": "https://forgla.github.io/serif-movieplus-x6/",
+      "stars": 199,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "converter",
+        "desktop-app",
+        "movieplus-x6",
+        "movieplus-x6-basics",
+        "serif-movieplus",
+        "serif-movieplus-x6",
+        "video",
+        "video-editing",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:34:54Z",
+      "updated_at": "2027-01-01T09:22:45Z",
+      "pushed_at": "2027-01-01T00:27:06Z"
+    },
+    {
+      "id": 1513172791,
+      "name": "wondershare-recoverit-essential",
+      "full_name": "Fara11998/wondershare-recoverit-essential",
+      "description": "Wondershare Recoverit Essential covers data recovery for Windows users, letting you scan drives and preview files for photo, video, and document recovery.",
+      "html_url": "https://github.com/Fara11998/wondershare-recoverit-essential",
+      "homepage": "https://fara11998.github.io/wondershare-recoverit-essential/",
+      "stars": 199,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "data-recovery",
+        "desktop-app",
+        "recoverit-essential",
+        "system-utility",
+        "video",
+        "video-editing",
+        "windows",
+        "wondershare-recoverit",
+        "wondershare-recoverit-apk",
+        "wondershare-recoverit-essential"
+      ],
+      "created_at": "2026-12-27T00:33:48Z",
+      "updated_at": "2027-01-01T09:14:16Z",
+      "pushed_at": "2027-01-01T00:26:50Z"
+    },
+    {
+      "id": 1513184074,
+      "name": "eclipse-php-2024-12",
+      "full_name": "ribeirosiddharth/eclipse-php-2024-12",
+      "description": "Eclipse Php 2024 12; PHP IDE for Windows desktop; syntax highlighting, Xdebug debugging, composer and Git integration. PHP developers building web applications.",
+      "html_url": "https://github.com/ribeirosiddharth/eclipse-php-2024-12",
+      "homepage": "https://ribeirosiddharth.github.io/eclipse-php-2024-12/",
+      "stars": 199,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "developer-tools",
+        "eclipse",
+        "eclipse-php-2024-12",
+        "eclipse-plugin",
+        "eclipse-rcp",
+        "php",
+        "programming",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:51:03Z",
+      "updated_at": "2027-01-01T09:01:33Z",
+      "pushed_at": "2027-01-01T00:27:18Z"
+    },
+    {
       "id": 1477183229,
       "name": "my-avatar-script-hub",
       "full_name": "switchforge1817/my-avatar-script-hub",
@@ -31724,6 +32277,59 @@
       "pushed_at": "2026-12-17T16:47:11Z"
     },
     {
+      "id": 1513167522,
+      "name": "hitpaw-video-enhancer",
+      "full_name": "ahmet-digital99/hitpaw-video-enhancer",
+      "description": "Upscales and denoises low-resolution video to 4K and 8K with AI models in the Windows app Hitpaw Video Enhancer.",
+      "html_url": "https://github.com/ahmet-digital99/hitpaw-video-enhancer",
+      "homepage": "https://ahmet-digital99.github.io/hitpaw-video-enhancer/",
+      "stars": 198,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "converter",
+        "desktop-app",
+        "hitpaw-photo-enhancer",
+        "hitpaw-video",
+        "hitpaw-video-enhancer",
+        "video",
+        "video-editing",
+        "video-enhancer",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:25:41Z",
+      "updated_at": "2027-01-01T09:17:06Z",
+      "pushed_at": "2027-01-01T00:26:59Z"
+    },
+    {
+      "id": 1513183952,
+      "name": "keeper-security-family",
+      "full_name": "redidedebug/keeper-security-family",
+      "description": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage, secure file sharing and dark web monitoring.",
+      "html_url": "https://github.com/redidedebug/keeper-security-family",
+      "homepage": "https://redidedebug.github.io/keeper-security-family/",
+      "stars": 198,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "antivirus",
+        "cybersecurity",
+        "desktop-app",
+        "dungeon-keeper",
+        "keeper",
+        "keeper-security",
+        "keeper-security-family",
+        "maker-keeper",
+        "password-manager",
+        "security",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:50:52Z",
+      "updated_at": "2027-01-01T09:27:11Z",
+      "pushed_at": "2027-01-01T00:27:18Z"
+    },
+    {
       "id": 1474737713,
       "name": "oil-slide",
       "full_name": "oil-oil/oil-slide",
@@ -31830,6 +32436,32 @@
       "created_at": "2026-12-15T23:05:22Z",
       "updated_at": "2026-12-18T12:15:24Z",
       "pushed_at": "2026-12-17T16:48:24Z"
+    },
+    {
+      "id": 1513186411,
+      "name": "kofax-power-pdf-standard-5",
+      "full_name": "snaidu696/kofax-power-pdf-standard-5",
+      "description": "Kofax Power PDF Standard 5 is a PDF editor and converter for Windows. Supports PDF editing, form filling and document conversion.",
+      "html_url": "https://github.com/snaidu696/kofax-power-pdf-standard-5",
+      "homepage": "https://snaidu696.github.io/kofax-power-pdf-standard-5/",
+      "stars": 197,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "kofax",
+        "kofax-kta",
+        "kofax-pdf",
+        "kofax-power-pdf-standard-5",
+        "ocr",
+        "pdf",
+        "productivity",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:54:30Z",
+      "updated_at": "2027-01-01T09:25:49Z",
+      "pushed_at": "2027-01-01T00:27:22Z"
     },
     {
       "id": 1444168015,
@@ -31949,6 +32581,57 @@
       "created_at": "2026-12-17T18:00:26Z",
       "updated_at": "2026-12-18T00:59:23Z",
       "pushed_at": "2026-12-17T18:03:09Z"
+    },
+    {
+      "id": 1513178271,
+      "name": "little-snitch-6-family",
+      "full_name": "Linhyildiz/little-snitch-6-family",
+      "description": "Little Snitch 6 Family; host-based network firewall for macOS; per-app outbound rules, connection timeline and DNS filtering, profile switching. Mac users and network admins.",
+      "html_url": "https://github.com/Linhyildiz/little-snitch-6-family",
+      "homepage": "https://linhyildiz.github.io/little-snitch-6-family/",
+      "stars": 196,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "little",
+        "little-snitch",
+        "little-snitch-6-family",
+        "little-snitch-alternative",
+        "little-software",
+        "snitch-6",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:42:27Z",
+      "updated_at": "2027-01-01T09:21:53Z",
+      "pushed_at": "2027-01-01T00:26:53Z"
+    },
+    {
+      "id": 1513187383,
+      "name": "vivaldi-browser-7",
+      "full_name": "synclongstudio/vivaldi-browser-7",
+      "description": "Vivaldi 7 is a web browser that lets you manage tabs, notes, and built-in tools from one customizable interface.",
+      "html_url": "https://github.com/synclongstudio/vivaldi-browser-7",
+      "homepage": "https://synclongstudio.github.io/vivaldi-browser-7/",
+      "stars": 196,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "arc-browser",
+        "browser",
+        "browser-7",
+        "browser-use",
+        "desktop-app",
+        "vivaldi",
+        "vivaldi-browser-7",
+        "web-browser",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:56:04Z",
+      "updated_at": "2027-01-01T09:21:46Z",
+      "pushed_at": "2027-01-01T00:27:23Z"
     },
     {
       "id": 1475099433,
@@ -32103,6 +32786,56 @@
       "pushed_at": "2026-10-22T21:59:37Z"
     },
     {
+      "id": 1513188432,
+      "name": "hasselblad-phocus-3-full",
+      "full_name": "uche-tang/hasselblad-phocus-3-full",
+      "description": "Hasselblad Phocus 3 Full is RAW processing software for Windows photographers. Covers tethered capture, lens corrections and 3F file conversion.",
+      "html_url": "https://github.com/uche-tang/hasselblad-phocus-3-full",
+      "homepage": "https://uche-tang.github.io/hasselblad-phocus-3-full/",
+      "stars": 195,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "hasselblad",
+        "hasselblad-phocus-3-full",
+        "hasselblad-x5",
+        "phocus",
+        "phocus-3",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:57:42Z",
+      "updated_at": "2027-01-01T09:21:54Z",
+      "pushed_at": "2027-01-01T00:27:23Z"
+    },
+    {
+      "id": 1513174462,
+      "name": "hitpaw-video-converter-full",
+      "full_name": "gribhat447/hitpaw-video-converter-full",
+      "description": "Hitpaw Video Converter Full is Hitpaw's desktop conversion suite for Windows, handling batch format changes, 4K output, and built-in editing in one installer.",
+      "html_url": "https://github.com/gribhat447/hitpaw-video-converter-full",
+      "homepage": "https://gribhat447.github.io/hitpaw-video-converter-full/",
+      "stars": 195,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "converter",
+        "desktop-app",
+        "hitpaw-video",
+        "hitpaw-video-converter",
+        "hitpaw-video-converter-full",
+        "hitpaw-video-converter-pro",
+        "video",
+        "video-editing",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:36:25Z",
+      "updated_at": "2027-01-01T09:03:06Z",
+      "pushed_at": "2027-01-01T00:27:07Z"
+    },
+    {
       "id": 1432795903,
       "name": "FoundPhone-Studio",
       "full_name": "keoyyo85/FoundPhone-Studio",
@@ -32167,6 +32900,57 @@
       "created_at": "2026-12-06T10:15:16Z",
       "updated_at": "2026-12-08T04:48:54Z",
       "pushed_at": "2026-12-07T17:19:48Z"
+    },
+    {
+      "id": 1513177469,
+      "name": "dolphin-emulator-nightly",
+      "full_name": "krisna817/dolphin-emulator-nightly",
+      "description": "Dolphin Emulator Nightly; open-source GameCube and Wii emulator for Windows desktop; JIT recompilation, memory card management and netplay support. Retro gaming enthusiasts.",
+      "html_url": "https://github.com/krisna817/dolphin-emulator-nightly",
+      "homepage": "https://krisna817.github.io/dolphin-emulator-nightly/",
+      "stars": 194,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "dolphin",
+        "dolphin-emu",
+        "dolphin-emulator-nightly",
+        "emulator",
+        "virtual-machine",
+        "virtualization",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:41:11Z",
+      "updated_at": "2027-01-01T09:20:27Z",
+      "pushed_at": "2027-01-01T00:27:11Z"
+    },
+    {
+      "id": 1513187646,
+      "name": "driver-talent-for-network-card",
+      "full_name": "teamerc/driver-talent-for-network-card",
+      "description": "Detects and installs missing or outdated network card drivers on Windows systems with Driver Talent For Network Card.",
+      "html_url": "https://github.com/teamerc/driver-talent-for-network-card",
+      "homepage": "https://teamerc.github.io/driver-talent-for-network-card/",
+      "stars": 194,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "driver",
+        "driver-talent",
+        "driver-talent-for-network-card",
+        "network-card",
+        "network-tools",
+        "networking",
+        "system-utility",
+        "talent-network",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:56:30Z",
+      "updated_at": "2027-01-01T09:17:55Z",
+      "pushed_at": "2027-01-01T00:27:23Z"
     },
     {
       "id": 1458072997,
@@ -32341,6 +33125,81 @@
       "created_at": "2026-12-13T12:53:04Z",
       "updated_at": "2026-12-17T13:13:00Z",
       "pushed_at": "2026-12-17T17:01:26Z"
+    },
+    {
+      "id": 1513178402,
+      "name": "sortmyfiles-pro",
+      "full_name": "Lokeshlopez/sortmyfiles-pro",
+      "description": "Sortmyfiles Pro comes from the makers of Sortmyfiles for Windows users cleaning up cluttered drives, with duplicate detection and rule-based folder sorting built in.",
+      "html_url": "https://github.com/Lokeshlopez/sortmyfiles-pro",
+      "homepage": "https://lokeshlopez.github.io/sortmyfiles-pro/",
+      "stars": 193,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "sortmyfiles",
+        "sortmyfiles-pro",
+        "sortmyfiles-pro-vs",
+        "sortmyfiles-pro-x64",
+        "sortmyfiles-windows-10",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:42:39Z",
+      "updated_at": "2027-01-01T09:09:31Z",
+      "pushed_at": "2027-01-01T00:26:53Z"
+    },
+    {
+      "id": 1513173513,
+      "name": "snagit-2025-mac",
+      "full_name": "freitas-akosua1991/snagit-2025-mac",
+      "description": "Snagit 2025 for Mac is a screen capture and recording tool for macOS. Supports scrolling capture, video recording and annotation tools, with Windows workflows also covered.",
+      "html_url": "https://github.com/freitas-akosua1991/snagit-2025-mac",
+      "homepage": "https://freitas-akosua1991.github.io/snagit-2025-mac/",
+      "stars": 193,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "faststone-capture-vs-snagit",
+        "screen-recording",
+        "screenshot",
+        "snagit",
+        "snagit-2025-mac",
+        "snagit-mac-2025",
+        "snagit-not-enough-space",
+        "snagit-screen-capture",
+        "snagit-windows",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:35:00Z",
+      "updated_at": "2027-01-01T09:28:14Z",
+      "pushed_at": "2027-01-01T00:27:06Z"
+    },
+    {
+      "id": 1513178343,
+      "name": "sage-cre-timberline-14",
+      "full_name": "linkpatchsand/sage-cre-timberline-14",
+      "description": "Sage Cin Timberline 14 is a scheduling and job costing tool for small trade businesses. Covers job scheduling, invoicing and inventory tracking, with Windows support.",
+      "html_url": "https://github.com/linkpatchsand/sage-cre-timberline-14",
+      "homepage": "https://linkpatchsand.github.io/sage-cre-timberline-14/",
+      "stars": 193,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "sage",
+        "sage-300-cre",
+        "sage-cre",
+        "sage-cre-timberline-14",
+        "timberline-14",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:42:34Z",
+      "updated_at": "2027-01-01T09:18:54Z",
+      "pushed_at": "2027-01-01T00:27:12Z"
     },
     {
       "id": 1466576038,
@@ -34610,6 +35469,32 @@
       "pushed_at": "2026-11-14T07:25:16Z"
     },
     {
+      "id": 1513187346,
+      "name": "movavi-slideshow-maker-pro-9",
+      "full_name": "Svetlli/movavi-slideshow-maker-pro-9",
+      "description": "Movavi Slideshow Maker Pro 9 is the company's slideshow editor for Windows users, combining timeline-based slide assembly with built-in music and transition libraries.",
+      "html_url": "https://github.com/Svetlli/movavi-slideshow-maker-pro-9",
+      "homepage": "https://svetlli.github.io/movavi-slideshow-maker-pro-9/",
+      "stars": 187,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "converter",
+        "desktop-app",
+        "movavi-photo-slideshow-maker",
+        "movavi-slideshow-maker",
+        "movavi-slideshow-maker-pro-9",
+        "slideshow",
+        "slideshow-maker",
+        "video",
+        "video-editing",
+        "windows"
+      ],
+      "created_at": "2026-12-27T00:56:01Z",
+      "updated_at": "2027-01-01T09:29:14Z",
+      "pushed_at": "2027-01-01T00:26:59Z"
+    },
+    {
       "id": 1417980343,
       "name": "ComfyArt",
       "full_name": "jtydhr88/ComfyArt",
@@ -34864,28 +35749,30 @@
       "pushed_at": "2026-10-31T07:21:42Z"
     },
     {
-      "id": 1513188913,
-      "name": "monogame-pipeline-tool",
-      "full_name": "wangjacqueline/monogame-pipeline-tool",
-      "description": "MonoGame Pipeline Tool; cross-platform content pipeline GUI for MonoGame; asset importing, build configuration and project packaging. Game developers targeting Windows, macOS, Linux and consoles.",
-      "html_url": "https://github.com/wangjacqueline/monogame-pipeline-tool",
-      "homepage": "https://wangjacqueline.github.io/monogame-pipeline-tool/",
+      "id": 1513170846,
+      "name": "pcsx-redux-launcher",
+      "full_name": "CoolNet2000/pcsx-redux-launcher",
+      "description": "Pcsx Redux Launcher is a front-end launcher for the PCSX Redux PlayStation emulator on Windows. Includes per-game settings profiles, cover art library browsing and controller config management.",
+      "html_url": "https://github.com/CoolNet2000/pcsx-redux-launcher",
+      "homepage": "https://coolnet2000.github.io/pcsx-redux-launcher/",
       "stars": 182,
       "forks": 0,
       "language": "Rust",
       "topics": [
         "desktop-app",
-        "monogame",
-        "monogame-forms",
-        "monogame-pipeline-tool",
-        "pipeline",
-        "pipeline-tool",
-        "windows",
-        "windows-11"
+        "emulator",
+        "ld-redux",
+        "pcsx-redux",
+        "pcsx-redux-launcher",
+        "redux",
+        "redux-launcher",
+        "virtual-machine",
+        "virtualization",
+        "windows"
       ],
-      "created_at": "2026-12-27T00:58:30Z",
-      "updated_at": "2027-01-01T00:41:23Z",
-      "pushed_at": "2027-01-01T00:27:23Z"
+      "created_at": "2026-12-27T00:30:50Z",
+      "updated_at": "2027-01-01T09:23:09Z",
+      "pushed_at": "2027-01-01T00:26:48Z"
     },
     {
       "id": 1451221567,
@@ -34937,56 +35824,6 @@
       "created_at": "2026-12-14T00:11:42Z",
       "updated_at": "2026-12-17T05:07:37Z",
       "pushed_at": "2026-12-14T00:12:32Z"
-    },
-    {
-      "id": 1513167527,
-      "name": "proxmox-ve-8",
-      "full_name": "alanjones490/proxmox-ve-8",
-      "description": "Proxmox Server Solutions ships Proxmox VE 8 as its open-source virtualization platform, combining KVM virtual machines and LXC containers with clustering and backup tools for Windows and Linux hosts.",
-      "html_url": "https://github.com/alanjones490/proxmox-ve-8",
-      "homepage": "https://alanjones490.github.io/proxmox-ve-8/",
-      "stars": 181,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "proxmox",
-        "proxmox-api",
-        "proxmox-tools",
-        "proxmox-ve",
-        "proxmox-ve-8",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:25:42Z",
-      "updated_at": "2027-01-01T01:05:42Z",
-      "pushed_at": "2027-01-01T00:26:59Z"
-    },
-    {
-      "id": 1513186531,
-      "name": "simpleocr-pro",
-      "full_name": "Songalberto/simpleocr-pro",
-      "description": "Simpleocr Pro; batch OCR and document capture tool for Windows desktop; PDF and image text extraction, searchable output, multi-page scanning.",
-      "html_url": "https://github.com/Songalberto/simpleocr-pro",
-      "homepage": "https://songalberto.github.io/simpleocr-pro/",
-      "stars": 181,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "ocr",
-        "pdf",
-        "productivity",
-        "simpleocr",
-        "simpleocr-ehancements",
-        "simpleocr-pro",
-        "simpleocr-pro-desktop",
-        "simpleocr-windows-11",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:54:41Z",
-      "updated_at": "2027-01-01T01:13:32Z",
-      "pushed_at": "2027-01-01T00:26:58Z"
     },
     {
       "id": 1415164610,
@@ -35175,6 +36012,30 @@
       "created_at": "2026-12-25T20:16:17Z",
       "updated_at": "2026-12-31T16:16:17Z",
       "pushed_at": "2026-12-29T12:40:23Z"
+    },
+    {
+      "id": 1513172022,
+      "name": "secrets-4-mac-pro",
+      "full_name": "dhruvsmirnov16/secrets-4-mac-pro",
+      "description": "Secrets 4 Mac Pro; password and secrets manager for macOS; secure vault storage, password generator and autofill, iCloud sync. Mac users and small teams.",
+      "html_url": "https://github.com/dhruvsmirnov16/secrets-4-mac-pro",
+      "homepage": "https://dhruvsmirnov16.github.io/secrets-4-mac-pro/",
+      "stars": 180,
+      "forks": 0,
+      "language": "Rust",
+      "topics": [
+        "desktop-app",
+        "encrypt-secrets",
+        "secrets",
+        "secrets-4",
+        "secrets-4-mac-pro",
+        "secrets-manager",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-12-27T00:32:38Z",
+      "updated_at": "2027-01-01T09:25:16Z",
+      "pushed_at": "2027-01-01T00:27:05Z"
     },
     {
       "id": 1431599449,
@@ -35453,30 +36314,6 @@
       "created_at": "2026-12-13T18:32:30Z",
       "updated_at": "2026-12-17T02:27:37Z",
       "pushed_at": "2026-12-13T18:38:38Z"
-    },
-    {
-      "id": 1513172598,
-      "name": "hidata-pro-portable",
-      "full_name": "egorhuang61/hidata-pro-portable",
-      "description": "Hidata Pro Portable; portable data acquisition and logger utility for Windows desktop; CSV export, serial device polling and timestamped session logs. Field technicians and test engineers.",
-      "html_url": "https://github.com/egorhuang61/hidata-pro-portable",
-      "homepage": "https://egorhuang61.github.io/hidata-pro-portable/",
-      "stars": 178,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "hidata-pro",
-        "hidata-pro-portable",
-        "hidata-pro-portable-free",
-        "hidata-pro-portable-pro",
-        "hidata-pro-portable-tips",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:33:29Z",
-      "updated_at": "2027-01-01T01:16:18Z",
-      "pushed_at": "2027-01-01T00:27:05Z"
     },
     {
       "id": 1474620427,
@@ -35989,30 +36826,6 @@
       "pushed_at": "2026-12-14T00:24:27Z"
     },
     {
-      "id": 1513174121,
-      "name": "rightfont-6-mac-pro",
-      "full_name": "gloriaaslan/rightfont-6-mac-pro",
-      "description": "Installs, activates and manages font libraries with preview and auto-activation tools in the Mac Pro app Rightfont 6.",
-      "html_url": "https://github.com/gloriaaslan/rightfont-6-mac-pro",
-      "homepage": "https://gloriaaslan.github.io/rightfont-6-mac-pro/",
-      "stars": 175,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "rightfont",
-        "rightfont-6",
-        "rightfont-6-mac-pro",
-        "rightfont-alternative",
-        "rightfont-mac",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:35:55Z",
-      "updated_at": "2027-01-01T01:04:26Z",
-      "pushed_at": "2027-01-01T00:27:08Z"
-    },
-    {
       "id": 1415917854,
       "name": "SlideShow-Video-Maker",
       "full_name": "HighwayGeneralEngine/SlideShow-Video-Maker",
@@ -36230,30 +37043,6 @@
       "pushed_at": "2026-12-13T02:09:55Z"
     },
     {
-      "id": 1513185950,
-      "name": "clipgrab-portable-3-9",
-      "full_name": "shortea5t/clipgrab-portable-3-9",
-      "description": "For Windows users grabbing web video, Clipgrab Portable 3 9 is the standalone tool that downloads and converts clips from video sites.",
-      "html_url": "https://github.com/shortea5t/clipgrab-portable-3-9",
-      "homepage": "https://shortea5t.github.io/clipgrab-portable-3-9/",
-      "stars": 174,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "clipgrab-portable-3-9",
-        "clipgrab-pro-studio",
-        "clipgrab-pro-studio-esp",
-        "clipgrab-pro-studio-overlay",
-        "clipgrab-pro-studio-trainer",
-        "desktop-app",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:53:45Z",
-      "updated_at": "2027-01-01T01:13:13Z",
-      "pushed_at": "2027-01-01T00:27:21Z"
-    },
-    {
       "id": 1473607997,
       "name": "ai-nsfw-art-generator",
       "full_name": "zsedrtgyhjn/ai-nsfw-art-generator",
@@ -36398,32 +37187,6 @@
       "created_at": "2026-12-30T15:38:32Z",
       "updated_at": "2027-01-01T00:53:23Z",
       "pushed_at": "2026-12-31T06:45:19Z"
-    },
-    {
-      "id": 1513181287,
-      "name": "wondershare-pdfelement-android-pro",
-      "full_name": "North-patch9453/wondershare-pdfelement-android-pro",
-      "description": "Wondershare Pdfelement Android Pro is the company's PDF editor for tablet and phone users, with annotation tools and form filling built for on-the-go document work on Android devices.",
-      "html_url": "https://github.com/North-patch9453/wondershare-pdfelement-android-pro",
-      "homepage": "https://north-patch9453.github.io/wondershare-pdfelement-android-pro/",
-      "stars": 173,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "converter",
-        "desktop-app",
-        "pdf",
-        "pdfelement-android",
-        "pdfelement-pro-pdf-merging",
-        "video",
-        "video-editing",
-        "windows",
-        "wondershare-pdfelement",
-        "wondershare-pdfelement-android-pro"
-      ],
-      "created_at": "2026-12-27T00:46:58Z",
-      "updated_at": "2027-01-01T01:12:01Z",
-      "pushed_at": "2027-01-01T00:26:54Z"
     },
     {
       "id": 1469950659,
@@ -36590,32 +37353,6 @@
       "pushed_at": "2026-11-25T11:55:51Z"
     },
     {
-      "id": 1513176673,
-      "name": "wondershare-pdfelement-mac-pro",
-      "full_name": "Joshi5512/wondershare-pdfelement-mac-pro",
-      "description": "Wondershare PDFelement for Mac is a PDF editor that converts, annotates, and signs documents directly on macOS.",
-      "html_url": "https://github.com/Joshi5512/wondershare-pdfelement-mac-pro",
-      "homepage": "https://joshi5512.github.io/wondershare-pdfelement-mac-pro/",
-      "stars": 170,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "annotate-pdf-files-pdfelement",
-        "converter",
-        "desktop-app",
-        "pdf",
-        "pdfelement-pro-pdf-merging",
-        "video",
-        "video-editing",
-        "windows",
-        "wondershare-pdfelement",
-        "wondershare-pdfelement-mac-pro"
-      ],
-      "created_at": "2026-12-27T00:39:58Z",
-      "updated_at": "2027-01-01T01:12:51Z",
-      "pushed_at": "2027-01-01T00:26:52Z"
-    },
-    {
       "id": 1499901270,
       "name": "robrun-private-tool-mod",
       "full_name": "NightingaleCram/robrun-private-tool-mod",
@@ -36771,32 +37508,6 @@
       "pushed_at": "2026-12-14T00:36:11Z"
     },
     {
-      "id": 1513183416,
-      "name": "plex-media-server-pass",
-      "full_name": "radhamedina5216/plex-media-server-pass",
-      "description": "Plex Media Server Pass unlocks premium streaming features on a Windows media server, adding hardware transcoding and mobile sync for libraries shared across a household.",
-      "html_url": "https://github.com/radhamedina5216/plex-media-server-pass",
-      "homepage": "https://radhamedina5216.github.io/plex-media-server-pass/",
-      "stars": 169,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "converter",
-        "desktop-app",
-        "media",
-        "plex",
-        "plex-api",
-        "plex-media-server-pass",
-        "plex-server",
-        "video",
-        "video-editing",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:50:10Z",
-      "updated_at": "2027-01-01T00:48:30Z",
-      "pushed_at": "2027-01-01T00:27:19Z"
-    },
-    {
       "id": 1412301770,
       "name": "datasets",
       "full_name": "toddrjones/datasets",
@@ -36912,30 +37623,6 @@
       "created_at": "2026-11-27T22:46:10Z",
       "updated_at": "2026-11-28T06:47:24Z",
       "pushed_at": "2026-11-28T04:54:50Z"
-    },
-    {
-      "id": 1513184913,
-      "name": "isl-online-standard",
-      "full_name": "S4xena1990/isl-online-standard",
-      "description": "For IT support teams and helpdesks, Isl Online Standard is the remote desktop tool that lets agents connect to and control users' computers over the web.",
-      "html_url": "https://github.com/S4xena1990/isl-online-standard",
-      "homepage": "https://s4xena1990.github.io/isl-online-standard/",
-      "stars": 168,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "isl",
-        "isl-online",
-        "isl-online-full",
-        "isl-online-standard",
-        "isl-standard-basics",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:52:16Z",
-      "updated_at": "2027-01-01T00:59:13Z",
-      "pushed_at": "2027-01-01T00:26:56Z"
     },
     {
       "id": 1379117882,
@@ -37077,83 +37764,6 @@
       "created_at": "2026-12-13T18:46:24Z",
       "updated_at": "2026-12-17T03:30:37Z",
       "pushed_at": "2026-12-13T18:57:11Z"
-    },
-    {
-      "id": 1513171556,
-      "name": "magiciso-maker-5-5",
-      "full_name": "DediOrlov1996/magiciso-maker-5-5",
-      "description": "Creates and edits CD and DVD disc images with bootable and compressible ISO support in the Windows desktop utility Magiciso Maker 5 5.",
-      "html_url": "https://github.com/DediOrlov1996/magiciso-maker-5-5",
-      "homepage": "https://dediorlov1996.github.io/magiciso-maker-5-5/",
-      "stars": 167,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "magiciso",
-        "magiciso-maker",
-        "magiciso-maker-5-5",
-        "magiciso-premium-2026",
-        "magiciso-vs-poweriso",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:32:00Z",
-      "updated_at": "2027-01-01T01:12:31Z",
-      "pushed_at": "2027-01-01T00:26:49Z"
-    },
-    {
-      "id": 1513169760,
-      "name": "rpg-maker-with-nintendo-switch",
-      "full_name": "BudiDev94/rpg-maker-with-nintendo-switch",
-      "description": "Builds tile-based 2D RPG worlds with event editing and map creation in the Windows app Rpg Maker With Nintendo Switch.",
-      "html_url": "https://github.com/BudiDev94/rpg-maker-with-nintendo-switch",
-      "homepage": "https://budidev94.github.io/rpg-maker-with-nintendo-switch/",
-      "stars": 167,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "network-tools",
-        "networking",
-        "rpg",
-        "rpg-game",
-        "rpg-maker",
-        "rpg-maker-2k",
-        "rpg-maker-with-nintendo-switch",
-        "rpg-tool",
-        "utility",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:29:06Z",
-      "updated_at": "2027-01-01T01:13:35Z",
-      "pushed_at": "2027-01-01T00:26:46Z"
-    },
-    {
-      "id": 1513167522,
-      "name": "hitpaw-video-enhancer",
-      "full_name": "ahmet-digital99/hitpaw-video-enhancer",
-      "description": "Upscales and denoises low-resolution video to 4K and 8K with AI models in the Windows app Hitpaw Video Enhancer.",
-      "html_url": "https://github.com/ahmet-digital99/hitpaw-video-enhancer",
-      "homepage": "https://ahmet-digital99.github.io/hitpaw-video-enhancer/",
-      "stars": 167,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "converter",
-        "desktop-app",
-        "hitpaw-photo-enhancer",
-        "hitpaw-video",
-        "hitpaw-video-enhancer",
-        "video",
-        "video-editing",
-        "video-enhancer",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:25:41Z",
-      "updated_at": "2027-01-01T01:06:52Z",
-      "pushed_at": "2027-01-01T00:26:59Z"
     },
     {
       "id": 1440797906,
@@ -37414,32 +38024,6 @@
       "created_at": "2026-12-24T02:07:06Z",
       "updated_at": "2026-12-30T19:52:02Z",
       "pushed_at": "2026-12-28T01:00:40Z"
-    },
-    {
-      "id": 1513173397,
-      "name": "magix-movie-studio-2026-platinum-full",
-      "full_name": "Forgeserversmall8/magix-movie-studio-2026-platinum-full",
-      "description": "Edits multi-track video with color grading, effects and audio tools in the Windows application Magix Movie Studio 2026 Platinum Full.",
-      "html_url": "https://github.com/Forgeserversmall8/magix-movie-studio-2026-platinum-full",
-      "homepage": "https://forgeserversmall8.github.io/magix-movie-studio-2026-platinum-full/",
-      "stars": 165,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "converter",
-        "desktop-app",
-        "magix-movie",
-        "magix-movie-edit-pro-2019",
-        "magix-movie-edit-pro-user-guide",
-        "magix-movie-studio",
-        "magix-movie-studio-2026-platinum-full",
-        "video",
-        "video-editing",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:34:49Z",
-      "updated_at": "2027-01-01T01:00:45Z",
-      "pushed_at": "2027-01-01T00:26:49Z"
     },
     {
       "id": 1473660810,
@@ -37719,31 +38303,6 @@
       "created_at": "2026-12-20T21:00:09Z",
       "updated_at": "2026-12-25T18:59:16Z",
       "pushed_at": "2026-12-25T19:49:46Z"
-    },
-    {
-      "id": 1513177469,
-      "name": "dolphin-emulator-nightly",
-      "full_name": "krisna817/dolphin-emulator-nightly",
-      "description": "Dolphin Emulator Nightly; open-source GameCube and Wii emulator for Windows desktop; JIT recompilation, memory card management and netplay support. Retro gaming enthusiasts.",
-      "html_url": "https://github.com/krisna817/dolphin-emulator-nightly",
-      "homepage": "https://krisna817.github.io/dolphin-emulator-nightly/",
-      "stars": 164,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "dolphin",
-        "dolphin-emu",
-        "dolphin-emulator-nightly",
-        "emulator",
-        "virtual-machine",
-        "virtualization",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:41:11Z",
-      "updated_at": "2027-01-01T00:36:19Z",
-      "pushed_at": "2027-01-01T00:27:11Z"
     },
     {
       "id": 1473749252,
@@ -38136,53 +38695,6 @@
       "pushed_at": "2027-01-01T00:27:01Z"
     },
     {
-      "id": 1513178402,
-      "name": "sortmyfiles-pro",
-      "full_name": "Lokeshlopez/sortmyfiles-pro",
-      "description": "Sortmyfiles Pro comes from the makers of Sortmyfiles for Windows users cleaning up cluttered drives, with duplicate detection and rule-based folder sorting built in.",
-      "html_url": "https://github.com/Lokeshlopez/sortmyfiles-pro",
-      "homepage": "https://lokeshlopez.github.io/sortmyfiles-pro/",
-      "stars": 163,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "sortmyfiles",
-        "sortmyfiles-pro",
-        "sortmyfiles-pro-vs",
-        "sortmyfiles-pro-x64",
-        "sortmyfiles-windows-10",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:42:39Z",
-      "updated_at": "2027-01-01T00:55:16Z",
-      "pushed_at": "2027-01-01T00:26:53Z"
-    },
-    {
-      "id": 1513180321,
-      "name": "k-lite-codec-pack-standard",
-      "full_name": "n3wowlgreen/k-lite-codec-pack-standard",
-      "description": "K Lite Codec Pack Standard; codec bundle for Windows desktop playback; audio and video filter collection, DirectShow support, lightweight installer. Users needing core media format decoding.",
-      "html_url": "https://github.com/n3wowlgreen/k-lite-codec-pack-standard",
-      "homepage": "https://n3wowlgreen.github.io/k-lite-codec-pack-standard/",
-      "stars": 163,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "codec",
-        "desktop-app",
-        "k-lite-codec-pack-standard",
-        "media-player",
-        "video",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:45:33Z",
-      "updated_at": "2027-01-01T00:52:16Z",
-      "pushed_at": "2027-01-01T00:27:15Z"
-    },
-    {
       "id": 1513168422,
       "name": "fontlab-studio-8-full",
       "full_name": "aymunoz698/fontlab-studio-8-full",
@@ -38423,56 +38935,6 @@
       "created_at": "2026-12-21T09:13:35Z",
       "updated_at": "2026-12-24T12:18:25Z",
       "pushed_at": "2026-12-24T06:40:39Z"
-    },
-    {
-      "id": 1513183949,
-      "name": "on1-nostalgia-filter",
-      "full_name": "Raulmunoz57/on1-nostalgia-filter",
-      "description": "Applies film grain, color fading and vignette effects to photos and video in the Windows app On1 Nostalgia Filter.",
-      "html_url": "https://github.com/Raulmunoz57/on1-nostalgia-filter",
-      "homepage": "https://raulmunoz57.github.io/on1-nostalgia-filter/",
-      "stars": 162,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "ar-filter",
-        "desktop-app",
-        "nostalgia",
-        "on1-nostalgia-filter",
-        "photo-filter",
-        "sepia-filter",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:50:52Z",
-      "updated_at": "2027-01-01T00:54:04Z",
-      "pushed_at": "2027-01-01T00:26:56Z"
-    },
-    {
-      "id": 1513173451,
-      "name": "serif-movieplus-x6",
-      "full_name": "forgla/serif-movieplus-x6",
-      "description": "Serif MoviePlus X6 is a video editing program for Windows that assembles, trims and exports clips into finished movies.",
-      "html_url": "https://github.com/forgla/serif-movieplus-x6",
-      "homepage": "https://forgla.github.io/serif-movieplus-x6/",
-      "stars": 162,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "converter",
-        "desktop-app",
-        "movieplus-x6",
-        "movieplus-x6-basics",
-        "serif-movieplus",
-        "serif-movieplus-x6",
-        "video",
-        "video-editing",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:34:54Z",
-      "updated_at": "2027-01-01T01:13:19Z",
-      "pushed_at": "2027-01-01T00:27:06Z"
     },
     {
       "id": 1513169478,
@@ -39162,30 +39624,6 @@
       "pushed_at": "2026-12-01T15:23:29Z"
     },
     {
-      "id": 1513188432,
-      "name": "hasselblad-phocus-3-full",
-      "full_name": "uche-tang/hasselblad-phocus-3-full",
-      "description": "Hasselblad Phocus 3 Full is RAW processing software for Windows photographers. Covers tethered capture, lens corrections and 3F file conversion.",
-      "html_url": "https://github.com/uche-tang/hasselblad-phocus-3-full",
-      "homepage": "https://uche-tang.github.io/hasselblad-phocus-3-full/",
-      "stars": 160,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "hasselblad",
-        "hasselblad-phocus-3-full",
-        "hasselblad-x5",
-        "phocus",
-        "phocus-3",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:57:42Z",
-      "updated_at": "2027-01-01T01:12:13Z",
-      "pushed_at": "2027-01-01T00:27:23Z"
-    },
-    {
       "id": 1482857741,
       "name": "abbyy-businesscard-reader-6",
       "full_name": "ideforgeflux31/abbyy-businesscard-reader-6",
@@ -39312,32 +39750,6 @@
       "created_at": "2026-11-28T02:21:42Z",
       "updated_at": "2026-11-28T06:27:37Z",
       "pushed_at": "2026-11-28T04:56:26Z"
-    },
-    {
-      "id": 1513172791,
-      "name": "wondershare-recoverit-essential",
-      "full_name": "Fara11998/wondershare-recoverit-essential",
-      "description": "Wondershare Recoverit Essential covers data recovery for Windows users, letting you scan drives and preview files for photo, video, and document recovery.",
-      "html_url": "https://github.com/Fara11998/wondershare-recoverit-essential",
-      "homepage": "https://fara11998.github.io/wondershare-recoverit-essential/",
-      "stars": 158,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "data-recovery",
-        "desktop-app",
-        "recoverit-essential",
-        "system-utility",
-        "video",
-        "video-editing",
-        "windows",
-        "wondershare-recoverit",
-        "wondershare-recoverit-apk",
-        "wondershare-recoverit-essential"
-      ],
-      "created_at": "2026-12-27T00:33:48Z",
-      "updated_at": "2027-01-01T01:16:25Z",
-      "pushed_at": "2027-01-01T00:26:50Z"
     },
     {
       "id": 1466970870,
@@ -39558,32 +39970,6 @@
       "pushed_at": "2026-12-07T00:42:15Z"
     },
     {
-      "id": 1513187646,
-      "name": "driver-talent-for-network-card",
-      "full_name": "teamerc/driver-talent-for-network-card",
-      "description": "Detects and installs missing or outdated network card drivers on Windows systems with Driver Talent For Network Card.",
-      "html_url": "https://github.com/teamerc/driver-talent-for-network-card",
-      "homepage": "https://teamerc.github.io/driver-talent-for-network-card/",
-      "stars": 156,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "driver",
-        "driver-talent",
-        "driver-talent-for-network-card",
-        "network-card",
-        "network-tools",
-        "networking",
-        "system-utility",
-        "talent-network",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:56:30Z",
-      "updated_at": "2027-01-01T01:12:39Z",
-      "pushed_at": "2027-01-01T00:27:23Z"
-    },
-    {
       "id": 1459228977,
       "name": "tiktok-accounts-generator",
       "full_name": "mhmdmonner439-alt/tiktok-accounts-generator",
@@ -39704,33 +40090,6 @@
       "created_at": "2026-12-07T13:06:46Z",
       "updated_at": "2026-12-13T12:27:54Z",
       "pushed_at": "2026-12-07T14:12:21Z"
-    },
-    {
-      "id": 1513173513,
-      "name": "snagit-2025-mac",
-      "full_name": "freitas-akosua1991/snagit-2025-mac",
-      "description": "Snagit 2025 for Mac is a screen capture and recording tool for macOS. Supports scrolling capture, video recording and annotation tools, with Windows workflows also covered.",
-      "html_url": "https://github.com/freitas-akosua1991/snagit-2025-mac",
-      "homepage": "https://freitas-akosua1991.github.io/snagit-2025-mac/",
-      "stars": 155,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "faststone-capture-vs-snagit",
-        "screen-recording",
-        "screenshot",
-        "snagit",
-        "snagit-2025-mac",
-        "snagit-mac-2025",
-        "snagit-not-enough-space",
-        "snagit-screen-capture",
-        "snagit-windows",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:35:00Z",
-      "updated_at": "2027-01-01T00:26:13Z",
-      "pushed_at": "2027-01-01T00:27:06Z"
     },
     {
       "id": 1459212651,
@@ -39927,30 +40286,6 @@
       "created_at": "2026-12-22T22:48:52Z",
       "updated_at": "2026-12-24T13:26:55Z",
       "pushed_at": "2026-12-23T00:07:00Z"
-    },
-    {
-      "id": 1513178343,
-      "name": "sage-cre-timberline-14",
-      "full_name": "linkpatchsand/sage-cre-timberline-14",
-      "description": "Sage Cin Timberline 14 is a scheduling and job costing tool for small trade businesses. Covers job scheduling, invoicing and inventory tracking, with Windows support.",
-      "html_url": "https://github.com/linkpatchsand/sage-cre-timberline-14",
-      "homepage": "https://linkpatchsand.github.io/sage-cre-timberline-14/",
-      "stars": 154,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "sage",
-        "sage-300-cre",
-        "sage-cre",
-        "sage-cre-timberline-14",
-        "timberline-14",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:42:34Z",
-      "updated_at": "2027-01-01T01:15:24Z",
-      "pushed_at": "2027-01-01T00:27:12Z"
     },
     {
       "id": 1375327232,
@@ -41347,32 +41682,6 @@
       "pushed_at": "2026-12-13T12:49:32Z"
     },
     {
-      "id": 1513187346,
-      "name": "movavi-slideshow-maker-pro-9",
-      "full_name": "Svetlli/movavi-slideshow-maker-pro-9",
-      "description": "Movavi Slideshow Maker Pro 9 is the company's slideshow editor for Windows users, combining timeline-based slide assembly with built-in music and transition libraries.",
-      "html_url": "https://github.com/Svetlli/movavi-slideshow-maker-pro-9",
-      "homepage": "https://svetlli.github.io/movavi-slideshow-maker-pro-9/",
-      "stars": 149,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "converter",
-        "desktop-app",
-        "movavi-photo-slideshow-maker",
-        "movavi-slideshow-maker",
-        "movavi-slideshow-maker-pro-9",
-        "slideshow",
-        "slideshow-maker",
-        "video",
-        "video-editing",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:56:01Z",
-      "updated_at": "2027-01-01T00:51:48Z",
-      "pushed_at": "2027-01-01T00:26:59Z"
-    },
-    {
       "id": 1475100027,
       "name": "webfishing-pc-mod-menu",
       "full_name": "eBrown233/webfishing-pc-mod-menu",
@@ -41474,30 +41783,6 @@
       "created_at": "2026-12-09T12:17:22Z",
       "updated_at": "2026-12-09T17:43:14Z",
       "pushed_at": "2026-12-09T17:13:19Z"
-    },
-    {
-      "id": 1513172022,
-      "name": "secrets-4-mac-pro",
-      "full_name": "dhruvsmirnov16/secrets-4-mac-pro",
-      "description": "Secrets 4 Mac Pro; password and secrets manager for macOS; secure vault storage, password generator and autofill, iCloud sync. Mac users and small teams.",
-      "html_url": "https://github.com/dhruvsmirnov16/secrets-4-mac-pro",
-      "homepage": "https://dhruvsmirnov16.github.io/secrets-4-mac-pro/",
-      "stars": 147,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "encrypt-secrets",
-        "secrets",
-        "secrets-4",
-        "secrets-4-mac-pro",
-        "secrets-manager",
-        "windows",
-        "windows-11"
-      ],
-      "created_at": "2026-12-27T00:32:38Z",
-      "updated_at": "2027-01-01T00:40:44Z",
-      "pushed_at": "2027-01-01T00:27:05Z"
     },
     {
       "id": 1431620755,
@@ -42086,32 +42371,6 @@
       "created_at": "2026-12-03T22:11:01Z",
       "updated_at": "2026-12-06T21:39:37Z",
       "pushed_at": "2026-12-03T22:16:20Z"
-    },
-    {
-      "id": 1513170846,
-      "name": "pcsx-redux-launcher",
-      "full_name": "CoolNet2000/pcsx-redux-launcher",
-      "description": "Pcsx Redux Launcher is a front-end launcher for the PCSX Redux PlayStation emulator on Windows. Includes per-game settings profiles, cover art library browsing and controller config management.",
-      "html_url": "https://github.com/CoolNet2000/pcsx-redux-launcher",
-      "homepage": "https://coolnet2000.github.io/pcsx-redux-launcher/",
-      "stars": 146,
-      "forks": 0,
-      "language": "Rust",
-      "topics": [
-        "desktop-app",
-        "emulator",
-        "ld-redux",
-        "pcsx-redux",
-        "pcsx-redux-launcher",
-        "redux",
-        "redux-launcher",
-        "virtual-machine",
-        "virtualization",
-        "windows"
-      ],
-      "created_at": "2026-12-27T00:30:50Z",
-      "updated_at": "2027-01-01T01:06:24Z",
-      "pushed_at": "2027-01-01T00:26:48Z"
     },
     {
       "id": 1441141531,
@@ -48862,6 +49121,21 @@
       "pushed_at": "2026-12-09T21:54:43Z"
     },
     {
+      "id": 1519093169,
+      "name": "CardAtlas",
+      "full_name": "zxfccmm4/CardAtlas",
+      "description": "Native SwiftUI iOS catalog for 13,194 Apple Wallet card designs with built-in Wallet card skinning via WQ Files (GPL-3.0-or-later)",
+      "html_url": "https://github.com/zxfccmm4/CardAtlas",
+      "homepage": null,
+      "stars": 109,
+      "forks": 4,
+      "language": "Swift",
+      "topics": [],
+      "created_at": "2026-12-31T06:23:28Z",
+      "updated_at": "2027-01-01T08:49:24Z",
+      "pushed_at": "2026-12-31T07:18:49Z"
+    },
+    {
       "id": 1479255612,
       "name": "whatsrust",
       "full_name": "univzy/whatsrust",
@@ -49614,6 +49888,42 @@
       "created_at": "2026-12-23T13:24:14Z",
       "updated_at": "2026-12-25T10:13:47Z",
       "pushed_at": "2026-12-29T23:14:27Z"
+    },
+    {
+      "id": 1516786390,
+      "name": "AI-Anime-Hent-AI-Generation-PC",
+      "full_name": "khayamkamran/AI-Anime-Hent-AI-Generation-PC",
+      "description": "Anime/Hentai AI Generator is an AI-powered tool for creating anime-style images and artwork from text prompts. It allows users to generate unique characters, scenes, and illustrations with customizable styles, details, and visual elements.",
+      "html_url": "https://github.com/khayamkamran/AI-Anime-Hent-AI-Generation-PC",
+      "homepage": null,
+      "stars": 107,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "ai-animation",
+        "ai-animation-generator",
+        "ai-anime-upscale",
+        "ai-art-generator",
+        "ai-comic-creator",
+        "ai-manga-generator",
+        "anime-api",
+        "anime-art",
+        "animepahe-downloader",
+        "doujin",
+        "doujin-downloader",
+        "download-hentai-park",
+        "exhentai",
+        "hanime",
+        "hentai-download",
+        "hitomi-downloader",
+        "oc-maker",
+        "python-anime-downloader",
+        "seanime",
+        "unrestricted-ai-video-generator"
+      ],
+      "created_at": "2026-12-29T15:08:10Z",
+      "updated_at": "2027-01-01T07:59:52Z",
+      "pushed_at": "2026-12-29T15:08:28Z"
     },
     {
       "id": 1377007152,
@@ -53896,21 +54206,6 @@
       "pushed_at": "2026-12-04T06:43:44Z"
     },
     {
-      "id": 1519093169,
-      "name": "CardAtlas",
-      "full_name": "zxfccmm4/CardAtlas",
-      "description": "Native SwiftUI iOS catalog for 13,194 Apple Wallet card designs with built-in Wallet card skinning via WQ Files (GPL-3.0-or-later)",
-      "html_url": "https://github.com/zxfccmm4/CardAtlas",
-      "homepage": null,
-      "stars": 90,
-      "forks": 4,
-      "language": "Swift",
-      "topics": [],
-      "created_at": "2026-12-31T06:23:28Z",
-      "updated_at": "2027-01-01T00:49:53Z",
-      "pushed_at": "2026-12-31T07:18:49Z"
-    },
-    {
       "id": 1399029726,
       "name": "awesome-homelab",
       "full_name": "Minh141120/awesome-homelab",
@@ -54334,6 +54629,49 @@
       "pushed_at": "2026-12-22T18:40:20Z"
     },
     {
+      "id": 1516299269,
+      "name": "ps3-store",
+      "full_name": "DoctorXGR/ps3-store",
+      "description": "ActionSTORE PS3: PS3 PSN store for PS5 (PPSA99424) — one card per game with all regional versions inside, downloads packages + RAP licences into PS5SX3, self-updates from GitHub releases",
+      "html_url": "https://github.com/DoctorXGR/ps3-store",
+      "homepage": null,
+      "stars": 88,
+      "forks": 2,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-12-29T08:14:01Z",
+      "updated_at": "2027-01-01T08:59:40Z",
+      "pushed_at": "2026-12-31T05:40:55Z"
+    },
+    {
+      "id": 1517747515,
+      "name": "NSFWAIGEN-PC-Release",
+      "full_name": "simply-aksan/NSFWAIGEN-PC-Release",
+      "description": "AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore artistic styles, and bring creative ideas to life.",
+      "html_url": "https://github.com/simply-aksan/NSFWAIGEN-PC-Release",
+      "homepage": null,
+      "stars": 88,
+      "forks": 0,
+      "language": null,
+      "topics": [
+        "adult-api",
+        "ai-art-generator",
+        "ai-futanari-generator",
+        "desnude-ia",
+        "free-video-generator",
+        "nsfw-video-api",
+        "rule34xxx",
+        "seedance-3-nsfw",
+        "spicyapi",
+        "uncensored-ai-model",
+        "unrestricted-ai-video-generator",
+        "wan-nsfw"
+      ],
+      "created_at": "2026-12-30T07:35:12Z",
+      "updated_at": "2027-01-01T07:39:57Z",
+      "pushed_at": "2026-12-30T07:35:33Z"
+    },
+    {
       "id": 1494682431,
       "name": "kernix",
       "full_name": "AlexHash847/kernix",
@@ -54682,6 +55020,32 @@
       "created_at": "2026-12-08T18:20:40Z",
       "updated_at": "2026-12-12T13:08:25Z",
       "pushed_at": "2026-12-13T13:25:48Z"
+    },
+    {
+      "id": 1518717429,
+      "name": "pocket-avatar",
+      "full_name": "kerpopule/pocket-avatar",
+      "description": "Bring any face to life in the browser: a talking, listening avatar from one photo. 2.1 MB painter, 60 fps, no server, no upload.",
+      "html_url": "https://github.com/kerpopule/pocket-avatar",
+      "homepage": "https://darlow.me/avatar",
+      "stars": 86,
+      "forks": 18,
+      "language": "TypeScript",
+      "topics": [
+        "avatar",
+        "face-animation",
+        "lip-sync",
+        "on-device",
+        "onnx",
+        "talking-head",
+        "text-to-speech",
+        "voice-assistant",
+        "web-component",
+        "webgpu"
+      ],
+      "created_at": "2026-12-30T22:24:51Z",
+      "updated_at": "2027-01-01T09:20:40Z",
+      "pushed_at": "2027-01-01T09:20:49Z"
     },
     {
       "id": 1434014666,
@@ -55645,21 +56009,6 @@
       "created_at": "2026-11-23T08:16:46Z",
       "updated_at": "2026-11-28T10:28:02Z",
       "pushed_at": "2026-11-23T08:17:44Z"
-    },
-    {
-      "id": 1516299269,
-      "name": "ps3-store",
-      "full_name": "DoctorXGR/ps3-store",
-      "description": "ActionSTORE PS3: PS3 PSN store for PS5 (PPSA99424) — one card per game with all regional versions inside, downloads packages + RAP licences into PS5SX3, self-updates from GitHub releases",
-      "html_url": "https://github.com/DoctorXGR/ps3-store",
-      "homepage": null,
-      "stars": 83,
-      "forks": 1,
-      "language": "C",
-      "topics": [],
-      "created_at": "2026-12-29T08:14:01Z",
-      "updated_at": "2026-12-31T20:08:23Z",
-      "pushed_at": "2026-12-31T05:40:55Z"
     },
     {
       "id": 1514497580,
@@ -58207,8 +58556,8 @@
         "wasabi-wallet"
       ],
       "created_at": "2026-12-29T15:02:29Z",
-      "updated_at": "2027-01-01T00:39:56Z",
-      "pushed_at": "2027-01-01T00:39:57Z"
+      "updated_at": "2027-01-01T09:14:12Z",
+      "pushed_at": "2027-01-01T09:14:13Z"
     },
     {
       "id": 1502263434,
@@ -59314,32 +59663,6 @@
       "created_at": "2026-11-28T05:04:16Z",
       "updated_at": "2026-12-04T12:38:31Z",
       "pushed_at": "2026-12-04T15:01:02Z"
-    },
-    {
-      "id": 1518717429,
-      "name": "pocket-avatar",
-      "full_name": "kerpopule/pocket-avatar",
-      "description": "Bring any face to life in the browser: a talking, listening avatar from one photo. 2.1 MB painter, 60 fps, no server, no upload.",
-      "html_url": "https://github.com/kerpopule/pocket-avatar",
-      "homepage": "https://darlow.me/avatar",
-      "stars": 62,
-      "forks": 12,
-      "language": "TypeScript",
-      "topics": [
-        "avatar",
-        "face-animation",
-        "lip-sync",
-        "on-device",
-        "onnx",
-        "talking-head",
-        "text-to-speech",
-        "voice-assistant",
-        "web-component",
-        "webgpu"
-      ],
-      "created_at": "2026-12-30T22:24:51Z",
-      "updated_at": "2027-01-01T00:43:53Z",
-      "pushed_at": "2027-01-01T00:44:03Z"
     },
     {
       "id": 1386511925,
